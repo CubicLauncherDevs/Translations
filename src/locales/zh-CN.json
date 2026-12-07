@@ -627,7 +627,10 @@
 		"export": "导出",
 		"pin": "固定",
 		"unpin": "取消固定",
-		"pinned": "已固定的实例"
+		"pinned": "已固定的实例",
+		"downloadComplete": "Download complete",
+		"downloadFailed": "Download failed",
+		"createShortcut": "Create shortcut"
 	},
 	"userMenu": {
 		"title": "用户配置文件",
@@ -1415,7 +1418,8 @@
 		"AUTH_SESSION_EXPIRED": "会话已过期。请重新登录：{error}",
 		"INST_BUSY": "实例正在运行",
 		"GENERIC": "发生了一个意外错误：{error}",
-		"INST_LEGACY_ASSETS": "无法准备此版本的资源：{error}"
+		"INST_LEGACY_ASSETS": "无法准备此版本的资源：{error}",
+		"INST_SHORTCUT_FAILED": "{error}"
 	},
 	"versionDownloader": {
 		"descriptions": {
@@ -1759,5 +1763,24 @@
 		"subview": {
 			"crashOriginLauncher": "上次启动根本没有打开游戏；问题出在实例文件中（请查看上面的警告）。"
 		}
+	},
+	"shortcut": {
+		"title": "Create shortcut",
+		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"desktop": "Desktop",
+		"desktopHint": "Adds a shortcut to your desktop.",
+		"applications": "Applications menu",
+		"applicationsHint": "Adds the shortcut to the applications menu.",
+		"create": "Create",
+		"cancel": "Cancel",
+		"existing": "Existing shortcuts",
+		"loading": "Loading…",
+		"count": "{count} shortcut(s)",
+		"none": "This instance has no shortcuts yet.",
+		"delete": "Delete shortcut",
+		"createdTitle": "Shortcut created",
+		"createdMessage": "Created a shortcut for {name}.",
+		"deletedTitle": "Shortcut deleted",
+		"deletedMessage": "Deleted the shortcut {name}."
 	}
 }

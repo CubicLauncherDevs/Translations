@@ -627,7 +627,10 @@
 		"export": "Экспорт",
 		"pin": "Закрепить",
 		"unpin": "Открепить",
-		"pinned": "Закреплённый экземпляр"
+		"pinned": "Закреплённый экземпляр",
+		"downloadComplete": "Download complete",
+		"downloadFailed": "Download failed",
+		"createShortcut": "Create shortcut"
 	},
 	"userMenu": {
 		"title": "Профиль пользователя",
@@ -1416,7 +1419,8 @@
 		"AUTH_SESSION_EXPIRED": "Сессия истекла. Перезапустите лаунчер и войдите снова: {error}",
 		"INST_BUSY": "Экземпляр запущен",
 		"GENERIC": "Произошла непредвиденная ошибка: {error}",
-		"INST_LEGACY_ASSETS": "Не удалось подготовить ресурсы этой версии: {error}"
+		"INST_LEGACY_ASSETS": "Не удалось подготовить ресурсы этой версии: {error}",
+		"INST_SHORTCUT_FAILED": "{error}"
 	},
 	"versionDownloader": {
 		"descriptions": {
@@ -1760,5 +1764,24 @@
 		"subview": {
 			"crashOriginLauncher": "Последний запуск так и не открыл игру; проблема в файлах экземпляра (см. предупреждения выше)."
 		}
+	},
+	"shortcut": {
+		"title": "Create shortcut",
+		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"desktop": "Desktop",
+		"desktopHint": "Adds a shortcut to your desktop.",
+		"applications": "Applications menu",
+		"applicationsHint": "Adds the shortcut to the applications menu.",
+		"create": "Create",
+		"cancel": "Cancel",
+		"existing": "Existing shortcuts",
+		"loading": "Loading…",
+		"count": "{count} shortcut(s)",
+		"none": "This instance has no shortcuts yet.",
+		"delete": "Delete shortcut",
+		"createdTitle": "Shortcut created",
+		"createdMessage": "Created a shortcut for {name}.",
+		"deletedTitle": "Shortcut deleted",
+		"deletedMessage": "Deleted the shortcut {name}."
 	}
 }

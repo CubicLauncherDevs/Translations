@@ -603,6 +603,8 @@
 		"downloading": "downloading",
 		"completed": "completed",
 		"failed": "failed",
+		"downloadComplete": "Download complete",
+		"downloadFailed": "Download failed",
 		"noDownloads": "No downloads",
 		"noDownloadDesc": "Downloaded versions will appear here",
 		"noDownloadsActive": "No active downloads",
@@ -624,6 +626,7 @@
 		"collapse": "Collapse sidebar",
 		"expand": "Expand sidebar",
 		"export": "Export",
+		"createShortcut": "Create shortcut",
 		"pin": "Pin",
 		"unpin": "Unpin",
 		"pinned": "Pinned instance"
@@ -1359,6 +1362,25 @@
 		"acceptLicense": "I accept the license terms",
 		"acceptLicenseNote": "Check the box to continue."
 	},
+	"shortcut": {
+		"title": "Create shortcut",
+		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"desktop": "Desktop",
+		"desktopHint": "Adds a shortcut to your desktop.",
+		"applications": "Applications menu",
+		"applicationsHint": "Adds the shortcut to the applications menu.",
+		"create": "Create",
+		"cancel": "Cancel",
+		"existing": "Existing shortcuts",
+		"loading": "Loading…",
+		"count": "{count} shortcut(s)",
+		"none": "This instance has no shortcuts yet.",
+		"delete": "Delete shortcut",
+		"createdTitle": "Shortcut created",
+		"createdMessage": "Created a shortcut for {name}.",
+		"deletedTitle": "Shortcut deleted",
+		"deletedMessage": "Deleted the shortcut {name}."
+	},
 	"notifications": {
 		"exportTitle": "Export instance",
 		"exportSuccess": "Instance exported to {path}",
@@ -1387,6 +1409,7 @@
 		"INST_NAME_INVALID": "Invalid instance name: {error}",
 		"INST_SRC_INVALID": "Invalid source path",
 		"INST_JRE_MISSING": "Java {version} is not installed. Install it in Settings > Java.",
+		"INST_SHORTCUT_FAILED": "{error}",
 		"INST_MINECRAFT_JAR": "Could not prepare minecraft.jar: {error}",
 		"INST_LEGACY_ASSETS": "Could not prepare this version's assets: {error}",
 		"FS_READ_DIR": "Could not read directory '{path}': {error}",
@@ -1653,13 +1676,11 @@
 				"conflictType": {
 					"version_mismatch": "different version",
 					"incompatible": "incompatible",
-					"missing": "missing",
 					"disabled": "disabled",
 					"unresolved": "no compatible version"
 				},
 				"conflictHint": {
 					"incompatible": "{name} is enabled and incompatible with this mod. Disable it to keep the game from failing.",
-					"missing": "Install {name} before adding this mod.",
 					"disabled": "{name} is disabled. Enable it before installing.",
 					"version": "{name} is already installed with another version; it will be replaced by the required one.",
 					"versionInstalled": "{name} is installed with version {version} and this mod needs another one; it will be replaced."

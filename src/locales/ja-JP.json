@@ -363,7 +363,10 @@
 		"export": "エクスポート",
 		"pin": "ピン留め",
 		"unpin": "ピン留めを解除",
-		"pinned": "ピン留め中のインスタンス"
+		"pinned": "ピン留め中のインスタンス",
+		"downloadComplete": "Download complete",
+		"downloadFailed": "Download failed",
+		"createShortcut": "Create shortcut"
 	},
 	"userMenu": {
 		"title": "ユーザープロフィール",
@@ -984,7 +987,8 @@
 		"INST_VERSION_NOT_FOUND": "バージョン {version} はインストールされていません。今からダウンロードします。",
 		"INST_MINECRAFT_JAR": "minecraft.jar を準備できませんでした：{error}",
 		"INST_OPTIONS_EXISTS": "このインスタンスにはすでに options.txt があります",
-		"INST_LEGACY_ASSETS": "このバージョンのアセットを準備できませんでした: {error}"
+		"INST_LEGACY_ASSETS": "このバージョンのアセットを準備できませんでした: {error}",
+		"INST_SHORTCUT_FAILED": "{error}"
 	},
 	"versionDownloader": {
 		"title": "バージョンをダウンロード",
@@ -1766,5 +1770,24 @@
 		"subview": {
 			"crashOriginLauncher": "前回の起動ではゲームが一度も開かれませんでした。問題はインスタンスのファイルにあります（上の警告を参照）。"
 		}
+	},
+	"shortcut": {
+		"title": "Create shortcut",
+		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"desktop": "Desktop",
+		"desktopHint": "Adds a shortcut to your desktop.",
+		"applications": "Applications menu",
+		"applicationsHint": "Adds the shortcut to the applications menu.",
+		"create": "Create",
+		"cancel": "Cancel",
+		"existing": "Existing shortcuts",
+		"loading": "Loading…",
+		"count": "{count} shortcut(s)",
+		"none": "This instance has no shortcuts yet.",
+		"delete": "Delete shortcut",
+		"createdTitle": "Shortcut created",
+		"createdMessage": "Created a shortcut for {name}.",
+		"deletedTitle": "Shortcut deleted",
+		"deletedMessage": "Deleted the shortcut {name}."
 	}
 }

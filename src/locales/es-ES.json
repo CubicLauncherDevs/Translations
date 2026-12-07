@@ -363,7 +363,10 @@
 		"export": "Exportar",
 		"pin": "Fijar",
 		"unpin": "Desfijar",
-		"pinned": "Instancia fijada"
+		"pinned": "Instancia fijada",
+		"downloadComplete": "Download complete",
+		"downloadFailed": "Download failed",
+		"createShortcut": "Create shortcut"
 	},
 	"userMenu": {
 		"title": "Perfil de Usuario",
@@ -984,7 +987,8 @@
 		"INST_VERSION_NOT_FOUND": "La versión {version} no está instalada. Se descargará ahora.",
 		"INST_MINECRAFT_JAR": "No se ha podido preparar minecraft.jar: {error}",
 		"INST_OPTIONS_EXISTS": "Esta instancia ya tiene un options.txt",
-		"INST_LEGACY_ASSETS": "No se pudieron preparar los recursos de esta versión: {error}"
+		"INST_LEGACY_ASSETS": "No se pudieron preparar los recursos de esta versión: {error}",
+		"INST_SHORTCUT_FAILED": "{error}"
 	},
 	"versionDownloader": {
 		"title": "Descargar Versiones",
@@ -1766,5 +1770,24 @@
 		"subview": {
 			"crashOriginLauncher": "El último lanzamiento ni siquiera abrió el juego; el problema está en los archivos de la instancia (mira las advertencias de arriba)."
 		}
+	},
+	"shortcut": {
+		"title": "Create shortcut",
+		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"desktop": "Desktop",
+		"desktopHint": "Adds a shortcut to your desktop.",
+		"applications": "Applications menu",
+		"applicationsHint": "Adds the shortcut to the applications menu.",
+		"create": "Create",
+		"cancel": "Cancel",
+		"existing": "Existing shortcuts",
+		"loading": "Loading…",
+		"count": "{count} shortcut(s)",
+		"none": "This instance has no shortcuts yet.",
+		"delete": "Delete shortcut",
+		"createdTitle": "Shortcut created",
+		"createdMessage": "Created a shortcut for {name}.",
+		"deletedTitle": "Shortcut deleted",
+		"deletedMessage": "Deleted the shortcut {name}."
 	}
 }

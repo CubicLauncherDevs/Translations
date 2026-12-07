@@ -363,7 +363,10 @@
 		"export": "Експортувати",
 		"pin": "Закріпити",
 		"unpin": "Відкріпити",
-		"pinned": "Закріплений екземпляр"
+		"pinned": "Закріплений екземпляр",
+		"downloadComplete": "Download complete",
+		"downloadFailed": "Download failed",
+		"createShortcut": "Create shortcut"
 	},
 	"userMenu": {
 		"title": "Профіль користувача",
@@ -984,7 +987,8 @@
 		"INST_VERSION_NOT_FOUND": "Версію {version} не встановлено. Її буде завантажено зараз.",
 		"INST_MINECRAFT_JAR": "Не вдалося підготувати minecraft.jar: {error}",
 		"INST_OPTIONS_EXISTS": "Цей екземпляр уже має options.txt",
-		"INST_LEGACY_ASSETS": "Не вдалося підготувати ресурси цієї версії: {error}"
+		"INST_LEGACY_ASSETS": "Не вдалося підготувати ресурси цієї версії: {error}",
+		"INST_SHORTCUT_FAILED": "{error}"
 	},
 	"versionDownloader": {
 		"title": "Завантажити версії",
@@ -1766,5 +1770,24 @@
 		"subview": {
 			"crashOriginLauncher": "Останній запуск так і не відкрив гру; проблема у файлах екземпляра (див. попередження вище)."
 		}
+	},
+	"shortcut": {
+		"title": "Create shortcut",
+		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"desktop": "Desktop",
+		"desktopHint": "Adds a shortcut to your desktop.",
+		"applications": "Applications menu",
+		"applicationsHint": "Adds the shortcut to the applications menu.",
+		"create": "Create",
+		"cancel": "Cancel",
+		"existing": "Existing shortcuts",
+		"loading": "Loading…",
+		"count": "{count} shortcut(s)",
+		"none": "This instance has no shortcuts yet.",
+		"delete": "Delete shortcut",
+		"createdTitle": "Shortcut created",
+		"createdMessage": "Created a shortcut for {name}.",
+		"deletedTitle": "Shortcut deleted",
+		"deletedMessage": "Deleted the shortcut {name}."
 	}
 }

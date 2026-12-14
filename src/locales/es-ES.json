@@ -7,7 +7,8 @@
 		"retry": "Reintentar",
 		"loading": "Cargando...",
 		"edit": "Editar",
-		"resizePanel": "Redimensionar panel"
+		"resizePanel": "Redimensionar panel",
+		"select": "Select..."
 	},
 	"languages": {
 		"es": "Español",
@@ -157,7 +158,8 @@
 			"creditAnd": "y",
 			"creditSuffix": "(mitkomm)",
 			"openSource": "Código abierto",
-			"reportIssue": "Informar del problema"
+			"reportIssue": "Informar del problema",
+			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
 		},
 		"java": {
 			"configTitle": "Configuración de Java",
@@ -204,7 +206,10 @@
 				"semeruHint": "Máquina virtual OpenJ9. Usa menos RAM, útil en sistemas con poca memoria."
 			},
 			"providersCredit": "Runtimes de Java proporcionados por Azul, Eclipse Temurin, BellSoft, Amazon, Microsoft, IBM y GraalVM a través de foojay.",
-			"java4shellWarning": "Afectado por la CVE-2026-114938. Desinstálalo e instálalo de nuevo para obtener una versión corregida."
+			"java4shellWarning": "Afectado por la CVE-2026-114938. Desinstálalo e instálalo de nuevo para obtener una versión corregida.",
+			"javaPathPlaceholder": "Path to Java",
+			"envVarKeyPlaceholder": "KEY",
+			"envVarValuePlaceholder": "VALUE"
 		},
 		"interface": {
 			"title": "Interfaz",
@@ -324,7 +329,9 @@
 	},
 	"main": {
 		"noInstanceTitle": "No se ha seleccionado ninguna instancia",
-		"noInstanceDesc": "Elige una instancia de la barra lateral para comenzar"
+		"noInstanceDesc": "Elige una instancia de la barra lateral para comenzar",
+		"dropOverlayTitle": "Drop your modpack or theme here",
+		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
 	},
 	"sidebar": {
 		"yourInstances": "Tus Instancias",
@@ -394,7 +401,8 @@
 			"sessionExpired": "La sesión de {username} ha caducado. Inicia sesión de nuevo para continuar.",
 			"fromLauncher": "Desde el launcher",
 			"withCode": "Con un código de autenticación",
-			"otherMethod": "Elegir otro método"
+			"otherMethod": "Elegir otro método",
+			"errorTitle": "Authentication error"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib Injector",
@@ -527,7 +535,10 @@
 					"characters": "Personajes",
 					"creatures": "Criaturas"
 				}
-			}
+			},
+			"noActiveSkin": "No active skin",
+			"textureLoadError": "Could not load texture: {url}",
+			"textureLoadErrorEmbedded": "Could not load the embedded texture"
 		},
 		"accountSetup": {
 			"title": "Añadir cuenta",
@@ -664,7 +675,10 @@
 		},
 		"screenshots": {
 			"title": "Capturas de Pantalla",
-			"empty": "No hay capturas de pantalla"
+			"empty": "No hay capturas de pantalla",
+			"deleteConfirm": "Are you sure you want to delete this screenshot?",
+			"delete": "Delete",
+			"fullSize": "Full size"
 		},
 		"console": {
 			"placeholder": "Inicia la instancia para ver la salida de la consola",
@@ -853,7 +867,8 @@
 		"sortDownloads": "Descargas",
 		"sortNewest": "Más reciente",
 		"detailsTitle": "Detalles",
-		"removeIcon": "Quitar icono"
+		"removeIcon": "Quitar icono",
+		"importedName": "Imported"
 	},
 	"themes": {
 		"importSuccess": "Tema importado",
@@ -866,6 +881,11 @@
 			"fonts": "Este tema declara {count} variantes de fuentes. Cargar muchas fuentes puede aumentar el tiempo de inicio y el uso de memoria.",
 			"css": "El CSS personalizado ocupa {kib} KiB (UTF-8). Una hoja de estilos grande puede requerir más trabajo de análisis; el tamaño por sí solo no indica el coste de renderizado.",
 			"background": "Fondo: {width} x {height} píxeles, aproximadamente {mib} MiB por imagen RGBA decodificada (4 bytes/píxel). El uso real de memoria varía y puede ser mayor."
+		},
+		"builtin": {
+			"dark": "Dark",
+			"lima": "Lima",
+			"light": "Light"
 		}
 	},
 	"downloadProgress": {
@@ -936,7 +956,9 @@
 		"accounts": {
 			"active": "Cuenta activa: {name}",
 			"later": "También puedes pulsar Siguiente y configurar tu cuenta más adelante."
-		}
+		},
+		"stepLabel": "Step {step}",
+		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization."
 	},
 	"errors": {
 		"title": "Error",
@@ -988,7 +1010,8 @@
 		"INST_MINECRAFT_JAR": "No se ha podido preparar minecraft.jar: {error}",
 		"INST_OPTIONS_EXISTS": "Esta instancia ya tiene un options.txt",
 		"INST_LEGACY_ASSETS": "No se pudieron preparar los recursos de esta versión: {error}",
-		"INST_SHORTCUT_FAILED": "{error}"
+		"INST_SHORTCUT_FAILED": "{error}",
+		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}"
 	},
 	"versionDownloader": {
 		"title": "Descargar Versiones",
@@ -1195,7 +1218,9 @@
 			"loadMore": "Cargar más",
 			"loadingMore": "Cargando más resultados…",
 			"endResults": "Has visto todos los resultados",
-			"searchError": "No se ha podido completar la búsqueda. Vuelve a intentarlo."
+			"searchError": "No se ha podido completar la búsqueda. Vuelve a intentarlo.",
+			"localError": "Could not load local items.",
+			"detailsError": "Could not load project details."
 		},
 		"categories": {
 			"adventure": "Aventura",
@@ -1218,7 +1243,8 @@
 			"disabledDependency": "La dependencia {name} está desactivada. Actívala antes de instalar.",
 			"conflict": "Este mod es incompatible con {name}, que ya está instalado.",
 			"dependencyConflict": "Las dependencias solicitan versiones en conflicto. Revisa los detalles del mod.",
-			"instanceChanged": "La versión de la instancia cambió. Intenta instalar de nuevo."
+			"instanceChanged": "La versión de la instancia cambió. Intenta instalar de nuevo.",
+			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\"."
 		},
 		"modVersions": {
 			"update": "Actualizar",
@@ -1245,13 +1271,36 @@
 			"missingTarget": "La selección no incluye una versión válida del mod.",
 			"previewTitle": "Cambiar la versión de {title}",
 			"confirm": "Aplicar cambio ({count} archivos)"
+		},
+		"dependencies": {
+			"title": "Dependencies",
+			"subtitle": "\"{name}\" needs these add-ons to work.",
+			"installed": "Already installed",
+			"disabled": "Disabled",
+			"enable": "Enable",
+			"requiredSection": "Required",
+			"optionalSection": "Optional",
+			"optional": "Optional",
+			"select": "Select {name}",
+			"release": "Release",
+			"beta": "Beta",
+			"alpha": "Alpha",
+			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
+			"missingFile": "The installed file for this dependency was not found.",
+			"unavailable": "Unavailable",
+			"willInstall": "Will install",
+			"none": "No dependencies were found.",
+			"loading": "Looking up dependencies…",
+			"blocked": "A selected dependency is missing. The installation cannot continue.",
+			"install": "Install {count} files"
 		}
 	},
 	"notifications": {
 		"exportTitle": "Exportar instancia",
 		"exportSuccess": "Instancia exportada a {path}",
 		"exportingTitle": "Exportando instancia",
-		"exportingMessage": "Comprimiendo {name}..."
+		"exportingMessage": "Comprimiendo {name}...",
+		"copyMessage": "Copy message"
 	},
 	"updater": {
 		"title": "Actualizar Cubic Launcher",
@@ -1474,7 +1523,11 @@
 		"exporting": "Preparando archivos, resolviendo las descargas exactas y escribiendo el .mrpack…",
 		"retry": "Reintentar",
 		"cancel": "Cancelar",
-		"export": "Exportar .mrpack"
+		"export": "Exportar .mrpack",
+		"description": "Description",
+		"format": "Format",
+		"filesLabel": "Files",
+		"fileCount": "{count} mods/files"
 	},
 	"modpack": {
 		"title": "Modpack",
@@ -1521,7 +1574,8 @@
 		"retry": "Recargar",
 		"close": "Cerrar",
 		"readError": "No se pudo leer el archivo del modpack.",
-		"changeSource": "Cambiar"
+		"changeSource": "Cambiar",
+		"previewUnavailable": "The modpack preview is no longer available."
 	},
 	"optionsProfiles": {
 		"title": "Perfiles de options.txt",
@@ -1704,7 +1758,8 @@
 			"crash_recent": "La instancia se cerró con un fallo ({cause})",
 			"crash_repeated": "La instancia falló {runs} lanzamientos seguidos ({cause})",
 			"crash_without_report": "La instancia se cerró con un fallo pero sin informe de fallo",
-			"crash_launch_error": "El fallo lo causó el launcher, no el juego"
+			"crash_launch_error": "El fallo lo causó el launcher, no el juego",
+			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}"
 		},
 		"actions": {
 			"reinstallVersion": "Reinstalar versión",
@@ -1712,7 +1767,8 @@
 			"installJava": "Instalar Java {version}",
 			"openMods": "Abrir mods",
 			"openWorlds": "Abrir mundos",
-			"generic": "Corregir"
+			"generic": "Corregir",
+			"selectJava": "Choose Java {version}"
 		},
 		"reports": {
 			"title": "Informes de fallo",
@@ -1763,12 +1819,36 @@
 				"content_pack_invalid": "Un paquete de recursos o datapack está dañado (es una advertencia, no la causa)",
 				"auth_skin": "No se pudo cargar tu perfil o skin (la sesión sigue siendo válida)",
 				"mods_sodium_graphics": "Un mod gráfico (Sodium, Iris, OptiFine…) falló",
-				"graphics_xrandr_missing": "No se encontró el comando xrandr; es necesario para detectar los modos de pantalla"
+				"graphics_xrandr_missing": "No se encontró el comando xrandr; es necesario para detectar los modos de pantalla",
+				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)"
 			},
 			"loader": "Cargador"
 		},
 		"subview": {
 			"crashOriginLauncher": "El último lanzamiento ni siquiera abrió el juego; el problema está en los archivos de la instancia (mira las advertencias de arriba)."
+		},
+		"help": {
+			"title": "How to fix it",
+			"openNatives": "Open the natives folder",
+			"nativeLibraries": {
+				"updateLauncher": {
+					"title": "Update the launcher to 38.0.2 or newer"
+				},
+				"deleteNatives": {
+					"title": "Delete the native libraries"
+				},
+				"repairInstance": {
+					"title": "Repair the instance"
+				},
+				"steps": {
+					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
+					"repairOpen": "Open the instance settings and press Repair.",
+					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
+					"nativesPath": "Close the game and open the folder {nativesDir}.",
+					"deleteFolder": "Delete the folder for version {version} inside natives.",
+					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+				}
+			}
 		}
 	},
 	"shortcut": {
@@ -1789,5 +1869,34 @@
 		"createdMessage": "Created a shortcut for {name}.",
 		"deletedTitle": "Shortcut deleted",
 		"deletedMessage": "Deleted the shortcut {name}."
+	},
+	"discord": {
+		"presence": {
+			"idle": "Browsing the launcher",
+			"playing": "Playing {name}"
+		}
+	},
+	"crashHandler": {
+		"title": "CubicLauncher has stopped working",
+		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
+		"reasonLabel": "Reason",
+		"componentLabel": "Affected component",
+		"versionLabel": "Version",
+		"timeLabel": "Date and time",
+		"exitCodeLabel": "Exit code",
+		"incidentLabel": "Incident",
+		"technicalSummary": "Technical information",
+		"reportLocation": "Report location",
+		"reportUnavailable": "The report could not be written to disk.",
+		"unknown": "Unknown",
+		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
+		"restart": "Restart CubicLauncher",
+		"copy": "Copy information",
+		"copyDone": "Information copied to the clipboard.",
+		"copyFailed": "The information could not be copied.",
+		"openReport": "Open report",
+		"openFolder": "Open reports folder",
+		"reportIssue": "Report issue on GitHub",
+		"close": "Close"
 	}
 }

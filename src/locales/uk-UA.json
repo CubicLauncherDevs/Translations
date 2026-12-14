@@ -7,7 +7,8 @@
 		"retry": "Повторити",
 		"loading": "Завантаження...",
 		"edit": "Редагувати",
-		"resizePanel": "Змінити розмір панелі"
+		"resizePanel": "Змінити розмір панелі",
+		"select": "Select..."
 	},
 	"languages": {
 		"es": "Іспанська",
@@ -157,7 +158,8 @@
 			"creditAnd": "та",
 			"creditSuffix": "(mitkomm)",
 			"openSource": "Відкритий код",
-			"reportIssue": "Повідомити про проблему"
+			"reportIssue": "Повідомити про проблему",
+			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
 		},
 		"java": {
 			"configTitle": "Конфігурація Java",
@@ -204,7 +206,10 @@
 				"semeruHint": "Віртуальна машина OpenJ9. Використовує менше RAM, корисна на системах з малою пам’яттю."
 			},
 			"providersCredit": "Середовища виконання Java надають Azul, Eclipse Temurin, BellSoft, Amazon, Microsoft, IBM і GraalVM через foojay.",
-			"java4shellWarning": "Зачеплено CVE-2026-114938. Видаліть і встановіть знову, щоб отримати виправлену збірку."
+			"java4shellWarning": "Зачеплено CVE-2026-114938. Видаліть і встановіть знову, щоб отримати виправлену збірку.",
+			"javaPathPlaceholder": "Path to Java",
+			"envVarKeyPlaceholder": "KEY",
+			"envVarValuePlaceholder": "VALUE"
 		},
 		"interface": {
 			"title": "Інтерфейс",
@@ -324,7 +329,9 @@
 	},
 	"main": {
 		"noInstanceTitle": "Не вибрано жодного екземпляра",
-		"noInstanceDesc": "Виберіть екземпляр з бічної панелі, щоб почати"
+		"noInstanceDesc": "Виберіть екземпляр з бічної панелі, щоб почати",
+		"dropOverlayTitle": "Drop your modpack or theme here",
+		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
 	},
 	"sidebar": {
 		"yourInstances": "Ваші екземпляри",
@@ -394,7 +401,8 @@
 			"sessionExpired": "Сеанс {username} завершився. Увійдіть знову, щоб продовжити.",
 			"fromLauncher": "З лаунчера",
 			"withCode": "З кодом автентифікації",
-			"otherMethod": "Вибрати інший метод"
+			"otherMethod": "Вибрати інший метод",
+			"errorTitle": "Authentication error"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib Injector",
@@ -527,7 +535,10 @@
 				}
 			},
 			"classicLocked": "Худий скін (Alex) не можна зберегти як класичний (Steve).",
-			"modelLockedSlim": "Худий скін (Alex): його не можна змінити на класичний, щоб уникнути чорних смуг на руках."
+			"modelLockedSlim": "Худий скін (Alex): його не можна змінити на класичний, щоб уникнути чорних смуг на руках.",
+			"noActiveSkin": "No active skin",
+			"textureLoadError": "Could not load texture: {url}",
+			"textureLoadErrorEmbedded": "Could not load the embedded texture"
 		},
 		"accountSetup": {
 			"title": "Додати обліковий запис",
@@ -664,7 +675,10 @@
 		},
 		"screenshots": {
 			"title": "Скріншоти",
-			"empty": "Скріншотів не знайдено"
+			"empty": "Скріншотів не знайдено",
+			"deleteConfirm": "Are you sure you want to delete this screenshot?",
+			"delete": "Delete",
+			"fullSize": "Full size"
 		},
 		"console": {
 			"placeholder": "Запустіть екземпляр, щоб побачити вивід консолі",
@@ -853,7 +867,8 @@
 		"sortDownloads": "Завантаження",
 		"sortNewest": "Найновіші",
 		"detailsTitle": "Деталі",
-		"removeIcon": "Прибрати значок"
+		"removeIcon": "Прибрати значок",
+		"importedName": "Imported"
 	},
 	"themes": {
 		"importSuccess": "Тему імпортовано",
@@ -866,6 +881,11 @@
 			"fonts": "Ця тема оголошує {count} накреслень шрифтів. Завантаження багатьох шрифтів може збільшити час запуску та використання пам’яті.",
 			"css": "Користувацький CSS займає {kib} КіБ (UTF-8). Велика таблиця стилів може потребувати більше роботи для аналізу; сам розмір не визначає витрати на відображення.",
 			"background": "Тло: {width} x {height} пікселів, приблизно {mib} МіБ для одного декодованого зображення RGBA (4 байти/піксель). Фактичне використання пам’яті різниться й може бути вищим."
+		},
+		"builtin": {
+			"dark": "Dark",
+			"lima": "Lima",
+			"light": "Light"
 		}
 	},
 	"downloadProgress": {
@@ -936,7 +956,9 @@
 		"accounts": {
 			"active": "Активний обліковий запис: {name}",
 			"later": "Ви також можете натиснути «Далі» та налаштувати обліковий запис пізніше."
-		}
+		},
+		"stepLabel": "Step {step}",
+		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization."
 	},
 	"errors": {
 		"title": "Помилка",
@@ -988,7 +1010,8 @@
 		"INST_MINECRAFT_JAR": "Не вдалося підготувати minecraft.jar: {error}",
 		"INST_OPTIONS_EXISTS": "Цей екземпляр уже має options.txt",
 		"INST_LEGACY_ASSETS": "Не вдалося підготувати ресурси цієї версії: {error}",
-		"INST_SHORTCUT_FAILED": "{error}"
+		"INST_SHORTCUT_FAILED": "{error}",
+		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}"
 	},
 	"versionDownloader": {
 		"title": "Завантажити версії",
@@ -1195,7 +1218,9 @@
 			"loadMore": "Завантажити ще",
 			"loadingMore": "Завантаження додаткових результатів…",
 			"endResults": "Ви переглянули всі результати",
-			"searchError": "Не вдалося завершити пошук. Спробуйте ще раз."
+			"searchError": "Не вдалося завершити пошук. Спробуйте ще раз.",
+			"localError": "Could not load local items.",
+			"detailsError": "Could not load project details."
 		},
 		"categories": {
 			"adventure": "Пригоди",
@@ -1218,7 +1243,8 @@
 			"disabledDependency": "Залежність {name} вимкнено. Увімкніть її перед встановленням.",
 			"conflict": "Цей мод несумісний з {name}, який уже встановлено.",
 			"dependencyConflict": "Залежності вимагають конфліктних версій. Перегляньте подробиці моду.",
-			"instanceChanged": "Версію екземпляра змінено. Спробуйте встановити знову."
+			"instanceChanged": "Версію екземпляра змінено. Спробуйте встановити знову.",
+			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\"."
 		},
 		"modVersions": {
 			"update": "Оновити",
@@ -1245,13 +1271,36 @@
 			"missingTarget": "Вибір не містить коректної версії моду.",
 			"previewTitle": "Змінити версію {title}",
 			"confirm": "Застосувати зміну (файлів: {count})"
+		},
+		"dependencies": {
+			"title": "Dependencies",
+			"subtitle": "\"{name}\" needs these add-ons to work.",
+			"installed": "Already installed",
+			"disabled": "Disabled",
+			"enable": "Enable",
+			"requiredSection": "Required",
+			"optionalSection": "Optional",
+			"optional": "Optional",
+			"select": "Select {name}",
+			"release": "Release",
+			"beta": "Beta",
+			"alpha": "Alpha",
+			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
+			"missingFile": "The installed file for this dependency was not found.",
+			"unavailable": "Unavailable",
+			"willInstall": "Will install",
+			"none": "No dependencies were found.",
+			"loading": "Looking up dependencies…",
+			"blocked": "A selected dependency is missing. The installation cannot continue.",
+			"install": "Install {count} files"
 		}
 	},
 	"notifications": {
 		"exportTitle": "Експортувати екземпляр",
 		"exportSuccess": "Екземпляр експортовано до {path}",
 		"exportingTitle": "Експортування екземпляра",
-		"exportingMessage": "Стиснення {name}..."
+		"exportingMessage": "Стиснення {name}...",
+		"copyMessage": "Copy message"
 	},
 	"updater": {
 		"title": "Оновити Cubic Launcher",
@@ -1474,7 +1523,11 @@
 		"exporting": "Підготовка файлів, визначення точних завантажень і запис .mrpack…",
 		"retry": "Повторити",
 		"cancel": "Скасувати",
-		"export": "Експорт .mrpack"
+		"export": "Експорт .mrpack",
+		"description": "Description",
+		"format": "Format",
+		"filesLabel": "Files",
+		"fileCount": "{count} mods/files"
 	},
 	"modpack": {
 		"title": "Modpack",
@@ -1521,7 +1574,8 @@
 		"retry": "Перезавантажити",
 		"close": "Закрити",
 		"readError": "Не вдалося прочитати файл модпаку.",
-		"changeSource": "Змінити"
+		"changeSource": "Змінити",
+		"previewUnavailable": "The modpack preview is no longer available."
 	},
 	"optionsProfiles": {
 		"title": "Профілі options.txt",
@@ -1704,7 +1758,8 @@
 			"crash_recent": "Екземпляр завершився зі збоєм ({cause})",
 			"crash_repeated": "Екземпляр падав {runs} запусків поспіль ({cause})",
 			"crash_without_report": "Екземпляр завершився зі збоєм, але без звіту про збій",
-			"crash_launch_error": "Збій спричинив лаунчер, а не гра"
+			"crash_launch_error": "Збій спричинив лаунчер, а не гра",
+			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}"
 		},
 		"actions": {
 			"reinstallVersion": "Перевстановити версію",
@@ -1712,7 +1767,8 @@
 			"installJava": "Встановити Java {version}",
 			"openMods": "Відкрити моди",
 			"openWorlds": "Відкрити світи",
-			"generic": "Виправити"
+			"generic": "Виправити",
+			"selectJava": "Choose Java {version}"
 		},
 		"reports": {
 			"title": "Звіти про збої",
@@ -1763,12 +1819,36 @@
 				"content_pack_invalid": "Пакет ресурсів або датапак пошкоджено (це попередження, а не причина)",
 				"auth_skin": "Не вдалося завантажити профіль або скін (сеанс усе ще дійсний)",
 				"mods_sodium_graphics": "Графічний мод (Sodium, Iris, OptiFine…) дав збій",
-				"graphics_xrandr_missing": "Команду xrandr не знайдено; вона потрібна для визначення режимів екрана"
+				"graphics_xrandr_missing": "Команду xrandr не знайдено; вона потрібна для визначення режимів екрана",
+				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)"
 			},
 			"loader": "Завантажувач"
 		},
 		"subview": {
 			"crashOriginLauncher": "Останній запуск так і не відкрив гру; проблема у файлах екземпляра (див. попередження вище)."
+		},
+		"help": {
+			"title": "How to fix it",
+			"openNatives": "Open the natives folder",
+			"nativeLibraries": {
+				"updateLauncher": {
+					"title": "Update the launcher to 38.0.2 or newer"
+				},
+				"deleteNatives": {
+					"title": "Delete the native libraries"
+				},
+				"repairInstance": {
+					"title": "Repair the instance"
+				},
+				"steps": {
+					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
+					"repairOpen": "Open the instance settings and press Repair.",
+					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
+					"nativesPath": "Close the game and open the folder {nativesDir}.",
+					"deleteFolder": "Delete the folder for version {version} inside natives.",
+					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+				}
+			}
 		}
 	},
 	"shortcut": {
@@ -1789,5 +1869,34 @@
 		"createdMessage": "Created a shortcut for {name}.",
 		"deletedTitle": "Shortcut deleted",
 		"deletedMessage": "Deleted the shortcut {name}."
+	},
+	"discord": {
+		"presence": {
+			"idle": "Browsing the launcher",
+			"playing": "Playing {name}"
+		}
+	},
+	"crashHandler": {
+		"title": "CubicLauncher has stopped working",
+		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
+		"reasonLabel": "Reason",
+		"componentLabel": "Affected component",
+		"versionLabel": "Version",
+		"timeLabel": "Date and time",
+		"exitCodeLabel": "Exit code",
+		"incidentLabel": "Incident",
+		"technicalSummary": "Technical information",
+		"reportLocation": "Report location",
+		"reportUnavailable": "The report could not be written to disk.",
+		"unknown": "Unknown",
+		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
+		"restart": "Restart CubicLauncher",
+		"copy": "Copy information",
+		"copyDone": "Information copied to the clipboard.",
+		"copyFailed": "The information could not be copied.",
+		"openReport": "Open report",
+		"openFolder": "Open reports folder",
+		"reportIssue": "Report issue on GitHub",
+		"close": "Close"
 	}
 }

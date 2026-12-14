@@ -6,6 +6,10 @@
 		"name": "Modpack name",
 		"version": "Modpack version",
 		"summary": "Summary (optional)",
+		"description": "Description",
+		"format": "Format",
+		"filesLabel": "Files",
+		"fileCount": "{count} mods/files",
 		"files": "Files to export",
 		"hint": "Select files to include. Exact published downloads are referenced when available; configurations and other files are included as overrides. Sizes are uncompressed.",
 		"defaults": "Restore defaults",
@@ -64,7 +68,8 @@
 		"noVersions": "No other published versions are available.",
 		"retry": "Reload",
 		"close": "Close",
-		"readError": "Could not read the modpack file."
+		"readError": "Could not read the modpack file.",
+		"previewUnavailable": "The modpack preview is no longer available."
 	},
 	"id": "en-US",
 	"migration": {
@@ -229,6 +234,7 @@
 		"save": "Save",
 		"edit": "Edit",
 		"retry": "Retry",
+		"select": "Select...",
 		"resizePanel": "Resize panel"
 	},
 	"languages": {
@@ -480,7 +486,8 @@
 			"reportIssue": "Report issue",
 			"creditMadeBy": "made by",
 			"creditAnd": "and",
-			"creditSuffix": "(mitkomm)"
+			"creditSuffix": "(mitkomm)",
+			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
 		},
 		"java": {
 			"configTitle": "Java Configuration",
@@ -490,6 +497,7 @@
 			"java17Path": "Java 17 Path",
 			"java21Path": "Java 21 Path",
 			"java25Path": "Java 25 Path",
+			"javaPathPlaceholder": "Path to Java",
 			"managed": "Managed",
 			"external": "External",
 			"install": "Install",
@@ -504,6 +512,8 @@
 			"jvmArgs": "JVM Arguments",
 			"envVars": "Environment Variables",
 			"envVarsAdd": "Add",
+			"envVarKeyPlaceholder": "KEY",
+			"envVarValuePlaceholder": "VALUE",
 			"saveBtn": "Save Settings",
 			"saving": "Saving...",
 			"provider": "Java provider",
@@ -585,9 +595,17 @@
 			"restart": "The update is installed, but the launcher could not restart. You can retry restarting."
 		}
 	},
+	"discord": {
+		"presence": {
+			"idle": "Browsing the launcher",
+			"playing": "Playing {name}"
+		}
+	},
 	"main": {
 		"noInstanceTitle": "No instance selected",
-		"noInstanceDesc": "Choose an instance from the sidebar to begin"
+		"noInstanceDesc": "Choose an instance from the sidebar to begin",
+		"dropOverlayTitle": "Drop your modpack or theme here",
+		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
 	},
 	"sidebar": {
 		"yourInstances": "Your Instances",
@@ -681,10 +699,13 @@
 			"title": "Skin & Cape",
 			"loading": "Loading Minecraft profile...",
 			"currentSkin": "Current skin",
+			"noActiveSkin": "No active skin",
 			"uploadSkin": "Upload skin (.png)",
 			"uploadHint": "Drag your skin or click to upload",
 			"dropSkinHere": "Drop skin here",
 			"invalidSkinFile": "Only .png files are allowed",
+			"textureLoadError": "Could not load texture: {url}",
+			"textureLoadErrorEmbedded": "Could not load the embedded texture",
 			"classic": "Classic",
 			"slim": "Slim",
 			"capes": "Capes",
@@ -752,25 +773,6 @@
 					"characters": "Characters",
 					"creatures": "Creatures"
 				}
-			},
-			"skinCloset": {
-				"title": "Skin closet",
-				"savedSkins": "Saved skins",
-				"noSavedSkins": "You haven't saved any skins yet.",
-				"equipSkin": "Equip",
-				"renameSkin": "Rename",
-				"deleteSkin": "Delete",
-				"saveAlias": "Save",
-				"cancelAlias": "Cancel",
-				"skinNamePlaceholder": "Skin name",
-				"addedTitle": "Skin saved",
-				"addedDesc": "The skin was added to your closet.",
-				"removedTitle": "Skin removed",
-				"removedDesc": "The skin was removed from your closet.",
-				"equippedTitle": "Skin equipped",
-				"equippedDesc": "The skin was applied successfully.",
-				"renamedTitle": "Skin renamed",
-				"renamedDesc": "The skin name was updated."
 			}
 		},
 		"authModal": {
@@ -785,6 +787,7 @@
 			"loading": "Connecting to Microsoft...",
 			"waiting": "Waiting for authentication...",
 			"success": "Logged in successfully!",
+			"errorTitle": "Authentication error",
 			"error": "Failed to login: {error}"
 		},
 		"elySkin": {
@@ -937,7 +940,10 @@
 		},
 		"screenshots": {
 			"title": "Screenshots",
-			"empty": "No screenshots found"
+			"empty": "No screenshots found",
+			"deleteConfirm": "Are you sure you want to delete this screenshot?",
+			"delete": "Delete",
+			"fullSize": "Full size"
 		},
 		"console": {
 			"placeholder": "Launch the instance to see console output",
@@ -1274,6 +1280,7 @@
 		"importInstanceSuccessMessage": "The instance has been imported successfully.",
 		"importInstanceError": "Could not import the instance. The file may not be supported.",
 		"importInstanceDetectErr": "Could not detect a valid instance in the selected file.",
+		"importedName": "Imported",
 		"nextBtn": "Next",
 		"backBtn": "Back",
 		"stepInfo": "Info",
@@ -1284,6 +1291,11 @@
 		"importSuccessMessage": "The theme has been imported and applied successfully.",
 		"importError": "Error importing theme",
 		"deleteConfirm": "Are you sure you want to delete {name}?",
+		"builtin": {
+			"dark": "Dark",
+			"lima": "Lima",
+			"light": "Light"
+		},
 		"diagnostics": {
 			"title": "Theme resource advisory",
 			"advisory": "These resource counts and estimates are not measured performance. All theme resources and visuals are preserved.",
@@ -1306,6 +1318,7 @@
 	"tutorial": {
 		"skip": "Skip",
 		"skipTutorial": "Skip tutorial",
+		"stepLabel": "Step {step}",
 		"skipConfirmTitle": "Skip the tutorial?",
 		"skipConfirmDesc": "The rest of the launcher tour will be skipped.",
 		"skipLicenseNotice": "Before getting started, you will need to accept the license in the last step.",
@@ -1358,6 +1371,7 @@
 		"licenseBullet1": "You are free to use, study, share and modify the software.",
 		"licenseBullet2": "If you redistribute the software, you must keep the same license.",
 		"licenseBullet3": "The software is provided without warranty of any kind.",
+		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization.",
 		"viewLicense": "View full license",
 		"acceptLicense": "I accept the license terms",
 		"acceptLicenseNote": "Check the box to continue."
@@ -1385,7 +1399,8 @@
 		"exportTitle": "Export instance",
 		"exportSuccess": "Instance exported to {path}",
 		"exportingTitle": "Exporting instance",
-		"exportingMessage": "Compressing {name}..."
+		"exportingMessage": "Compressing {name}...",
+		"copyMessage": "Copy message"
 	},
 	"errors": {
 		"INST_MOD_ICONS": "Could not load mod icons: {error}",
@@ -1412,6 +1427,7 @@
 		"INST_SHORTCUT_FAILED": "{error}",
 		"INST_MINECRAFT_JAR": "Could not prepare minecraft.jar: {error}",
 		"INST_LEGACY_ASSETS": "Could not prepare this version's assets: {error}",
+		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}",
 		"FS_READ_DIR": "Could not read directory '{path}': {error}",
 		"FS_READ_FILE": "Could not read file '{path}': {error}",
 		"FS_CREATE_DIR": "Could not create directory '{path}': {error}",
@@ -1479,15 +1495,35 @@
 		"loaderSearchPlaceholder": "Search loader version..."
 	},
 	"market": {
+		"dependencies": {
+			"title": "Dependencies",
+			"subtitle": "\"{name}\" needs these add-ons to work.",
+			"installed": "Already installed",
+			"disabled": "Disabled",
+			"enable": "Enable",
+			"requiredSection": "Required",
+			"optionalSection": "Optional",
+			"optional": "Optional",
+			"select": "Select {name}",
+			"release": "Release",
+			"beta": "Beta",
+			"alpha": "Alpha",
+			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
+			"missingFile": "The installed file for this dependency was not found.",
+			"unavailable": "Unavailable",
+			"willInstall": "Will install",
+			"none": "No dependencies were found.",
+			"loading": "Looking up dependencies…",
+			"blocked": "A selected dependency is missing. The installation cannot continue.",
+			"install": "Install {count} files"
+		},
 		"quickInstall": {
 			"installing": "Installing…",
 			"retry": "Retry",
 			"noCompatibleVersion": "No version supports this instance's Minecraft version and loader.",
+			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\".",
 			"noDownload": "Could not resolve the download for {name}.",
 			"fileExists": "{name} already exists. Refresh the list or review the installed versions.",
-			"disabledDependency": "The dependency {name} is disabled. Enable it before installing.",
-			"conflict": "This mod is incompatible with {name}, which is already installed.",
-			"dependencyConflict": "Dependencies request conflicting versions. Review the mod's details.",
 			"instanceChanged": "The instance version changed. Try installing again."
 		},
 		"modVersions": {
@@ -1498,10 +1534,9 @@
 			"checkingFile": "Checking versions for {name}",
 			"updatingFile": "Updating {name}",
 			"batchResult": "Updated: {updated} · Up to date: {current} · Skipped: {skipped} · Failed: {failed}",
-			"skippedHint": "Pack mods, files without an identified provider, versions without compatible updates, and cancelled tasks are skipped.",
+			"skippedHint": "Pack mods, files without an identified provider, versions without compatible updates, and cancelled tasks are skipped. Dependencies are installed from the mod page.",
 			"cancelPending": "Cancel remaining",
 			"cancelled": "Remaining updates were cancelled.",
-			"duplicateProject": "Multiple versions of this mod are installed. Choose which one to keep before updating.",
 			"current": "Installed",
 			"compatible": "Compatible",
 			"check": "Check for updates",
@@ -1512,9 +1547,7 @@
 			"unidentified": "This file has not been linked to Modrinth or CurseForge yet. Its versions cannot be checked.",
 			"incompatible": "This version is not compatible with the instance's Minecraft version and loader.",
 			"busy": "Wait for the current mod operation to finish.",
-			"missingTarget": "The selection does not include a valid version of the mod.",
-			"previewTitle": "Change version of {title}",
-			"confirm": "Apply change ({count} files)"
+			"missingTarget": "The selection does not include a valid version of the mod."
 		},
 		"manage": {
 			"title": "Manage installed content",
@@ -1559,7 +1592,9 @@
 			"loadMore": "Load more",
 			"loadingMore": "Loading more results…",
 			"endResults": "You've seen all the results",
-			"searchError": "The search could not be completed. Please try again."
+			"searchError": "The search could not be completed. Please try again.",
+			"localError": "Could not load local items.",
+			"detailsError": "Could not load project details."
 		},
 		"categories": {
 			"adventure": "Adventure",
@@ -1660,38 +1695,7 @@
 			"openOnModrinth": "Open on Modrinth",
 			"openOnCurseForge": "Open on CurseForge",
 			"noSelection": "Select a mod to view its details",
-			"by": "by",
-			"dependencies": {
-				"title": "Install {title}",
-				"resolving": "Resolving dependencies...",
-				"noDependencies": "No additional dependencies. {title} will be installed.",
-				"conflictsTitle": "Dependency conflicts",
-				"include": "Include",
-				"installed": "Installed",
-				"cancel": "Cancel",
-				"install": "Install {count} files",
-				"installSingle": "Install 1 file",
-				"conflictsBlocked": "Conflicts that block the install",
-				"requestedBy": "Requested by {names}",
-				"conflictType": {
-					"version_mismatch": "different version",
-					"incompatible": "incompatible",
-					"disabled": "disabled",
-					"unresolved": "no compatible version"
-				},
-				"conflictHint": {
-					"incompatible": "{name} is enabled and incompatible with this mod. Disable it to keep the game from failing.",
-					"disabled": "{name} is disabled. Enable it before installing.",
-					"version": "{name} is already installed with another version; it will be replaced by the required one.",
-					"versionInstalled": "{name} is installed with version {version} and this mod needs another one; it will be replaced."
-				},
-				"dependencyKind": {
-					"required": "required",
-					"optional": "optional",
-					"embedded": "embedded",
-					"incompatible": "incompatible"
-				}
-			}
+			"by": "by"
 		}
 	},
 	"diagnostics": {
@@ -1704,6 +1708,7 @@
 		"checks": {
 			"version_missing": "Missing version files for {version}",
 			"java_missing": "Java is not installed (Java {version} is required)",
+			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}",
 			"worlds_metadata_error": "{count} worlds have an unreadable level.dat",
 			"mods_duplicate_project": "{count} mod projects are installed twice",
 			"mods_duplicate_sha1": "{count} mods are duplicated by content",
@@ -1719,9 +1724,33 @@
 			"reinstallVersion": "Reinstall version",
 			"reinstallConfirm": "Delete and download version {version} again?",
 			"installJava": "Install Java {version}",
+			"selectJava": "Choose Java {version}",
 			"generic": "Fix",
 			"openMods": "Open mods",
 			"openWorlds": "Open worlds"
+		},
+		"help": {
+			"title": "How to fix it",
+			"openNatives": "Open the natives folder",
+			"nativeLibraries": {
+				"updateLauncher": {
+					"title": "Update the launcher to 38.0.2 or newer"
+				},
+				"deleteNatives": {
+					"title": "Delete the native libraries"
+				},
+				"repairInstance": {
+					"title": "Repair the instance"
+				},
+				"steps": {
+					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
+					"repairOpen": "Open the instance settings and press Repair.",
+					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
+					"nativesPath": "Close the game and open the folder {nativesDir}.",
+					"deleteFolder": "Delete the folder for version {version} inside natives.",
+					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+				}
+			}
 		},
 		"reports": {
 			"title": "Crash reports",
@@ -1762,6 +1791,7 @@
 				"mods_missing_dependency": "A mod is missing a required dependency",
 				"mods_incompatible": "The mod set is not compatible",
 				"graphics_opengl": "The graphics driver could not initialize OpenGL",
+				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)",
 				"graphics_xrandr_missing": "The xrandr command was not found; it is required to detect display modes",
 				"network_download": "A network download failed",
 				"world_corrupt": "A world file appears to be corrupted",
@@ -1779,5 +1809,28 @@
 		"subview": {
 			"crashOriginLauncher": "The last launch never opened the game; the problem is in the instance files (see the warnings above)."
 		}
+	},
+	"crashHandler": {
+		"title": "CubicLauncher has stopped working",
+		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
+		"reasonLabel": "Reason",
+		"componentLabel": "Affected component",
+		"versionLabel": "Version",
+		"timeLabel": "Date and time",
+		"exitCodeLabel": "Exit code",
+		"incidentLabel": "Incident",
+		"technicalSummary": "Technical information",
+		"reportLocation": "Report location",
+		"reportUnavailable": "The report could not be written to disk.",
+		"unknown": "Unknown",
+		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
+		"restart": "Restart CubicLauncher",
+		"copy": "Copy information",
+		"copyDone": "Information copied to the clipboard.",
+		"copyFailed": "The information could not be copied.",
+		"openReport": "Open report",
+		"openFolder": "Open reports folder",
+		"reportIssue": "Report issue on GitHub",
+		"close": "Close"
 	}
 }

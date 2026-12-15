@@ -1,6 +1,6 @@
 {
 	"id": "de-DE",
-	"version": "1.5.0",
+	"version": "1.6.0",
 	"common": {
 		"cancel": "Abbrechen",
 		"save": "Speichern",
@@ -8,7 +8,7 @@
 		"loading": "Wird geladen...",
 		"edit": "Bearbeiten",
 		"resizePanel": "Panel skalieren",
-		"select": "Select..."
+		"select": "Auswählen..."
 	},
 	"languages": {
 		"es": "Spanisch",
@@ -159,7 +159,7 @@
 			"creditSuffix": "(mitkomm)",
 			"openSource": "Open Source",
 			"reportIssue": "Fehler melden",
-			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
+			"forkNotice": "Wenn du eine modifizierte Version verbreitest, verlinke zurück auf dieses Repository und nenne CubicLauncher als Quelle."
 		},
 		"java": {
 			"configTitle": "Java-Konfiguration",
@@ -197,19 +197,13 @@
 				"liberica": "BellSoft Liberica",
 				"libericaHint": "Builds mit langfristigem Support von BellSoft.",
 				"graalvm": "GraalVM",
-				"graalvmHint": "Graal-JIT-Compiler, oft schneller mit Mods. JDK für Java 17 und neuer.",
-				"corretto": "Amazon Corretto",
-				"correttoHint": "Amazon-Builds mit langfristigem Support. Wird als JDK verteilt.",
-				"microsoft": "Microsoft OpenJDK",
-				"microsoftHint": "Microsoft-Builds, die von vielen Minecraft-Launchern verwendet werden. Wird als JDK verteilt.",
-				"semeru": "IBM Semeru (OpenJ9)",
-				"semeruHint": "OpenJ9-Virtual-Machine. Verwendet weniger RAM, nützlich auf Systemen mit wenig Arbeitsspeicher."
+				"graalvmHint": "Graal-JIT-Compiler, oft schneller mit Mods. JDK für Java 17 und neuer."
 			},
 			"providersCredit": "Java-Runtimes bereitgestellt von Azul, Eclipse Temurin, BellSoft, Amazon, Microsoft, IBM und GraalVM über foojay.",
 			"java4shellWarning": "Betroffen von CVE-2026-114938. Deinstalliere und installiere erneut, um einen korrigierten Build zu erhalten.",
-			"javaPathPlaceholder": "Path to Java",
-			"envVarKeyPlaceholder": "KEY",
-			"envVarValuePlaceholder": "VALUE"
+			"javaPathPlaceholder": "Pfad zu Java",
+			"envVarKeyPlaceholder": "SCHLÜSSEL",
+			"envVarValuePlaceholder": "WERT"
 		},
 		"interface": {
 			"title": "Benutzeroberfläche",
@@ -296,7 +290,7 @@
 			"purgeConfirmTitle": "Alle gemeinsamen Dateien löschen?",
 			"purgeConfirmDesc": "{size} werden freigegeben. Versionen und Bibliotheken laden sich beim nächsten Spielen automatisch neu herunter.",
 			"changeConfirmTitle": "Speicherort der gemeinsamen Dateien ändern?",
-			"changeConfirmDesc": "Der neue Ordner muss leer sein: sein Inhalt wird gelöscht ({size} erkannt). Es wird nichts kopiert oder neu heruntergeladen, bis du eine Instanz startest.",
+			"changeConfirmDesc": "Alles im neuen Ordner wird gelöscht. Deine aktuellen Dateien werden nicht kopiert.",
 			"pickTitle": "Wähle den neuen gemeinsamen Ordner",
 			"purging": "Wird gelöscht…",
 			"purged": "{size} freigegeben ({files})",
@@ -330,8 +324,8 @@
 	"main": {
 		"noInstanceTitle": "Keine Instanz ausgewählt",
 		"noInstanceDesc": "Wähle eine Instanz aus der Seitenleiste, um zu beginnen",
-		"dropOverlayTitle": "Drop your modpack or theme here",
-		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
+		"dropOverlayTitle": "Lege dein Modpack oder Theme hier ab",
+		"dropOverlayDesc": "Die Dateien .mrpack und .zip werden automatisch importiert"
 	},
 	"sidebar": {
 		"yourInstances": "Deine Instanzen",
@@ -371,9 +365,9 @@
 		"pin": "Anheften",
 		"unpin": "Lösen",
 		"pinned": "Angeheftete Instanz",
-		"downloadComplete": "Download complete",
-		"downloadFailed": "Download failed",
-		"createShortcut": "Create shortcut"
+		"downloadComplete": "Download abgeschlossen",
+		"downloadFailed": "Download fehlgeschlagen",
+		"createShortcut": "Verknüpfung erstellen"
 	},
 	"userMenu": {
 		"title": "Benutzerprofil",
@@ -402,7 +396,7 @@
 			"fromLauncher": "Vom Launcher",
 			"withCode": "Mit einem Authentifizierungscode",
 			"otherMethod": "Andere Methode wählen",
-			"errorTitle": "Authentication error"
+			"errorTitle": "Authentifizierungsfehler"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib Injector",
@@ -468,29 +462,9 @@
 			"rateLimitTitle": "Zu viele Änderungen",
 			"rateLimitMessage": "Du änderst zu schnell. Warte ein paar Sekunden, bevor du es erneut versuchst.",
 			"none": "Keine",
-			"skinCloset": {
-				"title": "Skin-Schrank",
-				"savedSkins": "Gespeicherte Skins",
-				"noSavedSkins": "Du hast noch keine Skins gespeichert.",
-				"equipSkin": "Ausrüsten",
-				"renameSkin": "Umbenennen",
-				"deleteSkin": "Löschen",
-				"saveAlias": "Speichern",
-				"cancelAlias": "Abbrechen",
-				"skinNamePlaceholder": "Skin-Name",
-				"addedTitle": "Skin gespeichert",
-				"addedDesc": "Der Skin wurde in deinen Schrank gelegt.",
-				"removedTitle": "Skin entfernt",
-				"removedDesc": "Der Skin wurde aus deinem Schrank entfernt.",
-				"equippedTitle": "Skin ausgerüstet",
-				"equippedDesc": "Der Skin wurde erfolgreich angewendet.",
-				"renamedTitle": "Skin umbenannt",
-				"renamedDesc": "Der Skin-Name wurde aktualisiert."
-			},
 			"uploadHint": "Ziehe deinen Skin hierher oder klicke zum Hochladen",
 			"modelDetected": "Vom Skin erkannt. Du kannst es ändern.",
 			"rotate": "Drehen",
-			"walk": "Gehen",
 			"eyesMove": "Augen bewegen (im Spiel bewegen sie sich nur mit dem Ressourcenpaket Fresh Moves)",
 			"catalog": {
 				"open": "Katalog",
@@ -536,9 +510,9 @@
 			},
 			"classicLocked": "Ein schlanker Skin (Alex) kann nicht als Klassisch (Steve) gespeichert werden.",
 			"modelLockedSlim": "Schlanker Skin (Alex): Kann nicht zu Klassisch geändert werden, um schwarze Streifen an den Armen zu vermeiden.",
-			"noActiveSkin": "No active skin",
-			"textureLoadError": "Could not load texture: {url}",
-			"textureLoadErrorEmbedded": "Could not load the embedded texture"
+			"noActiveSkin": "Kein aktiver Skin",
+			"textureLoadError": "Textur konnte nicht geladen werden: {url}",
+			"textureLoadErrorEmbedded": "Die eingebettete Textur konnte nicht geladen werden"
 		},
 		"accountSetup": {
 			"title": "Konto hinzufügen",
@@ -676,9 +650,9 @@
 		"screenshots": {
 			"title": "Screenshots",
 			"empty": "Keine Screenshots",
-			"deleteConfirm": "Are you sure you want to delete this screenshot?",
-			"delete": "Delete",
-			"fullSize": "Full size"
+			"deleteConfirm": "Möchtest du diesen Screenshot wirklich löschen?",
+			"delete": "Löschen",
+			"fullSize": "Volle Größe"
 		},
 		"console": {
 			"placeholder": "Starte die Instanz, um die Konsolenausgabe zu sehen",
@@ -868,7 +842,7 @@
 		"sortNewest": "Neueste",
 		"detailsTitle": "Details",
 		"removeIcon": "Symbol entfernen",
-		"importedName": "Imported"
+		"importedName": "Importiert"
 	},
 	"themes": {
 		"importSuccess": "Theme importiert",
@@ -883,9 +857,9 @@
 			"background": "Hintergrund: {width} x {height} Pixel, ungefähr {mib} MiB für ein dekodiertes RGBA-Bild (4 Bytes/Pixel). Der tatsächliche Speicherverbrauch variiert und kann höher sein."
 		},
 		"builtin": {
-			"dark": "Dark",
+			"dark": "Dunkel",
 			"lima": "Lima",
-			"light": "Light"
+			"light": "Hell"
 		}
 	},
 	"downloadProgress": {
@@ -957,7 +931,7 @@
 			"active": "Aktives Konto: {name}",
 			"later": "Du kannst auch auf Weiter klicken und dein Konto später einrichten."
 		},
-		"stepLabel": "Step {step}",
+		"stepLabel": "Schritt {step}",
 		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization."
 	},
 	"errors": {
@@ -1011,7 +985,7 @@
 		"INST_OPTIONS_EXISTS": "Diese Instanz hat bereits eine options.txt",
 		"INST_LEGACY_ASSETS": "Die Assets dieser Version konnten nicht vorbereitet werden: {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}"
+		"INST_LEGACY_FORGE": "Legacy Forge konnte nicht vorbereitet werden: {error}"
 	},
 	"versionDownloader": {
 		"title": "Versionen herunterladen",
@@ -1117,39 +1091,6 @@
 			"noSelection": "Wähle einen Mod aus, um Details anzuzeigen",
 			"by": "von",
 			"installedLabel": "Bereits installiert",
-			"dependencies": {
-				"title": "{title} installieren",
-				"resolving": "Abhängigkeiten werden aufgelöst...",
-				"noDependencies": "Keine zusätzlichen Abhängigkeiten. {title} wird installiert.",
-				"conflictsTitle": "Abhängigkeitskonflikte",
-				"include": "Einbeziehen",
-				"installed": "Installiert",
-				"cancel": "Abbrechen",
-				"install": "{count} Dateien installieren",
-				"installSingle": "1 Datei installieren",
-				"dependencyKind": {
-					"required": "erforderlich",
-					"optional": "optional",
-					"embedded": "eingebettet",
-					"incompatible": "inkompatibel"
-				},
-				"conflictsBlocked": "Konflikte, die die Installation blockieren",
-				"requestedBy": "Angefordert von {names}",
-				"conflictType": {
-					"version_mismatch": "andere Version",
-					"incompatible": "inkompatibel",
-					"missing": "fehlt",
-					"disabled": "deaktiviert",
-					"unresolved": "keine kompatible Version"
-				},
-				"conflictHint": {
-					"incompatible": "{name} ist aktiviert und mit diesem Mod inkompatibel. Deaktiviere {name}, damit das Spiel nicht abstürzt.",
-					"missing": "Installiere {name}, bevor du diesen Mod hinzufügst.",
-					"disabled": "{name} ist deaktiviert. Aktiviere {name} vor der Installation.",
-					"version": "{name} ist bereits mit einer anderen Version installiert; sie wird durch die benötigte ersetzt.",
-					"versionInstalled": "{name} ist mit Version {version} installiert und dieser Mod benötigt eine andere; sie wird ersetzt."
-				}
-			},
 			"projectInfo": "Projektinformationen",
 			"selectedVersion": "Ausgewählte Version",
 			"modSource": "Mod-Quelle",
@@ -1219,8 +1160,8 @@
 			"loadingMore": "Weitere Ergebnisse werden geladen…",
 			"endResults": "Du hast alle Ergebnisse gesehen",
 			"searchError": "Die Suche konnte nicht abgeschlossen werden. Bitte versuche es erneut.",
-			"localError": "Could not load local items.",
-			"detailsError": "Could not load project details."
+			"localError": "Lokale Elemente konnten nicht geladen werden.",
+			"detailsError": "Projektdetails konnten nicht geladen werden."
 		},
 		"categories": {
 			"adventure": "Abenteuer",
@@ -1240,11 +1181,8 @@
 			"noCompatibleVersion": "Keine Version unterstützt die Minecraft-Version und den Loader dieser Instanz.",
 			"noDownload": "Der Download für {name} konnte nicht aufgelöst werden.",
 			"fileExists": "{name} existiert bereits. Aktualisiere die Liste oder prüfe die installierten Versionen.",
-			"disabledDependency": "Die Abhängigkeit {name} ist deaktiviert. Aktiviere sie vor der Installation.",
-			"conflict": "Dieser Mod ist inkompatibel mit {name}, der bereits installiert ist.",
-			"dependencyConflict": "Die Abhängigkeiten erfordern widersprüchliche Versionen. Prüfe die Details des Mods.",
 			"instanceChanged": "Die Instanzversion hat sich geändert. Versuche die Installation erneut.",
-			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\"."
+			"noRedistribution": "Der Autor dieses Mods erlaubt keine Downloads von anderen Launchern. Lade es von CurseForge herunter und importiere es über \"Dateien hinzufügen\"."
 		},
 		"modVersions": {
 			"update": "Aktualisieren",
@@ -1257,7 +1195,6 @@
 			"skippedHint": "Pack-Mods, Dateien ohne identifizierten Anbieter, Versionen ohne kompatible Updates und abgebrochene Aufgaben werden übersprungen.",
 			"cancelPending": "Verbleibende abbrechen",
 			"cancelled": "Verbleibende Updates wurden abgebrochen.",
-			"duplicateProject": "Es sind mehrere Versionen dieses Mods installiert. Wähle vor dem Aktualisieren aus, welche behalten werden soll.",
 			"current": "Installiert",
 			"compatible": "Kompatibel",
 			"check": "Auf Updates prüfen",
@@ -1268,31 +1205,29 @@
 			"unidentified": "Diese Datei wurde noch nicht mit Modrinth oder CurseForge verknüpft. Ihre Versionen können nicht geprüft werden.",
 			"incompatible": "Diese Version ist nicht mit der Minecraft-Version und dem Loader der Instanz kompatibel.",
 			"busy": "Warte, bis der aktuelle Mod-Vorgang abgeschlossen ist.",
-			"missingTarget": "Die Auswahl enthält keine gültige Version des Mods.",
-			"previewTitle": "Version von {title} ändern",
-			"confirm": "Änderung anwenden ({count} Dateien)"
+			"missingTarget": "Die Auswahl enthält keine gültige Version des Mods."
 		},
 		"dependencies": {
-			"title": "Dependencies",
-			"subtitle": "\"{name}\" needs these add-ons to work.",
-			"installed": "Already installed",
-			"disabled": "Disabled",
-			"enable": "Enable",
-			"requiredSection": "Required",
+			"title": "Abhängigkeiten",
+			"subtitle": "\"{name}\" benötigt diese Erweiterungen, um zu funktionieren.",
+			"installed": "Bereits installiert",
+			"disabled": "Deaktiviert",
+			"enable": "Aktivieren",
+			"requiredSection": "Erforderlich",
 			"optionalSection": "Optional",
 			"optional": "Optional",
-			"select": "Select {name}",
+			"select": "{name} auswählen",
 			"release": "Release",
 			"beta": "Beta",
 			"alpha": "Alpha",
-			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
-			"missingFile": "The installed file for this dependency was not found.",
-			"unavailable": "Unavailable",
-			"willInstall": "Will install",
-			"none": "No dependencies were found.",
-			"loading": "Looking up dependencies…",
-			"blocked": "A selected dependency is missing. The installation cannot continue.",
-			"install": "Install {count} files"
+			"pinnedMismatch": "Die vom Autor festgelegte Version ist inkompatibel; stattdessen wird {version} verwendet.",
+			"missingFile": "Die installierte Datei für diese Abhängigkeit wurde nicht gefunden.",
+			"unavailable": "Nicht verfügbar",
+			"willInstall": "Wird installiert",
+			"none": "Es wurden keine Abhängigkeiten gefunden.",
+			"loading": "Abhängigkeiten werden gesucht…",
+			"blocked": "Eine ausgewählte Abhängigkeit fehlt. Die Installation kann nicht fortgesetzt werden.",
+			"install": "{count} Dateien installieren"
 		}
 	},
 	"notifications": {
@@ -1300,7 +1235,7 @@
 		"exportSuccess": "Instanz exportiert nach {path}",
 		"exportingTitle": "Instanz wird exportiert",
 		"exportingMessage": "Komprimiere {name}...",
-		"copyMessage": "Copy message"
+		"copyMessage": "Nachricht kopieren"
 	},
 	"updater": {
 		"title": "Cubic Launcher aktualisieren",
@@ -1524,10 +1459,10 @@
 		"retry": "Erneut versuchen",
 		"cancel": "Abbrechen",
 		"export": ".mrpack exportieren",
-		"description": "Description",
+		"description": "Beschreibung",
 		"format": "Format",
-		"filesLabel": "Files",
-		"fileCount": "{count} mods/files"
+		"filesLabel": "Dateien",
+		"fileCount": "{count} Mods/Dateien"
 	},
 	"modpack": {
 		"title": "Modpack",
@@ -1575,7 +1510,7 @@
 		"close": "Schließen",
 		"readError": "Die Modpack-Datei konnte nicht gelesen werden.",
 		"changeSource": "Ändern",
-		"previewUnavailable": "The modpack preview is no longer available."
+		"previewUnavailable": "Die Modpack-Vorschau ist nicht mehr verfügbar."
 	},
 	"optionsProfiles": {
 		"title": "options.txt-Profile",
@@ -1759,7 +1694,7 @@
 			"crash_repeated": "Die Instanz ist bei {runs} Starts hintereinander abgestürzt ({cause})",
 			"crash_without_report": "Die Instanz wurde mit einem Absturz beendet, aber ohne Absturzbericht",
 			"crash_launch_error": "Dieser Absturz wurde vom Launcher verursacht, nicht vom Spiel",
-			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}"
+			"java_outdated": "Diese Instanz verwendet Java {current}, aber diese Version benötigt Java {required}"
 		},
 		"actions": {
 			"reinstallVersion": "Version neu installieren",
@@ -1768,7 +1703,7 @@
 			"openMods": "Mods öffnen",
 			"openWorlds": "Welten öffnen",
 			"generic": "Beheben",
-			"selectJava": "Choose Java {version}"
+			"selectJava": "Java {version} auswählen"
 		},
 		"reports": {
 			"title": "Absturzberichte",
@@ -1820,7 +1755,7 @@
 				"auth_skin": "Dein Profil oder Skin konnte nicht geladen werden (die Sitzung ist weiterhin gültig)",
 				"mods_sodium_graphics": "Ein Grafik-Mod (Sodium, Iris, OptiFine…) ist fehlgeschlagen",
 				"graphics_xrandr_missing": "Der Befehl xrandr wurde nicht gefunden; er ist für die Erkennung der Anzeigemodi erforderlich",
-				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)"
+				"graphics_native_failed": "Das Spiel konnte eine native Bibliothek (LWJGL oder AWT) nicht laden"
 			},
 			"loader": "Loader"
 		},
@@ -1828,75 +1763,75 @@
 			"crashOriginLauncher": "Der letzte Start hat das Spiel nie geöffnet; das Problem liegt in den Dateien der Instanz (siehe Warnungen oben)."
 		},
 		"help": {
-			"title": "How to fix it",
-			"openNatives": "Open the natives folder",
+			"title": "So behebst du es",
+			"openNatives": "Den natives-Ordner öffnen",
 			"nativeLibraries": {
 				"updateLauncher": {
-					"title": "Update the launcher to 38.0.2 or newer"
+					"title": "Aktualisiere den Launcher auf 38.0.2 oder neuer"
 				},
 				"deleteNatives": {
-					"title": "Delete the native libraries"
+					"title": "Die nativen Bibliotheken löschen"
 				},
 				"repairInstance": {
-					"title": "Repair the instance"
+					"title": "Die Instanz reparieren"
 				},
 				"steps": {
-					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
-					"repairOpen": "Open the instance settings and press Repair.",
-					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
-					"nativesPath": "Close the game and open the folder {nativesDir}.",
-					"deleteFolder": "Delete the folder for version {version} inside natives.",
-					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+					"update": "Installiere CubicLauncher 38.0.2 oder neuer: Ab dieser Version werden die nativen Bibliotheken beim Start erneut extrahiert.",
+					"repairOpen": "Öffne die Instanzeinstellungen und wähle Reparieren.",
+					"repairRun": "Version {version} wird gelöscht und erneut heruntergeladen; die nativen Bibliotheken werden noch einmal extrahiert.",
+					"nativesPath": "Schließe das Spiel und öffne den Ordner {nativesDir}.",
+					"deleteFolder": "Lösche den Ordner für Version {version} innerhalb von natives.",
+					"relaunch": "Starte das Spiel erneut: Der Launcher extrahiert die nativen Bibliotheken erneut aus den Versionsdateien."
 				}
 			}
 		}
 	},
 	"shortcut": {
-		"title": "Create shortcut",
-		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
+		"title": "Verknüpfung erstellen",
+		"description": "Wähle, wo die Verknüpfung platziert werden soll, die diese Instanz ohne Öffnen des Launchers startet.",
 		"desktop": "Desktop",
-		"desktopHint": "Adds a shortcut to your desktop.",
-		"applications": "Applications menu",
-		"applicationsHint": "Adds the shortcut to the applications menu.",
-		"create": "Create",
-		"cancel": "Cancel",
-		"existing": "Existing shortcuts",
-		"loading": "Loading…",
-		"count": "{count} shortcut(s)",
-		"none": "This instance has no shortcuts yet.",
-		"delete": "Delete shortcut",
-		"createdTitle": "Shortcut created",
-		"createdMessage": "Created a shortcut for {name}.",
-		"deletedTitle": "Shortcut deleted",
-		"deletedMessage": "Deleted the shortcut {name}."
+		"desktopHint": "Fügt eine Verknüpfung auf dem Desktop hinzu.",
+		"applications": "Anwendungsmenü",
+		"applicationsHint": "Fügt die Verknüpfung zum Anwendungsmenü hinzu.",
+		"create": "Erstellen",
+		"cancel": "Abbrechen",
+		"existing": "Vorhandene Verknüpfungen",
+		"loading": "Wird geladen…",
+		"count": "{count} Verknüpfung(en)",
+		"none": "Diese Instanz hat noch keine Verknüpfungen.",
+		"delete": "Verknüpfung löschen",
+		"createdTitle": "Verknüpfung erstellt",
+		"createdMessage": "Verknüpfung für {name} erstellt.",
+		"deletedTitle": "Verknüpfung gelöscht",
+		"deletedMessage": "Verknüpfung {name} gelöscht."
 	},
 	"discord": {
 		"presence": {
-			"idle": "Browsing the launcher",
-			"playing": "Playing {name}"
+			"idle": "Durch den Launcher stöbern",
+			"playing": "Spielt {name}"
 		}
 	},
 	"crashHandler": {
-		"title": "CubicLauncher has stopped working",
-		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
-		"reasonLabel": "Reason",
-		"componentLabel": "Affected component",
+		"title": "CubicLauncher funktioniert nicht mehr",
+		"lead": "Der Launcher wurde unerwartet beendet. Minecraft, Java und deine Instanzen wurden nicht beeinträchtigt.",
+		"reasonLabel": "Grund",
+		"componentLabel": "Betroffene Komponente",
 		"versionLabel": "Version",
-		"timeLabel": "Date and time",
-		"exitCodeLabel": "Exit code",
-		"incidentLabel": "Incident",
-		"technicalSummary": "Technical information",
-		"reportLocation": "Report location",
-		"reportUnavailable": "The report could not be written to disk.",
-		"unknown": "Unknown",
-		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
-		"restart": "Restart CubicLauncher",
-		"copy": "Copy information",
-		"copyDone": "Information copied to the clipboard.",
-		"copyFailed": "The information could not be copied.",
-		"openReport": "Open report",
-		"openFolder": "Open reports folder",
-		"reportIssue": "Report issue on GitHub",
-		"close": "Close"
+		"timeLabel": "Datum und Uhrzeit",
+		"exitCodeLabel": "Exit-Code",
+		"incidentLabel": "Vorfall",
+		"technicalSummary": "Technische Informationen",
+		"reportLocation": "Speicherort des Berichts",
+		"reportUnavailable": "Der Bericht konnte nicht auf dem Datenträger gespeichert werden.",
+		"unknown": "Unbekannt",
+		"loopWarning": "CubicLauncher ist beim Start {count} Mal hintereinander fehlgeschlagen. Prüfe den Bericht, bevor du ihn erneut startest.",
+		"restart": "CubicLauncher neu starten",
+		"copy": "Informationen kopieren",
+		"copyDone": "Informationen in die Zwischenablage kopiert.",
+		"copyFailed": "Die Informationen konnten nicht kopiert werden.",
+		"openReport": "Bericht öffnen",
+		"openFolder": "Berichtsordner öffnen",
+		"reportIssue": "Problem auf GitHub melden",
+		"close": "Schließen"
 	}
 }

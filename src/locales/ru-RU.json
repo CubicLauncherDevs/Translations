@@ -18,10 +18,10 @@
 		"retry": "Повторить",
 		"cancel": "Отмена",
 		"export": "Экспортировать .mrpack",
-		"description": "Description",
-		"format": "Format",
-		"filesLabel": "Files",
-		"fileCount": "{count} mods/files"
+		"description": "Описание",
+		"format": "Формат",
+		"filesLabel": "Файлы",
+		"fileCount": "{count} модов/файлов"
 	},
 	"modpack": {
 		"title": "Сборка модов",
@@ -69,10 +69,10 @@
 		"close": "Закрыть",
 		"readError": "Не удалось прочитать файл сборки модов.",
 		"changeSource": "Изменить",
-		"previewUnavailable": "The modpack preview is no longer available."
+		"previewUnavailable": "Предварительный просмотр модпака больше недоступен."
 	},
 	"id": "ru-RU",
-	"version": "1.1.0",
+	"version": "1.2.0",
 	"migration": {
 		"title": "Перенос",
 		"description": "Перенесите экземпляры в CubicLauncher: миры, моды, настройки и сборки. Данные копируются, оригиналы сохраняются. Войдите в свои аккаунты через CubicLauncher.",
@@ -236,7 +236,7 @@
 		"edit": "Изменить",
 		"retry": "Повторить",
 		"resizePanel": "Изменить размер панели",
-		"select": "Select..."
+		"select": "Выбрать..."
 	},
 	"languages": {
 		"es": "Испанский",
@@ -341,7 +341,7 @@
 			"purgeConfirmTitle": "Удалить все общие файлы?",
 			"purgeConfirmDesc": "Будет освобождено {size}. Версии и библиотеки загрузятся снова при следующей игре.",
 			"changeConfirmTitle": "Изменить расположение общих файлов?",
-			"changeConfirmDesc": "Новая папка должна быть пустой: её содержимое будет удалено (обнаружено: {size}). Ничего не копируется и не загружается до запуска экземпляра.",
+			"changeConfirmDesc": "Всё в новой папке будет удалено. Ваши текущие файлы не будут скопированы.",
 			"pickTitle": "Выберите новую общую папку",
 			"purging": "Удаление…",
 			"purged": "Освобождено {size} ({files})",
@@ -488,7 +488,7 @@
 			"creditMadeBy": "создан",
 			"creditAnd": "и",
 			"creditSuffix": "(mitkomm)",
-			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
+			"forkNotice": "Если вы распространяете изменённую версию, дайте ссылку на этот репозиторий и укажите авторство CubicLauncher."
 		},
 		"java": {
 			"configTitle": "Конфигурация Java",
@@ -530,9 +530,9 @@
 			},
 			"providersCredit": "Java runtimes provided by Azul, Eclipse Temurin, BellSoft и GraalVM through foojay.",
 			"java4shellWarning": "Затронуто CVE-2026-114938. Удалите и установите заново, чтобы получить исправленную сборку.",
-			"javaPathPlaceholder": "Path to Java",
-			"envVarKeyPlaceholder": "KEY",
-			"envVarValuePlaceholder": "VALUE"
+			"javaPathPlaceholder": "Путь к Java",
+			"envVarKeyPlaceholder": "КЛЮЧ",
+			"envVarValuePlaceholder": "ЗНАЧЕНИЕ"
 		},
 		"launcherCache": {
 			"title": "Кэш лаунчера",
@@ -599,8 +599,8 @@
 	"main": {
 		"noInstanceTitle": "Инстанс не выбран",
 		"noInstanceDesc": "Выберите экземпляр на боковой панели, чтобы начать",
-		"dropOverlayTitle": "Drop your modpack or theme here",
-		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
+		"dropOverlayTitle": "Перетащите сюда свой модпак или тему",
+		"dropOverlayDesc": "Файлы .mrpack и .zip будут импортированы автоматически"
 	},
 	"sidebar": {
 		"yourInstances": "Ваши экземпляры",
@@ -640,9 +640,9 @@
 		"pin": "Закрепить",
 		"unpin": "Открепить",
 		"pinned": "Закреплённый экземпляр",
-		"downloadComplete": "Download complete",
-		"downloadFailed": "Download failed",
-		"createShortcut": "Create shortcut"
+		"downloadComplete": "Загрузка завершена",
+		"downloadFailed": "Ошибка загрузки",
+		"createShortcut": "Создать ярлык"
 	},
 	"userMenu": {
 		"title": "Профиль пользователя",
@@ -720,27 +720,7 @@
 			"rateLimitMessage": "Вы меняете слишком быстро. Подождите несколько секунд и повторите попытку.",
 			"unequipPending": "Плащ снят (ожидает сохранения)",
 			"modelDetected": "Определено по скину. Можно изменить.",
-			"skinCloset": {
-				"title": "Гардероб скинов",
-				"savedSkins": "Сохранённые скины",
-				"noSavedSkins": "Вы ещё не сохраняли скины.",
-				"equipSkin": "Надеть",
-				"renameSkin": "Переименовать",
-				"deleteSkin": "Удалить",
-				"saveAlias": "Сохранить",
-				"cancelAlias": "Отмена",
-				"skinNamePlaceholder": "Название скина",
-				"addedTitle": "Скин сохранён",
-				"addedDesc": "Скин добавлен в гардероб.",
-				"removedTitle": "Скин удалён",
-				"removedDesc": "Скин удалён из гардероба.",
-				"equippedTitle": "Скин надет",
-				"equippedDesc": "Скин успешно применён.",
-				"renamedTitle": "Скин переименован",
-				"renamedDesc": "Название скина обновлено."
-			},
 			"rotate": "Вращение",
-			"walk": "Ходьба",
 			"eyesMove": "Двигать глазами (в игре глаза двигаются только с ресурс-паком Fresh Moves)",
 			"catalog": {
 				"open": "Каталог",
@@ -786,9 +766,9 @@
 			},
 			"classicLocked": "Тонкий скин (Alex) нельзя сохранить как классический (Steve).",
 			"modelLockedSlim": "Тонкий скин (Alex): на классический не переключить, иначе на руках появятся чёрные полосы.",
-			"noActiveSkin": "No active skin",
-			"textureLoadError": "Could not load texture: {url}",
-			"textureLoadErrorEmbedded": "Could not load the embedded texture"
+			"noActiveSkin": "Нет активного скина",
+			"textureLoadError": "Не удалось загрузить текстуру: {url}",
+			"textureLoadErrorEmbedded": "Не удалось загрузить встроенную текстуру"
 		},
 		"authModal": {
 			"title": "Вход через Microsoft",
@@ -803,7 +783,7 @@
 			"fromLauncher": "Из лаунчера",
 			"withCode": "С кодом аутентификации",
 			"otherMethod": "Выбрать другой способ",
-			"errorTitle": "Authentication error"
+			"errorTitle": "Ошибка аутентификации"
 		},
 		"elySkin": {
 			"title": "Скин Ely.by",
@@ -956,9 +936,9 @@
 		"screenshots": {
 			"title": "Скриншоты",
 			"empty": "Скриншоты не найдены",
-			"deleteConfirm": "Are you sure you want to delete this screenshot?",
-			"delete": "Delete",
-			"fullSize": "Full size"
+			"deleteConfirm": "Вы уверены, что хотите удалить этот скриншот?",
+			"delete": "Удалить",
+			"fullSize": "Полный размер"
 		},
 		"console": {
 			"placeholder": "Запустите экземпляр, чтобы увидеть вывод консоли",
@@ -1092,7 +1072,7 @@
 		"presetsLabel": "Начать с шаблона",
 		"editor": {
 			"title": "Редактор параметров",
-			"visual": "Визуально",
+			"visual": "Визуальный",
 			"advanced": "Дополнительно",
 			"advancedHint": "Редактируйте файл options.txt напрямую. Неизвестные строки (привязки клавиш, моды и т. д.) сохраняются.",
 			"default": "По умолчанию",
@@ -1110,7 +1090,7 @@
 		},
 		"presets": {
 			"vanilla": {
-				"name": "Ванильные",
+				"name": "Ванилла",
 				"description": "Параметры Minecraft по умолчанию."
 			},
 			"performance": {
@@ -1152,7 +1132,7 @@
 			"particles": "Частицы",
 			"particles_0": "Все",
 			"particles_1": "Меньше",
-			"particles_2": "Минимум",
+			"particles_2": "Минимально",
 			"renderClouds": "Облака",
 			"renderClouds_true": "Красивые",
 			"renderClouds_fast": "Быстрые",
@@ -1299,7 +1279,7 @@
 		"backBtn": "Назад",
 		"stepInfo": "Информация",
 		"stepVersion": "Версия",
-		"importedName": "Imported"
+		"importedName": "Импортировано"
 	},
 	"themes": {
 		"importSuccess": "Тема импортирована",
@@ -1314,9 +1294,9 @@
 			"background": "Фон: {width} x {height} пикселей, примерно {mib} МиБ для одного декодированного изображения RGBA (4 байта/пиксель). Фактическое использование памяти может отличаться и быть выше."
 		},
 		"builtin": {
-			"dark": "Dark",
+			"dark": "Тёмная",
 			"lima": "Lima",
-			"light": "Light"
+			"light": "Светлая"
 		}
 	},
 	"downloadProgress": {
@@ -1388,7 +1368,7 @@
 		"viewLicense": "Просмотреть полную лицензию",
 		"acceptLicense": "Я принимаю условия лицензии",
 		"acceptLicenseNote": "Установите флажок, чтобы продолжить.",
-		"stepLabel": "Step {step}",
+		"stepLabel": "Шаг {step}",
 		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization."
 	},
 	"notifications": {
@@ -1396,7 +1376,7 @@
 		"exportSuccess": "Экземпляр экспортирован в {path}",
 		"exportingTitle": "Экспорт экземпляра",
 		"exportingMessage": "Сжатие {name}...",
-		"copyMessage": "Copy message"
+		"copyMessage": "Копировать сообщение"
 	},
 	"errors": {
 		"INST_MOD_ICONS": "Не удалось загрузить значки модов: {error}",
@@ -1449,7 +1429,7 @@
 		"GENERIC": "Произошла непредвиденная ошибка: {error}",
 		"INST_LEGACY_ASSETS": "Не удалось подготовить ресурсы этой версии: {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}"
+		"INST_LEGACY_FORGE": "Не удалось подготовить Legacy Forge: {error}"
 	},
 	"versionDownloader": {
 		"descriptions": {
@@ -1497,11 +1477,8 @@
 			"noCompatibleVersion": "No version supports this instance's Minecraft version и loader.",
 			"noDownload": "Не удалось определить загрузку для {name}.",
 			"fileExists": "{name} уже существует. Обновите список или проверьте установленные версии.",
-			"disabledDependency": "Зависимость {name} отключена. Включите её перед установкой.",
-			"conflict": "This mod is несовместимая with {name}, which is already installed.",
-			"dependencyConflict": "Зависимости требуют конфликтующие версии. Просмотрите данные мода.",
 			"instanceChanged": "Версия экземпляра изменилась. Попробуйте установить снова.",
-			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\"."
+			"noRedistribution": "Автор этого мода не разрешает загрузку из других лаунчеров. Скачайте его с CurseForge и импортируйте через «Добавить файлы»."
 		},
 		"modVersions": {
 			"update": "Обновить",
@@ -1514,7 +1491,6 @@
 			"skippedHint": "Pack mods, files without an identified provider, versions without compatible updates, и cancelled tasks are skipped.",
 			"cancelPending": "Отменить остальные",
 			"cancelled": "Оставшиеся обновления отменены.",
-			"duplicateProject": "Установлено несколько версий этого мода. Перед обновлением выберите, какую оставить.",
 			"current": "Установлено",
 			"compatible": "Совместимо",
 			"check": "Проверить обновления",
@@ -1525,9 +1501,7 @@
 			"unidentified": "Этот файл ещё не связан с Modrinth или CurseForge. Его версии нельзя проверить.",
 			"incompatible": "This version is not compatible with the instance's Minecraft version и loader.",
 			"busy": "Дождитесь завершения текущей операции с модом.",
-			"missingTarget": "Выбор не содержит допустимой версии мода.",
-			"previewTitle": "Изменить версию: {title}",
-			"confirm": "Применить изменение ({count} files)"
+			"missingTarget": "Выбор не содержит допустимой версии мода."
 		},
 		"manage": {
 			"title": "Управление установленным содержимым",
@@ -1573,8 +1547,8 @@
 			"loadingMore": "Загрузка дополнительных results…",
 			"endResults": "You've seen all the результатов",
 			"searchError": "The search could not be завершено. Please try again.",
-			"localError": "Could not load local items.",
-			"detailsError": "Could not load project details."
+			"localError": "Не удалось загрузить локальные элементы.",
+			"detailsError": "Не удалось загрузить сведения о проекте."
 		},
 		"categories": {
 			"adventure": "Приключение",
@@ -1675,62 +1649,29 @@
 			"openOnModrinth": "Открыть на Modrinth",
 			"openOnCurseForge": "Открыть на CurseForge",
 			"noSelection": "Выберите мод, чтобы просмотреть его данные",
-			"by": "от",
-			"dependencies": {
-				"title": "Установить {title}",
-				"resolving": "Разрешение зависимостей...",
-				"noDependencies": "Дополнительных зависимостей нет. {title} will be installed.",
-				"conflictsTitle": "Конфликты зависимостей",
-				"include": "Включить",
-				"installed": "Установлено",
-				"cancel": "Отмена",
-				"install": "Установить {count} files",
-				"installSingle": "Установить 1 file",
-				"dependencyKind": {
-					"required": "обязательная",
-					"optional": "необязательная",
-					"embedded": "встроенная",
-					"incompatible": "несовместимая"
-				},
-				"conflictsBlocked": "Конфликты, блокирующие установку",
-				"requestedBy": "Требуется для {names}",
-				"conflictType": {
-					"version_mismatch": "другая версия",
-					"incompatible": "несовместимо",
-					"missing": "отсутствует",
-					"disabled": "отключено",
-					"unresolved": "нет совместимой версии"
-				},
-				"conflictHint": {
-					"incompatible": "{name} включён и несовместим с этим модом. Отключите его, чтобы игра не сломалась.",
-					"missing": "Установите {name} перед добавлением этого мода.",
-					"disabled": "{name} отключён. Включите его перед установкой.",
-					"version": "{name} уже установлен другой версией; она будет заменена требуемой.",
-					"versionInstalled": "{name} установлен в версии {version}, а этому моду нужна другая; она будет заменена."
-				}
-			}
+			"by": "от"
 		},
 		"dependencies": {
-			"title": "Dependencies",
-			"subtitle": "\"{name}\" needs these add-ons to work.",
-			"installed": "Already installed",
-			"disabled": "Disabled",
-			"enable": "Enable",
-			"requiredSection": "Required",
-			"optionalSection": "Optional",
-			"optional": "Optional",
-			"select": "Select {name}",
-			"release": "Release",
-			"beta": "Beta",
-			"alpha": "Alpha",
-			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
-			"missingFile": "The installed file for this dependency was not found.",
-			"unavailable": "Unavailable",
-			"willInstall": "Will install",
-			"none": "No dependencies were found.",
-			"loading": "Looking up dependencies…",
-			"blocked": "A selected dependency is missing. The installation cannot continue.",
-			"install": "Install {count} files"
+			"title": "Зависимости",
+			"subtitle": "Для работы \"{name}\" требуются эти дополнения.",
+			"installed": "Уже установлено",
+			"disabled": "Отключено",
+			"enable": "Включить",
+			"requiredSection": "Обязательно",
+			"optionalSection": "Необязательно",
+			"optional": "Необязательно",
+			"select": "Выбрать {name}",
+			"release": "Релиз",
+			"beta": "Бета",
+			"alpha": "Альфа",
+			"pinnedMismatch": "Версия, закреплённая автором, несовместима; вместо неё будет использована {version}.",
+			"missingFile": "Установленный файл для этой зависимости не найден.",
+			"unavailable": "Недоступно",
+			"willInstall": "Будет установлено",
+			"none": "Зависимости не найдены.",
+			"loading": "Поиск зависимостей…",
+			"blocked": "Отсутствует выбранная зависимость. Установка не может продолжиться.",
+			"install": "Установить {count} файлов"
 		}
 	},
 	"diagnostics": {
@@ -1753,7 +1694,7 @@
 			"crash_repeated": "Экземпляр падал {runs} запусков подряд ({cause})",
 			"crash_without_report": "Экземпляр завершился с ошибкой, но без отчёта о сбое",
 			"crash_launch_error": "Сбой вызван лаунчером, а не игрой",
-			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}"
+			"java_outdated": "Этот экземпляр использует Java {current}, но для этой версии требуется Java {required}"
 		},
 		"actions": {
 			"reinstallVersion": "Переустановить версию",
@@ -1762,7 +1703,7 @@
 			"openMods": "Открыть моды",
 			"openWorlds": "Открыть миры",
 			"generic": "Исправить",
-			"selectJava": "Choose Java {version}"
+			"selectJava": "Выбрать Java {version}"
 		},
 		"reports": {
 			"title": "Отчёты о сбоях",
@@ -1814,7 +1755,7 @@
 				"auth_skin": "Не удалось загрузить профиль или скин (сеанс по-прежнему действителен)",
 				"mods_sodium_graphics": "Графический мод (Sodium, Iris, OptiFine…) дал сбой",
 				"graphics_xrandr_missing": "Команда xrandr не найдена; она нужна для определения режимов экрана",
-				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)"
+				"graphics_native_failed": "Игра не смогла загрузить нативную библиотеку (LWJGL или AWT)"
 			},
 			"loader": "Загрузчик"
 		},
@@ -1822,75 +1763,75 @@
 			"crashOriginLauncher": "Последний запуск так и не открыл игру; проблема в файлах экземпляра (см. предупреждения выше)."
 		},
 		"help": {
-			"title": "How to fix it",
-			"openNatives": "Open the natives folder",
+			"title": "Как это исправить",
+			"openNatives": "Открыть папку natives",
 			"nativeLibraries": {
 				"updateLauncher": {
-					"title": "Update the launcher to 38.0.2 or newer"
+					"title": "Обновите лаунчер до 38.0.2 или новее"
 				},
 				"deleteNatives": {
-					"title": "Delete the native libraries"
+					"title": "Удалить нативные библиотеки"
 				},
 				"repairInstance": {
-					"title": "Repair the instance"
+					"title": "Восстановить экземпляр"
 				},
 				"steps": {
-					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
-					"repairOpen": "Open the instance settings and press Repair.",
-					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
-					"nativesPath": "Close the game and open the folder {nativesDir}.",
-					"deleteFolder": "Delete the folder for version {version} inside natives.",
-					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+					"update": "Установите CubicLauncher 38.0.2 или новее: начиная с этой версии нативные библиотеки снова извлекаются при запуске.",
+					"repairOpen": "Откройте настройки экземпляра и нажмите «Восстановить».",
+					"repairRun": "Версия {version} удаляется и загружается заново; нативные библиотеки извлекаются ещё раз.",
+					"nativesPath": "Закройте игру и откройте папку {nativesDir}.",
+					"deleteFolder": "Удалите папку для версии {version} внутри natives.",
+					"relaunch": "Снова запустите игру: лаунчер заново извлечёт нативные библиотеки из файлов версии."
 				}
 			}
 		}
 	},
 	"shortcut": {
-		"title": "Create shortcut",
-		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
-		"desktop": "Desktop",
-		"desktopHint": "Adds a shortcut to your desktop.",
-		"applications": "Applications menu",
-		"applicationsHint": "Adds the shortcut to the applications menu.",
-		"create": "Create",
-		"cancel": "Cancel",
-		"existing": "Existing shortcuts",
-		"loading": "Loading…",
-		"count": "{count} shortcut(s)",
-		"none": "This instance has no shortcuts yet.",
-		"delete": "Delete shortcut",
-		"createdTitle": "Shortcut created",
-		"createdMessage": "Created a shortcut for {name}.",
-		"deletedTitle": "Shortcut deleted",
-		"deletedMessage": "Deleted the shortcut {name}."
+		"title": "Создать ярлык",
+		"description": "Выберите, где разместить ярлык, который запускает этот экземпляр без открытия лаунчера.",
+		"desktop": "Рабочий стол",
+		"desktopHint": "Добавляет ярлык на рабочий стол.",
+		"applications": "Меню приложений",
+		"applicationsHint": "Добавляет ярлык в меню приложений.",
+		"create": "Создать",
+		"cancel": "Отмена",
+		"existing": "Существующие ярлыки",
+		"loading": "Загрузка…",
+		"count": "{count} ярлыков",
+		"none": "У этого экземпляра пока нет ярлыков.",
+		"delete": "Удалить ярлык",
+		"createdTitle": "Ярлык создан",
+		"createdMessage": "Создан ярлык для {name}.",
+		"deletedTitle": "Ярлык удалён",
+		"deletedMessage": "Ярлык {name} удалён."
 	},
 	"discord": {
 		"presence": {
-			"idle": "Browsing the launcher",
-			"playing": "Playing {name}"
+			"idle": "Просмотр лаунчера",
+			"playing": "Играет в {name}"
 		}
 	},
 	"crashHandler": {
-		"title": "CubicLauncher has stopped working",
-		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
-		"reasonLabel": "Reason",
-		"componentLabel": "Affected component",
-		"versionLabel": "Version",
-		"timeLabel": "Date and time",
-		"exitCodeLabel": "Exit code",
-		"incidentLabel": "Incident",
-		"technicalSummary": "Technical information",
-		"reportLocation": "Report location",
-		"reportUnavailable": "The report could not be written to disk.",
-		"unknown": "Unknown",
-		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
-		"restart": "Restart CubicLauncher",
-		"copy": "Copy information",
-		"copyDone": "Information copied to the clipboard.",
-		"copyFailed": "The information could not be copied.",
-		"openReport": "Open report",
-		"openFolder": "Open reports folder",
-		"reportIssue": "Report issue on GitHub",
-		"close": "Close"
+		"title": "CubicLauncher перестал работать",
+		"lead": "Лаунчер неожиданно закрылся. Minecraft, Java и ваши экземпляры не пострадали.",
+		"reasonLabel": "Причина",
+		"componentLabel": "Затронутый компонент",
+		"versionLabel": "Версия",
+		"timeLabel": "Дата и время",
+		"exitCodeLabel": "Код выхода",
+		"incidentLabel": "Инцидент",
+		"technicalSummary": "Техническая информация",
+		"reportLocation": "Расположение отчёта",
+		"reportUnavailable": "Не удалось записать отчёт на диск.",
+		"unknown": "Неизвестно",
+		"loopWarning": "CubicLauncher потерпел сбой {count} раз подряд при запуске. Просмотрите отчёт перед повторным запуском.",
+		"restart": "Перезапустить CubicLauncher",
+		"copy": "Копировать информацию",
+		"copyDone": "Информация скопирована в буфер обмена.",
+		"copyFailed": "Не удалось скопировать информацию.",
+		"openReport": "Открыть отчёт",
+		"openFolder": "Открыть папку отчётов",
+		"reportIssue": "Сообщить о проблеме на GitHub",
+		"close": "Закрыть"
 	}
 }

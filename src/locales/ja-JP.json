@@ -1,6 +1,6 @@
 {
 	"id": "ja-JP",
-	"version": "1.5.0",
+	"version": "1.6.0",
 	"common": {
 		"cancel": "キャンセル",
 		"save": "保存",
@@ -8,7 +8,7 @@
 		"loading": "読み込み中...",
 		"edit": "編集",
 		"resizePanel": "パネルのサイズ変更",
-		"select": "Select..."
+		"select": "選択..."
 	},
 	"languages": {
 		"es": "スペイン語",
@@ -159,7 +159,7 @@
 			"creditSuffix": "（mitkomm）",
 			"openSource": "オープンソース",
 			"reportIssue": "問題を報告",
-			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
+			"forkNotice": "改変版を配布する場合は、このリポジトリへのリンクを記載し、CubicLauncher のクレジットを表示してください。"
 		},
 		"java": {
 			"configTitle": "Java の設定",
@@ -197,19 +197,13 @@
 				"liberica": "BellSoft Liberica",
 				"libericaHint": "BellSoft による長期サポートのビルド。",
 				"graalvm": "GraalVM",
-				"graalvmHint": "Graal JIT コンパイラ。Mod 使用時に高速なことが多く、Java 17 以降の JDK です。",
-				"corretto": "Amazon Corretto",
-				"correttoHint": "長期サポート付きの Amazon ビルド。JDK として配布されています。",
-				"microsoft": "Microsoft OpenJDK",
-				"microsoftHint": "多くの Minecraft ランチャーで使われる Microsoft ビルド。JDK として配布されています。",
-				"semeru": "IBM Semeru (OpenJ9)",
-				"semeruHint": "OpenJ9 仮想マシン。RAM 使用量が少なく、メモリの少ないシステムに役立ちます。"
+				"graalvmHint": "Graal JIT コンパイラ。Mod 使用時に高速なことが多く、Java 17 以降の JDK です。"
 			},
 			"providersCredit": "Java ランタイムは Azul、Eclipse Temurin、BellSoft、Amazon、Microsoft、IBM、GraalVM が foojay を通じて提供しています。",
 			"java4shellWarning": "CVE-2026-114938 の影響を受けています。アンインストールして再インストールすると修正版を取得できます。",
-			"javaPathPlaceholder": "Path to Java",
-			"envVarKeyPlaceholder": "KEY",
-			"envVarValuePlaceholder": "VALUE"
+			"javaPathPlaceholder": "Java へのパス",
+			"envVarKeyPlaceholder": "キー",
+			"envVarValuePlaceholder": "値"
 		},
 		"interface": {
 			"title": "インターフェース",
@@ -296,7 +290,7 @@
 			"purgeConfirmTitle": "共有ファイルをすべて削除しますか？",
 			"purgeConfirmDesc": "{size} が解放されます。次回プレイ時にバージョンとライブラリが自動的に再ダウンロードされます。",
 			"changeConfirmTitle": "共有ファイルの場所を変更しますか？",
-			"changeConfirmDesc": "新しいフォルダーは空である必要があります: その内容は削除されます（{size} を検出）。インスタンスを起動するまで、何もコピーまたは再ダウンロードされません。",
+			"changeConfirmDesc": "新しいフォルダー内のすべてが削除されます。現在のファイルはコピーされません。",
 			"pickTitle": "新しい共有フォルダーを選択",
 			"purging": "削除中…",
 			"purged": "{size} を解放しました（{files}）",
@@ -330,8 +324,8 @@
 	"main": {
 		"noInstanceTitle": "インスタンスが選択されていません",
 		"noInstanceDesc": "サイドバーからインスタンスを選んで始めましょう",
-		"dropOverlayTitle": "Drop your modpack or theme here",
-		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
+		"dropOverlayTitle": "ここにモッドパックまたはテーマをドロップ",
+		"dropOverlayDesc": ".mrpack と .zip ファイルは自動的にインポートされます"
 	},
 	"sidebar": {
 		"yourInstances": "インスタンス一覧",
@@ -371,9 +365,9 @@
 		"pin": "ピン留め",
 		"unpin": "ピン留めを解除",
 		"pinned": "ピン留め中のインスタンス",
-		"downloadComplete": "Download complete",
-		"downloadFailed": "Download failed",
-		"createShortcut": "Create shortcut"
+		"downloadComplete": "ダウンロード完了",
+		"downloadFailed": "ダウンロードに失敗",
+		"createShortcut": "ショートカットを作成"
 	},
 	"userMenu": {
 		"title": "ユーザープロフィール",
@@ -402,7 +396,7 @@
 			"fromLauncher": "ランチャーから",
 			"withCode": "認証コードを使用",
 			"otherMethod": "別の方法を選択",
-			"errorTitle": "Authentication error"
+			"errorTitle": "認証エラー"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib インジェクター",
@@ -468,29 +462,9 @@
 			"rateLimitTitle": "変更が多すぎます",
 			"rateLimitMessage": "変更が速すぎます。数秒待ってからもう一度お試しください。",
 			"none": "なし",
-			"skinCloset": {
-				"title": "スキンクローゼット",
-				"savedSkins": "保存したスキン",
-				"noSavedSkins": "まだスキンを保存していません。",
-				"equipSkin": "装備",
-				"renameSkin": "名前を変更",
-				"deleteSkin": "削除",
-				"saveAlias": "保存",
-				"cancelAlias": "キャンセル",
-				"skinNamePlaceholder": "スキン名",
-				"addedTitle": "スキンを保存しました",
-				"addedDesc": "スキンをクローゼットに追加しました。",
-				"removedTitle": "スキンを削除しました",
-				"removedDesc": "スキンをクローゼットから削除しました。",
-				"equippedTitle": "スキンを装備しました",
-				"equippedDesc": "スキンを適用しました。",
-				"renamedTitle": "スキンの名前を変更しました",
-				"renamedDesc": "スキン名を更新しました。"
-			},
 			"uploadHint": "スキンをドラッグするか、クリックしてアップロード",
 			"modelDetected": "スキンから検出されました。変更できます。",
 			"rotate": "回転",
-			"walk": "歩行",
 			"eyesMove": "目を動かす（ゲーム内ではリソースパック Fresh Moves がある場合のみ動きます）",
 			"catalog": {
 				"open": "カタログ",
@@ -536,9 +510,9 @@
 			},
 			"classicLocked": "スリムスキン（Alex）はクラシック（Steve）として保存できません。",
 			"modelLockedSlim": "スリムスキン（Alex）: 腕の黒い縞を避けるため、クラシックには変更できません。",
-			"noActiveSkin": "No active skin",
-			"textureLoadError": "Could not load texture: {url}",
-			"textureLoadErrorEmbedded": "Could not load the embedded texture"
+			"noActiveSkin": "アクティブなスキンなし",
+			"textureLoadError": "テクスチャを読み込めませんでした: {url}",
+			"textureLoadErrorEmbedded": "埋め込みテクスチャを読み込めませんでした"
 		},
 		"accountSetup": {
 			"title": "アカウントを追加",
@@ -676,9 +650,9 @@
 		"screenshots": {
 			"title": "スクリーンショット",
 			"empty": "スクリーンショットが見つかりません",
-			"deleteConfirm": "Are you sure you want to delete this screenshot?",
-			"delete": "Delete",
-			"fullSize": "Full size"
+			"deleteConfirm": "このスクリーンショットを削除してもよろしいですか？",
+			"delete": "削除",
+			"fullSize": "フルサイズ"
 		},
 		"console": {
 			"placeholder": "インスタンスを起動するとコンソール出力が表示されます",
@@ -868,7 +842,7 @@
 		"sortNewest": "最新",
 		"detailsTitle": "詳細",
 		"removeIcon": "アイコンを削除",
-		"importedName": "Imported"
+		"importedName": "インポート済み"
 	},
 	"themes": {
 		"importSuccess": "テーマをインポートしました",
@@ -883,9 +857,9 @@
 			"background": "背景：{width} x {height} ピクセル。デコード済み RGBA 画像 1 枚あたり約 {mib} MiB（4 バイト/ピクセル）です。実際のメモリ使用量は異なり、これより多くなる場合があります。"
 		},
 		"builtin": {
-			"dark": "Dark",
+			"dark": "ダーク",
 			"lima": "Lima",
-			"light": "Light"
+			"light": "ライト"
 		}
 	},
 	"downloadProgress": {
@@ -957,7 +931,7 @@
 			"active": "使用中のアカウント：{name}",
 			"later": "「次へ」をクリックして、後からアカウントを設定することもできます。"
 		},
-		"stepLabel": "Step {step}",
+		"stepLabel": "ステップ {step}",
 		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization."
 	},
 	"errors": {
@@ -1011,7 +985,7 @@
 		"INST_OPTIONS_EXISTS": "このインスタンスにはすでに options.txt があります",
 		"INST_LEGACY_ASSETS": "このバージョンのアセットを準備できませんでした: {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}"
+		"INST_LEGACY_FORGE": "Legacy Forge を準備できませんでした: {error}"
 	},
 	"versionDownloader": {
 		"title": "バージョンをダウンロード",
@@ -1117,39 +1091,6 @@
 			"openOnCurseForge": "CurseForge で開く",
 			"noSelection": "Mod を選択すると詳細が表示されます",
 			"by": "作者:",
-			"dependencies": {
-				"title": "{title}をインストール",
-				"resolving": "依存関係を解決中...",
-				"noDependencies": "追加の依存関係はありません。{title}をインストールします。",
-				"conflictsTitle": "依存関係の競合",
-				"include": "含める",
-				"installed": "インストール済み",
-				"cancel": "キャンセル",
-				"install": "{count}個のファイルをインストール",
-				"installSingle": "1個のファイルをインストール",
-				"dependencyKind": {
-					"required": "必須",
-					"optional": "オプション",
-					"embedded": "同梱",
-					"incompatible": "非対応"
-				},
-				"conflictsBlocked": "インストールを妨げる競合",
-				"requestedBy": "{names} によって要求",
-				"conflictType": {
-					"version_mismatch": "異なるバージョン",
-					"incompatible": "互換性なし",
-					"missing": "未導入",
-					"disabled": "無効",
-					"unresolved": "互換性のあるバージョンなし"
-				},
-				"conflictHint": {
-					"incompatible": "{name} が有効で、この Mod と互換性がありません。ゲームが失敗しないよう無効にしてください。",
-					"missing": "この Mod を追加する前に {name} をインストールしてください。",
-					"disabled": "{name} は無効になっています。インストールする前に有効にしてください。",
-					"version": "{name} は別のバージョンで既にインストールされています。必要なバージョンに置き換えられます。",
-					"versionInstalled": "{name} はバージョン {version} でインストールされており、この Mod は別のバージョンを必要としています。置き換えられます。"
-				}
-			},
 			"projectInfo": "プロジェクト情報",
 			"selectedVersion": "選択中のバージョン",
 			"modSource": "Mod の提供元",
@@ -1219,8 +1160,8 @@
 			"loadingMore": "検索結果をさらに読み込み中…",
 			"endResults": "すべての検索結果を表示しました",
 			"searchError": "検索を完了できませんでした。もう一度お試しください。",
-			"localError": "Could not load local items.",
-			"detailsError": "Could not load project details."
+			"localError": "ローカルアイテムを読み込めませんでした。",
+			"detailsError": "プロジェクトの詳細を読み込めませんでした。"
 		},
 		"categories": {
 			"adventure": "冒険",
@@ -1240,11 +1181,8 @@
 			"noCompatibleVersion": "このインスタンスの Minecraft バージョンとローダーに対応するバージョンがありません。",
 			"noDownload": "{name} のダウンロードを解決できませんでした。",
 			"fileExists": "{name} はすでに存在します。リストを更新するか、インストール済みのバージョンを確認してください。",
-			"disabledDependency": "依存関係 {name} は無効になっています。インストールする前に有効にしてください。",
-			"conflict": "この Mod は、すでにインストールされている {name} と互換性がありません。",
-			"dependencyConflict": "依存関係が競合するバージョンを要求しています。Mod の詳細を確認してください。",
 			"instanceChanged": "インスタンスのバージョンが変更されました。もう一度インストールしてみてください。",
-			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\"."
+			"noRedistribution": "この MOD の作者は他のランチャーからのダウンロードを許可していません。CurseForge からダウンロードし、「ファイルを追加」でインポートしてください。"
 		},
 		"modVersions": {
 			"update": "更新",
@@ -1257,7 +1195,6 @@
 			"skippedHint": "パックの Mod、プロバイダーが特定されていないファイル、互換性のある更新がないバージョン、キャンセルされたタスクはスキップされます。",
 			"cancelPending": "残りをキャンセル",
 			"cancelled": "残りの更新をキャンセルしました。",
-			"duplicateProject": "この Mod の複数のバージョンがインストールされています。更新する前に残すものを選択してください。",
 			"current": "インストール済み",
 			"compatible": "互換性あり",
 			"check": "更新を確認",
@@ -1268,31 +1205,29 @@
 			"unidentified": "このファイルはまだ Modrinth や CurseForge にリンクされていません。バージョンを確認できません。",
 			"incompatible": "このバージョンは、インスタンスの Minecraft バージョンとローダーと互換性がありません。",
 			"busy": "現在の Mod 操作が完了するまで待ってください。",
-			"missingTarget": "選択に有効な Mod のバージョンが含まれていません。",
-			"previewTitle": "{title} のバージョンを変更",
-			"confirm": "変更を適用（{count} ファイル）"
+			"missingTarget": "選択に有効な Mod のバージョンが含まれていません。"
 		},
 		"dependencies": {
-			"title": "Dependencies",
-			"subtitle": "\"{name}\" needs these add-ons to work.",
-			"installed": "Already installed",
-			"disabled": "Disabled",
-			"enable": "Enable",
-			"requiredSection": "Required",
-			"optionalSection": "Optional",
-			"optional": "Optional",
-			"select": "Select {name}",
-			"release": "Release",
-			"beta": "Beta",
-			"alpha": "Alpha",
-			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
-			"missingFile": "The installed file for this dependency was not found.",
-			"unavailable": "Unavailable",
-			"willInstall": "Will install",
-			"none": "No dependencies were found.",
-			"loading": "Looking up dependencies…",
-			"blocked": "A selected dependency is missing. The installation cannot continue.",
-			"install": "Install {count} files"
+			"title": "依存関係",
+			"subtitle": "「{name}」を動作させるにはこれらのアドオンが必要です。",
+			"installed": "インストール済み",
+			"disabled": "無効",
+			"enable": "有効にする",
+			"requiredSection": "必須",
+			"optionalSection": "オプション",
+			"optional": "オプション",
+			"select": "{name} を選択",
+			"release": "リリース",
+			"beta": "ベータ",
+			"alpha": "アルファ",
+			"pinnedMismatch": "作者が指定したバージョンは互換性がありません。代わりに {version} が使用されます。",
+			"missingFile": "この依存関係のインストール済みファイルが見つかりませんでした。",
+			"unavailable": "利用不可",
+			"willInstall": "インストール予定",
+			"none": "依存関係が見つかりませんでした。",
+			"loading": "依存関係を検索中…",
+			"blocked": "選択した依存関係が欠落しています。インストールを続行できません。",
+			"install": "{count} 個のファイルをインストール"
 		}
 	},
 	"notifications": {
@@ -1300,7 +1235,7 @@
 		"exportSuccess": "インスタンスを{path}にエクスポートしました",
 		"exportingTitle": "インスタンスをエクスポート中",
 		"exportingMessage": "{name}を圧縮中...",
-		"copyMessage": "Copy message"
+		"copyMessage": "メッセージをコピー"
 	},
 	"updater": {
 		"title": "Cubic Launcher を更新",
@@ -1524,10 +1459,10 @@
 		"retry": "再試行",
 		"cancel": "キャンセル",
 		"export": ".mrpack をエクスポート",
-		"description": "Description",
-		"format": "Format",
-		"filesLabel": "Files",
-		"fileCount": "{count} mods/files"
+		"description": "説明",
+		"format": "形式",
+		"filesLabel": "ファイル",
+		"fileCount": "{count} 個の MOD/ファイル"
 	},
 	"modpack": {
 		"title": "Modpack",
@@ -1575,7 +1510,7 @@
 		"close": "閉じる",
 		"readError": "Modpack ファイルを読み込めませんでした。",
 		"changeSource": "変更",
-		"previewUnavailable": "The modpack preview is no longer available."
+		"previewUnavailable": "modpack のプレビューは利用できなくなりました。"
 	},
 	"optionsProfiles": {
 		"title": "options.txt プロファイル",
@@ -1759,7 +1694,7 @@
 			"crash_repeated": "インスタンスが {runs} 回連続で起動時にクラッシュしました（{cause}）",
 			"crash_without_report": "インスタンスがクラッシュで終了しましたが、クラッシュレポートがありません",
 			"crash_launch_error": "このクラッシュはゲームではなくランチャーが原因です",
-			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}"
+			"java_outdated": "このインスタンスは Java {current} を使用していますが、このバージョンには Java {required} が必要です"
 		},
 		"actions": {
 			"reinstallVersion": "バージョンを再インストール",
@@ -1768,7 +1703,7 @@
 			"openMods": "Mod を開く",
 			"openWorlds": "ワールドを開く",
 			"generic": "修正",
-			"selectJava": "Choose Java {version}"
+			"selectJava": "Java {version} を選択"
 		},
 		"reports": {
 			"title": "クラッシュレポート",
@@ -1820,7 +1755,7 @@
 				"auth_skin": "プロフィールまたはスキンを読み込めませんでした（セッションは有効です）",
 				"mods_sodium_graphics": "グラフィック系の Mod（Sodium、Iris、OptiFine など）が失敗しました",
 				"graphics_xrandr_missing": "xrandr コマンドが見つかりません。表示モードの検出に必要です",
-				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)"
+				"graphics_native_failed": "ゲームがネイティブライブラリ (LWJGL または AWT) を読み込めませんでした"
 			},
 			"loader": "ローダー"
 		},
@@ -1828,75 +1763,75 @@
 			"crashOriginLauncher": "前回の起動ではゲームが一度も開かれませんでした。問題はインスタンスのファイルにあります（上の警告を参照）。"
 		},
 		"help": {
-			"title": "How to fix it",
-			"openNatives": "Open the natives folder",
+			"title": "解決方法",
+			"openNatives": "natives フォルダーを開く",
 			"nativeLibraries": {
 				"updateLauncher": {
-					"title": "Update the launcher to 38.0.2 or newer"
+					"title": "ランチャーを 38.0.2 以降に更新"
 				},
 				"deleteNatives": {
-					"title": "Delete the native libraries"
+					"title": "ネイティブライブラリを削除"
 				},
 				"repairInstance": {
-					"title": "Repair the instance"
+					"title": "インスタンスを修復"
 				},
 				"steps": {
-					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
-					"repairOpen": "Open the instance settings and press Repair.",
-					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
-					"nativesPath": "Close the game and open the folder {nativesDir}.",
-					"deleteFolder": "Delete the folder for version {version} inside natives.",
-					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+					"update": "CubicLauncher 38.0.2 以降をインストールしてください。そのバージョンから起動時にネイティブライブラリが再度展開されます。",
+					"repairOpen": "インスタンス設定を開き、「修復」を押します。",
+					"repairRun": "バージョン {version} が削除され再ダウンロードされ、ネイティブライブラリがもう一度展開されます。",
+					"nativesPath": "ゲームを閉じて、フォルダー {nativesDir} を開きます。",
+					"deleteFolder": "natives 内のバージョン {version} のフォルダーを削除します。",
+					"relaunch": "ゲームを再度起動します。ランチャーがバージョンファイルからネイティブライブラリを再度展開します。"
 				}
 			}
 		}
 	},
 	"shortcut": {
-		"title": "Create shortcut",
-		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
-		"desktop": "Desktop",
-		"desktopHint": "Adds a shortcut to your desktop.",
-		"applications": "Applications menu",
-		"applicationsHint": "Adds the shortcut to the applications menu.",
-		"create": "Create",
-		"cancel": "Cancel",
-		"existing": "Existing shortcuts",
-		"loading": "Loading…",
-		"count": "{count} shortcut(s)",
-		"none": "This instance has no shortcuts yet.",
-		"delete": "Delete shortcut",
-		"createdTitle": "Shortcut created",
-		"createdMessage": "Created a shortcut for {name}.",
-		"deletedTitle": "Shortcut deleted",
-		"deletedMessage": "Deleted the shortcut {name}."
+		"title": "ショートカットを作成",
+		"description": "ランチャーを開かずにこのインスタンスを起動するショートカットの場所を選択します。",
+		"desktop": "デスクトップ",
+		"desktopHint": "デスクトップにショートカットを追加します。",
+		"applications": "アプリケーションメニュー",
+		"applicationsHint": "アプリケーションメニューにショートカットを追加します。",
+		"create": "作成",
+		"cancel": "キャンセル",
+		"existing": "既存のショートカット",
+		"loading": "読み込み中…",
+		"count": "{count} 個のショートカット",
+		"none": "このインスタンスにはまだショートカットがありません。",
+		"delete": "ショートカットを削除",
+		"createdTitle": "ショートカットを作成しました",
+		"createdMessage": "{name} のショートカットを作成しました。",
+		"deletedTitle": "ショートカットを削除しました",
+		"deletedMessage": "ショートカット {name} を削除しました。"
 	},
 	"discord": {
 		"presence": {
-			"idle": "Browsing the launcher",
-			"playing": "Playing {name}"
+			"idle": "ランチャーを閲覧中",
+			"playing": "{name} をプレイ中"
 		}
 	},
 	"crashHandler": {
-		"title": "CubicLauncher has stopped working",
-		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
-		"reasonLabel": "Reason",
-		"componentLabel": "Affected component",
-		"versionLabel": "Version",
-		"timeLabel": "Date and time",
-		"exitCodeLabel": "Exit code",
-		"incidentLabel": "Incident",
-		"technicalSummary": "Technical information",
-		"reportLocation": "Report location",
-		"reportUnavailable": "The report could not be written to disk.",
-		"unknown": "Unknown",
-		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
-		"restart": "Restart CubicLauncher",
-		"copy": "Copy information",
-		"copyDone": "Information copied to the clipboard.",
-		"copyFailed": "The information could not be copied.",
-		"openReport": "Open report",
-		"openFolder": "Open reports folder",
-		"reportIssue": "Report issue on GitHub",
-		"close": "Close"
+		"title": "CubicLauncher が動作を停止しました",
+		"lead": "ランチャーが予期せず終了しました。Minecraft、Java、インスタンスには影響ありません。",
+		"reasonLabel": "理由",
+		"componentLabel": "影響を受けたコンポーネント",
+		"versionLabel": "バージョン",
+		"timeLabel": "日時",
+		"exitCodeLabel": "終了コード",
+		"incidentLabel": "インシデント",
+		"technicalSummary": "技術情報",
+		"reportLocation": "レポートの場所",
+		"reportUnavailable": "レポートをディスクに書き込めませんでした。",
+		"unknown": "不明",
+		"loopWarning": "CubicLauncher が起動中に {count} 回連続で失敗しました。再起動する前にレポートを確認してください。",
+		"restart": "CubicLauncher を再起動",
+		"copy": "情報をコピー",
+		"copyDone": "情報をクリップボードにコピーしました。",
+		"copyFailed": "情報をコピーできませんでした。",
+		"openReport": "レポートを開く",
+		"openFolder": "レポートフォルダーを開く",
+		"reportIssue": "GitHub で問題を報告",
+		"close": "閉じる"
 	}
 }

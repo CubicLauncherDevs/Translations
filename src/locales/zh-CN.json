@@ -18,10 +18,10 @@
 		"retry": "重试",
 		"cancel": "取消",
 		"export": "导出 .mrpack",
-		"description": "Description",
-		"format": "Format",
-		"filesLabel": "Files",
-		"fileCount": "{count} mods/files"
+		"description": "描述",
+		"format": "格式",
+		"filesLabel": "文件",
+		"fileCount": "{count} 个模组/文件"
 	},
 	"modpack": {
 		"title": "整合包",
@@ -69,10 +69,10 @@
 		"close": "关闭",
 		"readError": "无法读取整合包文件。",
 		"changeSource": "更改",
-		"previewUnavailable": "The modpack preview is no longer available."
+		"previewUnavailable": "整合包预览已不可用。"
 	},
 	"id": "zh-CN",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"migration": {
 		"title": "迁移",
 		"description": "将您的实例带到 CubicLauncher：世界、模组、设置和整合包。数据将被复制，保留原始文件。请在 CubicLauncher 中登录您的账户。",
@@ -236,7 +236,7 @@
 		"edit": "编辑",
 		"retry": "重试",
 		"resizePanel": "调整面板大小",
-		"select": "Select..."
+		"select": "选择..."
 	},
 	"languages": {
 		"es": "西班牙语",
@@ -350,7 +350,7 @@
 			"purgeConfirmTitle": "删除所有共享文件？",
 			"purgeConfirmDesc": "将释放 {size}。下次游玩时，版本和库将自动重新下载。",
 			"changeConfirmTitle": "更改共享文件位置？",
-			"changeConfirmDesc": "新文件夹必须为空：其内容将被删除（检测到 {size}）。在您启动实例之前，不会复制或重新下载任何内容。",
+			"changeConfirmDesc": "新文件夹中的所有内容都将被删除。你当前的文件不会被复制。",
 			"pickTitle": "选择新的共享文件夹",
 			"purging": "删除中…",
 			"purged": "已释放 {size} ({files})",
@@ -488,7 +488,7 @@
 			"creditMadeBy": "由...制作",
 			"creditAnd": "和",
 			"creditSuffix": "(mitkomm)",
-			"forkNotice": "If you distribute a modified version, link back to this repository and credit CubicLauncher."
+			"forkNotice": "如果你分发修改后的版本，请链接回此仓库并注明 CubicLauncher。"
 		},
 		"java": {
 			"configTitle": "Java 配置",
@@ -530,9 +530,9 @@
 			},
 			"providersCredit": "Java 运行时由 Azul、Eclipse Temurin、BellSoft 和 GraalVM 通过 foojay 提供。",
 			"java4shellWarning": "受 CVE-2026-114938 影响。请卸载并重新安装以获取修复版本。",
-			"javaPathPlaceholder": "Path to Java",
-			"envVarKeyPlaceholder": "KEY",
-			"envVarValuePlaceholder": "VALUE"
+			"javaPathPlaceholder": "Java 路径",
+			"envVarKeyPlaceholder": "键",
+			"envVarValuePlaceholder": "值"
 		},
 		"launcherCache": {
 			"title": "启动器缓存",
@@ -599,8 +599,8 @@
 	"main": {
 		"noInstanceTitle": "未选择实例",
 		"noInstanceDesc": "从侧边栏选择一个实例以开始",
-		"dropOverlayTitle": "Drop your modpack or theme here",
-		"dropOverlayDesc": "The .mrpack and .zip files will be imported automatically"
+		"dropOverlayTitle": "将你的整合包或主题拖放到此处",
+		"dropOverlayDesc": ".mrpack 和 .zip 文件将被自动导入"
 	},
 	"sidebar": {
 		"yourInstances": "您的实例",
@@ -640,9 +640,9 @@
 		"pin": "固定",
 		"unpin": "取消固定",
 		"pinned": "已固定的实例",
-		"downloadComplete": "Download complete",
-		"downloadFailed": "Download failed",
-		"createShortcut": "Create shortcut"
+		"downloadComplete": "下载完成",
+		"downloadFailed": "下载失败",
+		"createShortcut": "创建快捷方式"
 	},
 	"userMenu": {
 		"title": "用户配置文件",
@@ -766,28 +766,9 @@
 					"creatures": "生物"
 				}
 			},
-			"skinCloset": {
-				"title": "皮肤衣橱",
-				"savedSkins": "已保存的皮肤",
-				"noSavedSkins": "您还没有保存任何皮肤。",
-				"equipSkin": "装备",
-				"renameSkin": "重命名",
-				"deleteSkin": "删除",
-				"saveAlias": "保存",
-				"cancelAlias": "取消",
-				"skinNamePlaceholder": "皮肤名称",
-				"addedTitle": "皮肤已保存",
-				"addedDesc": "皮肤已添加到您的衣橱。",
-				"removedTitle": "皮肤已移除",
-				"removedDesc": "皮肤已从您的衣橱中移除。",
-				"equippedTitle": "皮肤已装备",
-				"equippedDesc": "皮肤已成功应用。",
-				"renamedTitle": "皮肤已重命名",
-				"renamedDesc": "皮肤名称已更新。"
-			},
-			"noActiveSkin": "No active skin",
-			"textureLoadError": "Could not load texture: {url}",
-			"textureLoadErrorEmbedded": "Could not load the embedded texture"
+			"noActiveSkin": "无活动皮肤",
+			"textureLoadError": "无法加载纹理：{url}",
+			"textureLoadErrorEmbedded": "无法加载内嵌纹理"
 		},
 		"authModal": {
 			"title": "Microsoft 登录",
@@ -802,7 +783,7 @@
 			"waiting": "等待身份验证...",
 			"success": "登录成功！",
 			"error": "登录失败：{error}",
-			"errorTitle": "Authentication error"
+			"errorTitle": "身份验证错误"
 		},
 		"elySkin": {
 			"title": "Ely.by 皮肤",
@@ -955,9 +936,9 @@
 		"screenshots": {
 			"title": "截图",
 			"empty": "未找到截图",
-			"deleteConfirm": "Are you sure you want to delete this screenshot?",
-			"delete": "Delete",
-			"fullSize": "Full size"
+			"deleteConfirm": "确定要删除此截图吗？",
+			"delete": "删除",
+			"fullSize": "原始大小"
 		},
 		"console": {
 			"placeholder": "启动实例以查看控制台输出",
@@ -1091,7 +1072,7 @@
 		"presetsLabel": "从预设开始",
 		"editor": {
 			"title": "选项编辑器",
-			"visual": "可视化",
+			"visual": "视觉",
 			"advanced": "高级",
 			"advancedHint": "直接编辑 options.txt 文件。未知行（按键绑定、模组等）将被保留。",
 			"default": "默认",
@@ -1298,7 +1279,7 @@
 		"backBtn": "返回",
 		"stepInfo": "信息",
 		"stepVersion": "版本",
-		"importedName": "Imported"
+		"importedName": "已导入"
 	},
 	"themes": {
 		"importSuccess": "主题已导入",
@@ -1313,9 +1294,9 @@
 			"background": "背景：{width} x {height} 像素，一张解码后的 RGBA 图像大约 {mib} MiB（4 字节/像素）。实际内存使用率各不相同，可能更高。"
 		},
 		"builtin": {
-			"dark": "Dark",
+			"dark": "深色",
 			"lima": "Lima",
-			"light": "Light"
+			"light": "浅色"
 		}
 	},
 	"downloadProgress": {
@@ -1387,7 +1368,7 @@
 		"viewLicense": "查看完整许可证",
 		"acceptLicense": "我接受许可证条款",
 		"acceptLicenseNote": "勾选框以继续。",
-		"stepLabel": "Step {step}",
+		"stepLabel": "第 {step} 步",
 		"licenseCopyright": "© CubicLauncher, by the CubicLauncherDevs organization."
 	},
 	"notifications": {
@@ -1395,7 +1376,7 @@
 		"exportSuccess": "实例已导出到 {path}",
 		"exportingTitle": "正在导出实例",
 		"exportingMessage": "正在压缩 {name}...",
-		"copyMessage": "Copy message"
+		"copyMessage": "复制消息"
 	},
 	"errors": {
 		"INST_MOD_ICONS": "无法加载模组图标：{error}",
@@ -1448,7 +1429,7 @@
 		"GENERIC": "发生了一个意外错误：{error}",
 		"INST_LEGACY_ASSETS": "无法准备此版本的资源：{error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Could not prepare Legacy Forge: {error}"
+		"INST_LEGACY_FORGE": "无法准备 Legacy Forge：{error}"
 	},
 	"versionDownloader": {
 		"descriptions": {
@@ -1496,11 +1477,8 @@
 			"noCompatibleVersion": "没有版本支持此实例的 Minecraft 版本和加载器。",
 			"noDownload": "无法解析 {name} 的下载。",
 			"fileExists": "{name} 已存在。刷新列表或审查已安装的版本。",
-			"disabledDependency": "依赖项 {name} 已禁用。在安装之前启用它。",
-			"conflict": "此模组与已安装的 {name} 不兼容。",
-			"dependencyConflict": "依赖项请求冲突的版本。审查模组的详细信息。",
 			"instanceChanged": "实例版本已更改。请重试安装。",
-			"noRedistribution": "This mod's author does not allow downloads from other launchers. Download it from CurseForge and import it with \"Add files\"."
+			"noRedistribution": "此模组的作者不允许从其他启动器下载。请从 CurseForge 下载，并使用“添加文件”导入。"
 		},
 		"modVersions": {
 			"update": "更新",
@@ -1513,7 +1491,6 @@
 			"skippedHint": "整合包模组、没有标识提供商的文件、没有兼容更新的版本以及已取消的任务将被跳过。",
 			"cancelPending": "取消剩余",
 			"cancelled": "剩余更新已取消。",
-			"duplicateProject": "安装了此模组的多个版本。在更新之前选择要保留哪一个。",
 			"current": "已安装",
 			"compatible": "兼容",
 			"check": "检查更新",
@@ -1524,9 +1501,7 @@
 			"unidentified": "此文件尚未链接到 Modrinth 或 CurseForge。无法检查其版本。",
 			"incompatible": "此版本与实例的 Minecraft 版本和加载器不兼容。",
 			"busy": "等待当前模组操作完成。",
-			"missingTarget": "选择中不包含模组的有效版本。",
-			"previewTitle": "更改 {title} 的版本",
-			"confirm": "应用更改（{count} 个文件）"
+			"missingTarget": "选择中不包含模组的有效版本。"
 		},
 		"manage": {
 			"title": "管理已安装内容",
@@ -1572,8 +1547,8 @@
 			"loadingMore": "正在加载更多结果…",
 			"endResults": "您已查看所有结果",
 			"searchError": "搜索无法完成。请重试。",
-			"localError": "Could not load local items.",
-			"detailsError": "Could not load project details."
+			"localError": "无法加载本地项目。",
+			"detailsError": "无法加载项目详情。"
 		},
 		"categories": {
 			"adventure": "冒险",
@@ -1674,62 +1649,29 @@
 			"openOnModrinth": "在 Modrinth 上打开",
 			"openOnCurseForge": "在 CurseForge 上打开",
 			"noSelection": "选择一个模组以查看其详细信息",
-			"by": "作者",
-			"dependencies": {
-				"title": "安装 {title}",
-				"resolving": "正在解析依赖项...",
-				"noDependencies": "无额外依赖项。将安装 {title}。",
-				"conflictsTitle": "依赖项冲突",
-				"include": "包含",
-				"installed": "已安装",
-				"cancel": "取消",
-				"install": "安装 {count} 个文件",
-				"installSingle": "安装 1 个文件",
-				"dependencyKind": {
-					"required": "必需",
-					"optional": "可选",
-					"embedded": "嵌入",
-					"incompatible": "不兼容"
-				},
-				"conflictsBlocked": "阻止安装的冲突",
-				"requestedBy": "被 {names} 请求",
-				"conflictType": {
-					"version_mismatch": "版本不同",
-					"incompatible": "不兼容",
-					"missing": "缺失",
-					"disabled": "已禁用",
-					"unresolved": "无兼容版本"
-				},
-				"conflictHint": {
-					"incompatible": "{name} 已启用且与此模组不兼容。请禁用它以免游戏出错。",
-					"missing": "请先安装 {name} 再添加此模组。",
-					"disabled": "{name} 已禁用。请先启用再安装。",
-					"version": "{name} 已以其他版本安装，将被所需版本替换。",
-					"versionInstalled": "{name} 已安装版本 {version}，而此模组需要其他版本，将被替换。"
-				}
-			}
+			"by": "作者"
 		},
 		"dependencies": {
-			"title": "Dependencies",
-			"subtitle": "\"{name}\" needs these add-ons to work.",
-			"installed": "Already installed",
-			"disabled": "Disabled",
-			"enable": "Enable",
-			"requiredSection": "Required",
-			"optionalSection": "Optional",
-			"optional": "Optional",
-			"select": "Select {name}",
-			"release": "Release",
-			"beta": "Beta",
+			"title": "依赖项",
+			"subtitle": "“{name}”需要这些附加组件才能运行。",
+			"installed": "已安装",
+			"disabled": "已禁用",
+			"enable": "启用",
+			"requiredSection": "必需",
+			"optionalSection": "可选",
+			"optional": "可选",
+			"select": "选择 {name}",
+			"release": "发布",
+			"beta": "测试",
 			"alpha": "Alpha",
-			"pinnedMismatch": "The version pinned by the author is incompatible; {version} will be used instead.",
-			"missingFile": "The installed file for this dependency was not found.",
-			"unavailable": "Unavailable",
-			"willInstall": "Will install",
-			"none": "No dependencies were found.",
-			"loading": "Looking up dependencies…",
-			"blocked": "A selected dependency is missing. The installation cannot continue.",
-			"install": "Install {count} files"
+			"pinnedMismatch": "作者固定的版本不兼容；将改用 {version}。",
+			"missingFile": "未找到此依赖项的已安装文件。",
+			"unavailable": "不可用",
+			"willInstall": "将安装",
+			"none": "未找到依赖项。",
+			"loading": "正在查找依赖项…",
+			"blocked": "缺少选定的依赖项，无法继续安装。",
+			"install": "安装 {count} 个文件"
 		}
 	},
 	"diagnostics": {
@@ -1752,7 +1694,7 @@
 			"crash_repeated": "实例连续 {runs} 次启动崩溃（{cause}）",
 			"crash_without_report": "实例因崩溃退出，但没有崩溃报告",
 			"crash_launch_error": "此崩溃由启动器引起，而非游戏",
-			"java_outdated": "This instance uses Java {current}, but this version needs Java {required}"
+			"java_outdated": "此实例使用 Java {current}，但此版本需要 Java {required}"
 		},
 		"actions": {
 			"reinstallVersion": "重新安装版本",
@@ -1761,7 +1703,7 @@
 			"openMods": "打开模组",
 			"openWorlds": "打开世界",
 			"generic": "修复",
-			"selectJava": "Choose Java {version}"
+			"selectJava": "选择 Java {version}"
 		},
 		"reports": {
 			"title": "崩溃报告",
@@ -1813,7 +1755,7 @@
 				"auth_skin": "无法加载您的个人资料或皮肤（会话仍然有效）",
 				"mods_sodium_graphics": "某个图形模组（Sodium、Iris、OptiFine 等）出现故障",
 				"graphics_xrandr_missing": "找不到 xrandr 命令；检测显示模式需要它",
-				"graphics_native_failed": "The game could not load a native library (LWJGL or AWT)"
+				"graphics_native_failed": "游戏无法加载原生库（LWJGL 或 AWT）"
 			},
 			"loader": "加载器"
 		},
@@ -1821,75 +1763,75 @@
 			"crashOriginLauncher": "上次启动根本没有打开游戏；问题出在实例文件中（请查看上面的警告）。"
 		},
 		"help": {
-			"title": "How to fix it",
-			"openNatives": "Open the natives folder",
+			"title": "如何修复",
+			"openNatives": "打开 natives 文件夹",
 			"nativeLibraries": {
 				"updateLauncher": {
-					"title": "Update the launcher to 38.0.2 or newer"
+					"title": "将启动器更新到 38.0.2 或更高版本"
 				},
 				"deleteNatives": {
-					"title": "Delete the native libraries"
+					"title": "删除原生库"
 				},
 				"repairInstance": {
-					"title": "Repair the instance"
+					"title": "修复实例"
 				},
 				"steps": {
-					"update": "Install CubicLauncher 38.0.2 or newer: from that version the native libraries are extracted again on launch.",
-					"repairOpen": "Open the instance settings and press Repair.",
-					"repairRun": "Version {version} is deleted and downloaded again; the native libraries are extracted once more.",
-					"nativesPath": "Close the game and open the folder {nativesDir}.",
-					"deleteFolder": "Delete the folder for version {version} inside natives.",
-					"relaunch": "Launch the game again: the launcher extracts the native libraries again from the version files."
+					"update": "安装 CubicLauncher 38.0.2 或更高版本：从该版本起，启动时会重新提取原生库。",
+					"repairOpen": "打开实例设置并点击“修复”。",
+					"repairRun": "版本 {version} 将被删除并重新下载；原生库将再次提取。",
+					"nativesPath": "关闭游戏并打开文件夹 {nativesDir}。",
+					"deleteFolder": "删除 natives 中版本 {version} 的文件夹。",
+					"relaunch": "再次启动游戏：启动器将从版本文件中重新提取原生库。"
 				}
 			}
 		}
 	},
 	"shortcut": {
-		"title": "Create shortcut",
-		"description": "Choose where to place the shortcut that launches this instance without opening the launcher.",
-		"desktop": "Desktop",
-		"desktopHint": "Adds a shortcut to your desktop.",
-		"applications": "Applications menu",
-		"applicationsHint": "Adds the shortcut to the applications menu.",
-		"create": "Create",
-		"cancel": "Cancel",
-		"existing": "Existing shortcuts",
-		"loading": "Loading…",
-		"count": "{count} shortcut(s)",
-		"none": "This instance has no shortcuts yet.",
-		"delete": "Delete shortcut",
-		"createdTitle": "Shortcut created",
-		"createdMessage": "Created a shortcut for {name}.",
-		"deletedTitle": "Shortcut deleted",
-		"deletedMessage": "Deleted the shortcut {name}."
+		"title": "创建快捷方式",
+		"description": "选择放置快捷方式的位置，该快捷方式可在不打开启动器的情况下启动此实例。",
+		"desktop": "桌面",
+		"desktopHint": "将快捷方式添加到桌面。",
+		"applications": "应用程序菜单",
+		"applicationsHint": "将快捷方式添加到应用程序菜单。",
+		"create": "创建",
+		"cancel": "取消",
+		"existing": "现有快捷方式",
+		"loading": "加载中…",
+		"count": "{count} 个快捷方式",
+		"none": "此实例还没有快捷方式。",
+		"delete": "删除快捷方式",
+		"createdTitle": "已创建快捷方式",
+		"createdMessage": "已为 {name} 创建快捷方式。",
+		"deletedTitle": "已删除快捷方式",
+		"deletedMessage": "已删除快捷方式 {name}。"
 	},
 	"discord": {
 		"presence": {
-			"idle": "Browsing the launcher",
-			"playing": "Playing {name}"
+			"idle": "正在浏览启动器",
+			"playing": "正在玩 {name}"
 		}
 	},
 	"crashHandler": {
-		"title": "CubicLauncher has stopped working",
-		"lead": "The launcher closed unexpectedly. Minecraft, Java and your instances were not affected.",
-		"reasonLabel": "Reason",
-		"componentLabel": "Affected component",
-		"versionLabel": "Version",
-		"timeLabel": "Date and time",
-		"exitCodeLabel": "Exit code",
-		"incidentLabel": "Incident",
-		"technicalSummary": "Technical information",
-		"reportLocation": "Report location",
-		"reportUnavailable": "The report could not be written to disk.",
-		"unknown": "Unknown",
-		"loopWarning": "CubicLauncher failed {count} times in a row during startup. Review the report before starting it again.",
-		"restart": "Restart CubicLauncher",
-		"copy": "Copy information",
-		"copyDone": "Information copied to the clipboard.",
-		"copyFailed": "The information could not be copied.",
-		"openReport": "Open report",
-		"openFolder": "Open reports folder",
-		"reportIssue": "Report issue on GitHub",
-		"close": "Close"
+		"title": "CubicLauncher 已停止工作",
+		"lead": "启动器意外关闭。Minecraft、Java 和你的实例未受影响。",
+		"reasonLabel": "原因",
+		"componentLabel": "受影响组件",
+		"versionLabel": "版本",
+		"timeLabel": "日期和时间",
+		"exitCodeLabel": "退出代码",
+		"incidentLabel": "事件",
+		"technicalSummary": "技术信息",
+		"reportLocation": "报告位置",
+		"reportUnavailable": "无法将报告写入磁盘。",
+		"unknown": "未知",
+		"loopWarning": "CubicLauncher 在启动过程中连续失败 {count} 次。再次启动前请查看报告。",
+		"restart": "重新启动 CubicLauncher",
+		"copy": "复制信息",
+		"copyDone": "信息已复制到剪贴板。",
+		"copyFailed": "无法复制信息。",
+		"openReport": "打开报告",
+		"openFolder": "打开报告文件夹",
+		"reportIssue": "在 GitHub 上报告问题",
+		"close": "关闭"
 	}
 }

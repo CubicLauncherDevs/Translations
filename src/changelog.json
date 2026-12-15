@@ -285,5 +285,54 @@
 		"version": "1.0.0",
 		"timestamp": "2026-11-09T19:37:28.000Z",
 		"details": { "note": "Added Chinese (Simplified) locale" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "es-ES",
+		"version": "1.6.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "fr-FR",
+		"version": "1.6.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "de-DE",
+		"version": "1.6.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "uk-UA",
+		"version": "1.6.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "ja-JP",
+		"version": "1.6.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "ru-RU",
+		"version": "1.2.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
+	},
+	{
+		"type": "locale.updated",
+		"locale": "zh-CN",
+		"version": "1.1.0",
+		"timestamp": "2026-12-15T05:59:30.000Z",
+		"details": { "note": "Translated the crash handler, diagnostics, shortcuts, marketplace dependencies and profile strings, removed obsolete keys and reached full coverage" }
 	}
 ]

@@ -7,7 +7,7 @@ const LOCALES_DIR = join(__dirname, '..', 'src', 'locales');
 
 const OWNER = 'CubicLauncherDevs';
 const REPO = 'CubicLauncher';
-const REPO_PATH = 'src/lib/i18n';
+const REPO_PATH = 'assets/i18n';
 
 async function fetchReference() {
 	const url = `https://raw.githubusercontent.com/${OWNER}/${REPO}/develop/${REPO_PATH}/en-US.json`;

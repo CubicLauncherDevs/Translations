@@ -150,7 +150,8 @@ async function handleSync(request: Request, env: Env): Promise<Response> {
 
 	await Promise.all(
 		localeMeta.map(async ({ code }) => {
-			const upstreamUrl = `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}/${code}.json`;
+			// Los archivos upstream llevan el id completo (`es-ES.json`), no el código corto.
+			const upstreamUrl = `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${path}/${localeIds[code] ?? code}.json`;
 			try {
 				const res = await fetch(upstreamUrl);
 				if (!res.ok) {

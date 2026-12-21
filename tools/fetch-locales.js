@@ -13,8 +13,11 @@ const LOCALES_DIR = join(__dirname, '..', 'src', 'locales');
 const OWNER = 'CubicLauncherDevs';
 const REPO = 'CubicLauncher';
 const BRANCH = 'develop';
-const REPO_PATH = 'src/lib/i18n';
-const LOCALES = ['en', 'es', 'fr', 'de', 'uk'];
+const REPO_PATH = 'assets/i18n';
+// En `assets/i18n` los archivos llevan el id completo (p. ej. `es-ES.json`)
+// y upstream solo publica `en-US` y `es-ES`; el resto de idiomas vive en
+// este repositorio (`src/locales/`).
+const LOCALES = ['en-US', 'es-ES'];
 
 async function fetchLocale(code) {
 	const url = `https://raw.githubusercontent.com/${OWNER}/${REPO}/${BRANCH}/${REPO_PATH}/${code}.json`;

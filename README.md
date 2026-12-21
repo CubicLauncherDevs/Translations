@@ -340,7 +340,7 @@ Edita `wrangler.json` para cambiar la rama, el path o el repositorio fuente (sol
 		"LOCALE_REPO_OWNER": "CubicLauncherDevs",
 		"LOCALE_REPO_NAME": "CubicLauncher",
 		"LOCALE_REPO_BRANCH": "develop",
-		"LOCALE_REPO_PATH": "src/lib/i18n"
+		"LOCALE_REPO_PATH": "assets/i18n"
 	}
 }
 ```

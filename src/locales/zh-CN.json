@@ -69,7 +69,8 @@
 		"close": "关闭",
 		"readError": "无法读取整合包文件。",
 		"changeSource": "更改",
-		"previewUnavailable": "整合包预览已不可用。"
+		"previewUnavailable": "整合包预览已不可用。",
+		"instanceNotBased": "This instance is not based on a modpack"
 	},
 	"id": "zh-CN",
 	"version": "1.1.0",
@@ -107,7 +108,8 @@
 		"error": "迁移失败",
 		"cancelled": "已取消",
 		"downloadHint": "迁移实例的版本和加载器已添加到下载队列。您可以在那里检查它们的安装情况。",
-		"done": "完成"
+		"done": "完成",
+		"progressDetail": "Instance {index} of {total} · {name}"
 	},
 	"minecraftJar": {
 		"description": "向 minecraft.jar 的内容中添加模组，或为此实例选择一个完整的自定义 JAR。",
@@ -128,7 +130,8 @@
 		"loading": "正在加载 JAR 配置…",
 		"working": "正在保存 JAR 更改…",
 		"retry": "重试",
-		"moreInfo": "更多信息"
+		"moreInfo": "更多信息",
+		"modsCount": "Mods ({count})"
 	},
 	"servers": {
 		"title": "服务器",
@@ -165,7 +168,8 @@
 		"empty": "此实例中没有保存服务器。添加您的第一个服务器。",
 		"noResults": "没有匹配您搜索的服务器。",
 		"running": "在编辑服务器列表之前请关闭 Minecraft。状态检查仍然可用。",
-		"deleteConfirm": "从该实例的多人游戏列表中移除“{name}”吗？"
+		"deleteConfirm": "从该实例的多人游戏列表中移除“{name}”吗？",
+		"ariaLabel": "Servers · {name}"
 	},
 	"worlds": {
 		"title": "世界",
@@ -211,7 +215,9 @@
 		"completed": "操作已完成。",
 		"files": "{count} 个文件",
 		"previous": "上一页",
-		"next": "下一页"
+		"next": "下一页",
+		"openingDatapacks": "Opening datapacks…",
+		"ariaLabel": "Worlds · {name}"
 	},
 	"logWindow": {
 		"actions": "操作",
@@ -236,7 +242,10 @@
 		"edit": "编辑",
 		"retry": "重试",
 		"resizePanel": "调整面板大小",
-		"select": "选择..."
+		"select": "选择...",
+		"downloadsCount": "{count} downloads",
+		"deleting": "Deleting...",
+		"searchPlaceholder": "Search..."
 	},
 	"languages": {
 		"es": "西班牙语",
@@ -326,7 +335,42 @@
 			"progress": "第 {index} 个实例，共 {count} 个",
 			"cancelling": "取消中…",
 			"done": "已传输 {count} 个实例",
-			"partial": "无法传输 {failed} 个文件："
+			"partial": "无法传输 {failed} 个文件：",
+			"files": "{count} file(s)",
+			"empty": "Empty",
+			"diskSpace": "Disk space",
+			"location": "Current location",
+			"spaceByFolder": "Space by folder",
+			"updating": "Updating…",
+			"sharedTitle": "Shared files",
+			"sharedHint": "Versions, libraries and assets used by all your instances. If you delete them, they will be downloaded again when you play.",
+			"sharedReset": "Reset to default",
+			"sharedPurgeButton": "Delete files",
+			"sharedPickTitle": "Choose the shared folder",
+			"sharedChangeTitle": "Change the shared folder?",
+			"sharedChangeDesc": "Everything in the new folder will be deleted. Current files will not be copied.",
+			"sharedPurgeTitle": "Delete shared files?",
+			"sharedPurgeDesc": "{usage} will be deleted. Minecraft will download them again when needed.",
+			"sharedPurged": "{size} freed ({files})",
+			"sharedUpdated": "Folder updated. {size} were deleted.",
+			"cacheTitle": "Launcher cache",
+			"cacheHint": "Data the launcher stores to load faster. You can delete it; it will be downloaded again when needed.",
+			"cachePurgeButton": "Clear cache",
+			"cachePurgeTitle": "Clear the launcher cache?",
+			"cachePurgeDesc": "{usage} will be deleted. The launcher will download it again when needed.",
+			"cachePurged": "{size} freed ({files})",
+			"moveTaskFailed": "Move task failed: {error}",
+			"purgeTaskFailed": "Purge task failed: {error}",
+			"categories": {
+				"versions": "Versions",
+				"libraries": "Libraries",
+				"assets": "Assets",
+				"runtimes": "Java",
+				"natives": "Natives",
+				"manifests": "Version manifests",
+				"i18n": "Languages",
+				"marketIcons": "Market icons"
+			}
 		},
 		"sharedStorage": {
 			"title": "共享文件",
@@ -430,7 +474,10 @@
 			"downloadInstallBtn": "下载并安装",
 			"installing": "安装中...",
 			"installingBtn": "正在安装更新",
-			"installUpdateBtn": "安装更新"
+			"installUpdateBtn": "安装更新",
+			"autoUpdatesHint": "Keep the launcher updated to receive the latest improvements.",
+			"themeLabel": "Theme",
+			"cbthTheme": "CBTH Theme"
 		},
 		"minecraft": {
 			"perfTitle": "性能 (RAM)",
@@ -532,7 +579,8 @@
 			"java4shellWarning": "受 CVE-2026-114938 影响。请卸载并重新安装以获取修复版本。",
 			"javaPathPlaceholder": "Java 路径",
 			"envVarKeyPlaceholder": "键",
-			"envVarValuePlaceholder": "值"
+			"envVarValuePlaceholder": "值",
+			"javaPath": "Java {version} path"
 		},
 		"launcherCache": {
 			"title": "启动器缓存",
@@ -600,7 +648,8 @@
 		"noInstanceTitle": "未选择实例",
 		"noInstanceDesc": "从侧边栏选择一个实例以开始",
 		"dropOverlayTitle": "将你的整合包或主题拖放到此处",
-		"dropOverlayDesc": ".mrpack 和 .zip 文件将被自动导入"
+		"dropOverlayDesc": ".mrpack 和 .zip 文件将被自动导入",
+		"settingsSubtitle": "Launcher preferences go here"
 	},
 	"sidebar": {
 		"yourInstances": "您的实例",
@@ -642,7 +691,8 @@
 		"pinned": "已固定的实例",
 		"downloadComplete": "下载完成",
 		"downloadFailed": "下载失败",
-		"createShortcut": "创建快捷方式"
+		"createShortcut": "创建快捷方式",
+		"completedCount": "{count} completed"
 	},
 	"userMenu": {
 		"title": "用户配置文件",
@@ -768,7 +818,17 @@
 			},
 			"noActiveSkin": "无活动皮肤",
 			"textureLoadError": "无法加载纹理：{url}",
-			"textureLoadErrorEmbedded": "无法加载内嵌纹理"
+			"textureLoadErrorEmbedded": "无法加载内嵌纹理",
+			"imageEmpty": "The image is empty",
+			"imageTooLarge": "The image is too large",
+			"textureUrlEmpty": "The texture URL is empty",
+			"textureTooLarge": "The texture exceeds the allowed size",
+			"imageDecodeError": "Could not decode the image: {error}",
+			"textureReadError": "Error reading the texture: {error}",
+			"fileNotExists": "The file '{name}' does not exist",
+			"fileNotImage": "The file '{name}' is not an image",
+			"fileReadError": "Error reading file: {error}",
+			"textureUnreadable": "Could not read the texture"
 		},
 		"authModal": {
 			"title": "Microsoft 登录",
@@ -783,7 +843,9 @@
 			"waiting": "等待身份验证...",
 			"success": "登录成功！",
 			"error": "登录失败：{error}",
-			"errorTitle": "身份验证错误"
+			"errorTitle": "身份验证错误",
+			"codeCopied": "Code copied!",
+			"copyCodeHint": "Click to copy the code"
 		},
 		"elySkin": {
 			"title": "Ely.by 皮肤",
@@ -830,7 +892,8 @@
 		}
 	},
 	"launch": {
-		"jreMissingBody": "未安装 Java {version}。您想现在安装它以启动此实例吗？"
+		"jreMissingBody": "未安装 Java {version}。您想现在安装它以启动此实例吗？",
+		"jreMissingTitle": "Java is not installed"
 	},
 	"instanceView": {
 		"playtime": "已玩：{time}",
@@ -1009,7 +1072,19 @@
 			"curseForgeRelease": "发布",
 			"curseForgeBeta": "测试",
 			"curseForgeAlpha": "Alpha"
-		}
+		},
+		"downloadingMinecraft": "Downloading Minecraft",
+		"downloadingModpack": "Downloading Modpack",
+		"marketNotImplemented": "Market is not implemented yet; installed mods are shown.",
+		"noInstalledMods": "No installed mods",
+		"noSavedServers": "No saved servers",
+		"noScreenshotsFound": "No screenshots",
+		"noWorlds": "No worlds",
+		"noResourcePacks": "No resource packs",
+		"noShaderPacks": "No shader packs",
+		"diagnosticsNoLogs": "There are no logs in the logs folder.",
+		"instancePath": "Instance path",
+		"worldSingular": "World"
 	},
 	"instanceEditor": {
 		"generalTitle": "常规",
@@ -1040,7 +1115,8 @@
 			"savedFromInstance": "从实例创建的配置文件",
 			"saveFromInstanceError": "无法保存当前选项",
 			"noOptionsFile": "此实例还没有 options.txt"
-		}
+		},
+		"repair": "Repair"
 	},
 	"optionsProfiles": {
 		"title": "options.txt 配置文件",
@@ -1202,7 +1278,8 @@
 			"pauseOnLostFocus": "失焦时暂停",
 			"forceUnicodeFont": "强制使用 Unicode 字体",
 			"skipMultiplayerWarning": "跳过多人游戏警告"
-		}
+		},
+		"fieldFallback": "Option"
 	},
 	"createInstance": {
 		"title": "创建新实例",
@@ -1279,7 +1356,17 @@
 		"backBtn": "返回",
 		"stepInfo": "信息",
 		"stepVersion": "版本",
-		"importedName": "已导入"
+		"importedName": "已导入",
+		"defaultName": "My instance",
+		"noLoaderNeeded": "No loader needed",
+		"selectMcVersionPlaceholder": "Select Minecraft version",
+		"selectLoaderVersionPlaceholder": "Select loader version",
+		"minecraftVersionRequired": "Select a Minecraft version",
+		"loaderVersionRequired": "Select a loader version",
+		"loadingDescription": "Loading description...",
+		"searching": "Searching...",
+		"uploadIconBtn": "Upload icon",
+		"zipNoInstanceCub": "The ZIP does not contain instance.cub; it may not be importable as a CubicLauncher instance."
 	},
 	"themes": {
 		"importSuccess": "主题已导入",
@@ -1296,7 +1383,8 @@
 		"builtin": {
 			"dark": "深色",
 			"lima": "Lima",
-			"light": "浅色"
+			"light": "浅色",
+			"navidad": "Christmas"
 		}
 	},
 	"downloadProgress": {
@@ -1429,7 +1517,8 @@
 		"GENERIC": "发生了一个意外错误：{error}",
 		"INST_LEGACY_ASSETS": "无法准备此版本的资源：{error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "无法准备 Legacy Forge：{error}"
+		"INST_LEGACY_FORGE": "无法准备 Legacy Forge：{error}",
+		"INST_DELETE_RUNNING": "An instance cannot be deleted while it is running"
 	},
 	"versionDownloader": {
 		"descriptions": {
@@ -1501,7 +1590,8 @@
 			"unidentified": "此文件尚未链接到 Modrinth 或 CurseForge。无法检查其版本。",
 			"incompatible": "此版本与实例的 Minecraft 版本和加载器不兼容。",
 			"busy": "等待当前模组操作完成。",
-			"missingTarget": "选择中不包含模组的有效版本。"
+			"missingTarget": "选择中不包含模组的有效版本。",
+			"installedSuffix": " · Installed"
 		},
 		"manage": {
 			"title": "管理已安装内容",
@@ -1606,7 +1696,8 @@
 			"updateAvailable": "更新",
 			"incompatible": "不兼容",
 			"local": "本地",
-			"doubleClickInstall": "双击卡片以安装"
+			"doubleClickInstall": "双击卡片以安装",
+			"byAuthor": "by {author}"
 		},
 		"detail": {
 			"projectInfo": "项目信息",
@@ -1649,7 +1740,8 @@
 			"openOnModrinth": "在 Modrinth 上打开",
 			"openOnCurseForge": "在 CurseForge 上打开",
 			"noSelection": "选择一个模组以查看其详细信息",
-			"by": "作者"
+			"by": "作者",
+			"gallery": "Gallery"
 		},
 		"dependencies": {
 			"title": "依赖项",
@@ -1833,5 +1925,14 @@
 		"openFolder": "打开报告文件夹",
 		"reportIssue": "在 GitHub 上报告问题",
 		"close": "关闭"
+	},
+	"filePicker": {
+		"image": "Image",
+		"instanceZip": "Instance ZIP",
+		"minecraftSkin": "Minecraft Skin"
+	},
+	"markdown": {
+		"imageError": "Could not load the image",
+		"video": "Video"
 	}
 }

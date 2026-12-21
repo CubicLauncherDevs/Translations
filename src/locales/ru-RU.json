@@ -69,7 +69,8 @@
 		"close": "Закрыть",
 		"readError": "Не удалось прочитать файл сборки модов.",
 		"changeSource": "Изменить",
-		"previewUnavailable": "Предварительный просмотр модпака больше недоступен."
+		"previewUnavailable": "Предварительный просмотр модпака больше недоступен.",
+		"instanceNotBased": "This instance is not based on a modpack"
 	},
 	"id": "ru-RU",
 	"version": "1.2.0",
@@ -107,7 +108,8 @@
 		"done": "Готово",
 		"sklauncher": "SKLauncher",
 		"sklauncherHint": "Экземпляры из SKLauncher 4",
-		"sklauncherFolder": "Выберите папку данных SKLauncher (ту, что содержит instances.json)."
+		"sklauncherFolder": "Выберите папку данных SKLauncher (ту, что содержит instances.json).",
+		"progressDetail": "Instance {index} of {total} · {name}"
 	},
 	"minecraftJar": {
 		"description": "Добавьте моды в содержимое minecraft.jar или выберите полный пользовательский JAR для этого экземпляра.",
@@ -128,7 +130,8 @@
 		"loading": "Загрузка конфигурации JAR…",
 		"working": "Сохранение изменений JAR…",
 		"retry": "Повторить",
-		"moreInfo": "Подробнее"
+		"moreInfo": "Подробнее",
+		"modsCount": "Mods ({count})"
 	},
 	"servers": {
 		"title": "Серверы",
@@ -165,7 +168,8 @@
 		"empty": "В этом экземпляре нет сохранённых серверов. Добавьте первый сервер.",
 		"noResults": "Серверы не найдены.",
 		"running": "Закройте Minecraft перед изменением списка серверов. Проверка состояния остаётся доступной.",
-		"deleteConfirm": "Удалить «{name}» из списка многопользовательской игры этого экземпляра?"
+		"deleteConfirm": "Удалить «{name}» из списка многопользовательской игры этого экземпляра?",
+		"ariaLabel": "Servers · {name}"
 	},
 	"worlds": {
 		"title": "Миры",
@@ -211,7 +215,9 @@
 		"completed": "Операция завершена.",
 		"files": "Файлов: {count}",
 		"previous": "Назад",
-		"next": "Далее"
+		"next": "Далее",
+		"openingDatapacks": "Opening datapacks…",
+		"ariaLabel": "Worlds · {name}"
 	},
 	"logWindow": {
 		"actions": "Действия",
@@ -236,7 +242,10 @@
 		"edit": "Изменить",
 		"retry": "Повторить",
 		"resizePanel": "Изменить размер панели",
-		"select": "Выбрать..."
+		"select": "Выбрать...",
+		"downloadsCount": "{count} downloads",
+		"deleting": "Deleting...",
+		"searchPlaceholder": "Search..."
 	},
 	"languages": {
 		"es": "Испанский",
@@ -326,7 +335,42 @@
 			"defaultLocation": "По умолчанию",
 			"customLocation": "Другая",
 			"copyPath": "Копировать путь",
-			"copied": "Скопировано"
+			"copied": "Скопировано",
+			"files": "{count} file(s)",
+			"empty": "Empty",
+			"diskSpace": "Disk space",
+			"location": "Current location",
+			"spaceByFolder": "Space by folder",
+			"updating": "Updating…",
+			"sharedTitle": "Shared files",
+			"sharedHint": "Versions, libraries and assets used by all your instances. If you delete them, they will be downloaded again when you play.",
+			"sharedReset": "Reset to default",
+			"sharedPurgeButton": "Delete files",
+			"sharedPickTitle": "Choose the shared folder",
+			"sharedChangeTitle": "Change the shared folder?",
+			"sharedChangeDesc": "Everything in the new folder will be deleted. Current files will not be copied.",
+			"sharedPurgeTitle": "Delete shared files?",
+			"sharedPurgeDesc": "{usage} will be deleted. Minecraft will download them again when needed.",
+			"sharedPurged": "{size} freed ({files})",
+			"sharedUpdated": "Folder updated. {size} were deleted.",
+			"cacheTitle": "Launcher cache",
+			"cacheHint": "Data the launcher stores to load faster. You can delete it; it will be downloaded again when needed.",
+			"cachePurgeButton": "Clear cache",
+			"cachePurgeTitle": "Clear the launcher cache?",
+			"cachePurgeDesc": "{usage} will be deleted. The launcher will download it again when needed.",
+			"cachePurged": "{size} freed ({files})",
+			"moveTaskFailed": "Move task failed: {error}",
+			"purgeTaskFailed": "Purge task failed: {error}",
+			"categories": {
+				"versions": "Versions",
+				"libraries": "Libraries",
+				"assets": "Assets",
+				"runtimes": "Java",
+				"natives": "Natives",
+				"manifests": "Version manifests",
+				"i18n": "Languages",
+				"marketIcons": "Market icons"
+			}
 		},
 		"sharedStorage": {
 			"title": "Общие файлы",
@@ -430,7 +474,10 @@
 				"reduceSkin3dQuality": "Снизить качество 3D-просмотра",
 				"reduceSkin3dQualityHint": "Рендерит скины в более низком разрешении, чтобы снизить нагрузку на GPU.",
 				"osMotionNote": "Если в системе включено уменьшение движения, лаунчер также это учитывает."
-			}
+			},
+			"autoUpdatesHint": "Keep the launcher updated to receive the latest improvements.",
+			"themeLabel": "Theme",
+			"cbthTheme": "CBTH Theme"
 		},
 		"minecraft": {
 			"perfTitle": "Производительность (ОЗУ)",
@@ -532,7 +579,8 @@
 			"java4shellWarning": "Затронуто CVE-2026-114938. Удалите и установите заново, чтобы получить исправленную сборку.",
 			"javaPathPlaceholder": "Путь к Java",
 			"envVarKeyPlaceholder": "КЛЮЧ",
-			"envVarValuePlaceholder": "ЗНАЧЕНИЕ"
+			"envVarValuePlaceholder": "ЗНАЧЕНИЕ",
+			"javaPath": "Java {version} path"
 		},
 		"launcherCache": {
 			"title": "Кэш лаунчера",
@@ -600,7 +648,8 @@
 		"noInstanceTitle": "Инстанс не выбран",
 		"noInstanceDesc": "Выберите экземпляр на боковой панели, чтобы начать",
 		"dropOverlayTitle": "Перетащите сюда свой модпак или тему",
-		"dropOverlayDesc": "Файлы .mrpack и .zip будут импортированы автоматически"
+		"dropOverlayDesc": "Файлы .mrpack и .zip будут импортированы автоматически",
+		"settingsSubtitle": "Launcher preferences go here"
 	},
 	"sidebar": {
 		"yourInstances": "Ваши экземпляры",
@@ -642,7 +691,8 @@
 		"pinned": "Закреплённый экземпляр",
 		"downloadComplete": "Загрузка завершена",
 		"downloadFailed": "Ошибка загрузки",
-		"createShortcut": "Создать ярлык"
+		"createShortcut": "Создать ярлык",
+		"completedCount": "{count} completed"
 	},
 	"userMenu": {
 		"title": "Профиль пользователя",
@@ -768,7 +818,17 @@
 			"modelLockedSlim": "Тонкий скин (Alex): на классический не переключить, иначе на руках появятся чёрные полосы.",
 			"noActiveSkin": "Нет активного скина",
 			"textureLoadError": "Не удалось загрузить текстуру: {url}",
-			"textureLoadErrorEmbedded": "Не удалось загрузить встроенную текстуру"
+			"textureLoadErrorEmbedded": "Не удалось загрузить встроенную текстуру",
+			"imageEmpty": "The image is empty",
+			"imageTooLarge": "The image is too large",
+			"textureUrlEmpty": "The texture URL is empty",
+			"textureTooLarge": "The texture exceeds the allowed size",
+			"imageDecodeError": "Could not decode the image: {error}",
+			"textureReadError": "Error reading the texture: {error}",
+			"fileNotExists": "The file '{name}' does not exist",
+			"fileNotImage": "The file '{name}' is not an image",
+			"fileReadError": "Error reading file: {error}",
+			"textureUnreadable": "Could not read the texture"
 		},
 		"authModal": {
 			"title": "Вход через Microsoft",
@@ -783,7 +843,9 @@
 			"fromLauncher": "Из лаунчера",
 			"withCode": "С кодом аутентификации",
 			"otherMethod": "Выбрать другой способ",
-			"errorTitle": "Ошибка аутентификации"
+			"errorTitle": "Ошибка аутентификации",
+			"codeCopied": "Code copied!",
+			"copyCodeHint": "Click to copy the code"
 		},
 		"elySkin": {
 			"title": "Скин Ely.by",
@@ -830,7 +892,8 @@
 		}
 	},
 	"launch": {
-		"jreMissingBody": "Java {version} не установлена. Установить её сейчас для запуска этого экземпляра?"
+		"jreMissingBody": "Java {version} не установлена. Установить её сейчас для запуска этого экземпляра?",
+		"jreMissingTitle": "Java is not installed"
 	},
 	"instanceView": {
 		"playtime": "Играли: {time}",
@@ -1009,7 +1072,19 @@
 			"curseForgeRelease": "Релиз",
 			"curseForgeBeta": "Бета",
 			"curseForgeAlpha": "Альфа"
-		}
+		},
+		"downloadingMinecraft": "Downloading Minecraft",
+		"downloadingModpack": "Downloading Modpack",
+		"marketNotImplemented": "Market is not implemented yet; installed mods are shown.",
+		"noInstalledMods": "No installed mods",
+		"noSavedServers": "No saved servers",
+		"noScreenshotsFound": "No screenshots",
+		"noWorlds": "No worlds",
+		"noResourcePacks": "No resource packs",
+		"noShaderPacks": "No shader packs",
+		"diagnosticsNoLogs": "There are no logs in the logs folder.",
+		"instancePath": "Instance path",
+		"worldSingular": "World"
 	},
 	"instanceEditor": {
 		"generalTitle": "Общие",
@@ -1040,7 +1115,8 @@
 			"savedFromInstance": "Профиль создан из экземпляра",
 			"saveFromInstanceError": "Не удалось сохранить текущие параметры",
 			"noOptionsFile": "В этом экземпляре пока нет options.txt"
-		}
+		},
+		"repair": "Repair"
 	},
 	"optionsProfiles": {
 		"title": "Профили options.txt",
@@ -1202,7 +1278,8 @@
 			"pauseOnLostFocus": "Пауза при потере фокуса",
 			"forceUnicodeFont": "Принудительный шрифт Unicode",
 			"skipMultiplayerWarning": "Пропускать предупреждение о мультиплеере"
-		}
+		},
+		"fieldFallback": "Option"
 	},
 	"createInstance": {
 		"title": "Создать новый экземпляр",
@@ -1279,7 +1356,17 @@
 		"backBtn": "Назад",
 		"stepInfo": "Информация",
 		"stepVersion": "Версия",
-		"importedName": "Импортировано"
+		"importedName": "Импортировано",
+		"defaultName": "My instance",
+		"noLoaderNeeded": "No loader needed",
+		"selectMcVersionPlaceholder": "Select Minecraft version",
+		"selectLoaderVersionPlaceholder": "Select loader version",
+		"minecraftVersionRequired": "Select a Minecraft version",
+		"loaderVersionRequired": "Select a loader version",
+		"loadingDescription": "Loading description...",
+		"searching": "Searching...",
+		"uploadIconBtn": "Upload icon",
+		"zipNoInstanceCub": "The ZIP does not contain instance.cub; it may not be importable as a CubicLauncher instance."
 	},
 	"themes": {
 		"importSuccess": "Тема импортирована",
@@ -1296,7 +1383,8 @@
 		"builtin": {
 			"dark": "Тёмная",
 			"lima": "Lima",
-			"light": "Светлая"
+			"light": "Светлая",
+			"navidad": "Christmas"
 		}
 	},
 	"downloadProgress": {
@@ -1429,7 +1517,8 @@
 		"GENERIC": "Произошла непредвиденная ошибка: {error}",
 		"INST_LEGACY_ASSETS": "Не удалось подготовить ресурсы этой версии: {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Не удалось подготовить Legacy Forge: {error}"
+		"INST_LEGACY_FORGE": "Не удалось подготовить Legacy Forge: {error}",
+		"INST_DELETE_RUNNING": "An instance cannot be deleted while it is running"
 	},
 	"versionDownloader": {
 		"descriptions": {
@@ -1501,7 +1590,8 @@
 			"unidentified": "Этот файл ещё не связан с Modrinth или CurseForge. Его версии нельзя проверить.",
 			"incompatible": "This version is not compatible with the instance's Minecraft version и loader.",
 			"busy": "Дождитесь завершения текущей операции с модом.",
-			"missingTarget": "Выбор не содержит допустимой версии мода."
+			"missingTarget": "Выбор не содержит допустимой версии мода.",
+			"installedSuffix": " · Installed"
 		},
 		"manage": {
 			"title": "Управление установленным содержимым",
@@ -1606,7 +1696,8 @@
 			"updateAvailable": "Обновить",
 			"incompatible": "Несовместимо",
 			"local": "Локальное",
-			"doubleClickInstall": "Дважды нажмите карточку для установки"
+			"doubleClickInstall": "Дважды нажмите карточку для установки",
+			"byAuthor": "by {author}"
 		},
 		"detail": {
 			"projectInfo": "Информация о проекте",
@@ -1649,7 +1740,8 @@
 			"openOnModrinth": "Открыть на Modrinth",
 			"openOnCurseForge": "Открыть на CurseForge",
 			"noSelection": "Выберите мод, чтобы просмотреть его данные",
-			"by": "от"
+			"by": "от",
+			"gallery": "Gallery"
 		},
 		"dependencies": {
 			"title": "Зависимости",
@@ -1833,5 +1925,14 @@
 		"openFolder": "Открыть папку отчётов",
 		"reportIssue": "Сообщить о проблеме на GitHub",
 		"close": "Закрыть"
+	},
+	"filePicker": {
+		"image": "Image",
+		"instanceZip": "Instance ZIP",
+		"minecraftSkin": "Minecraft Skin"
+	},
+	"markdown": {
+		"imageError": "Could not load the image",
+		"video": "Video"
 	}
 }

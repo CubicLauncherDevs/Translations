@@ -8,7 +8,10 @@
 		"loading": "Завантаження...",
 		"edit": "Редагувати",
 		"resizePanel": "Змінити розмір панелі",
-		"select": "Вибрати..."
+		"select": "Вибрати...",
+		"downloadsCount": "{count} downloads",
+		"deleting": "Deleting...",
+		"searchPlaceholder": "Search..."
 	},
 	"languages": {
 		"es": "Іспанська",
@@ -101,7 +104,10 @@
 				"reduceSkin3dQuality": "Зменшити якість 3D-перегляду",
 				"reduceSkin3dQualityHint": "Рендерить скіни в нижчій роздільній здатності, щоб зменшити навантаження на GPU.",
 				"osMotionNote": "Якщо у вашій системі ввімкнено зменшення руху, лаунчер також це враховує."
-			}
+			},
+			"autoUpdatesHint": "Keep the launcher updated to receive the latest improvements.",
+			"themeLabel": "Theme",
+			"cbthTheme": "CBTH Theme"
 		},
 		"minecraft": {
 			"perfTitle": "Продуктивність (RAM)",
@@ -203,7 +209,8 @@
 			"java4shellWarning": "Зачеплено CVE-2026-114938. Видаліть і встановіть знову, щоб отримати виправлену збірку.",
 			"javaPathPlaceholder": "Шлях до Java",
 			"envVarKeyPlaceholder": "КЛЮЧ",
-			"envVarValuePlaceholder": "ЗНАЧЕННЯ"
+			"envVarValuePlaceholder": "ЗНАЧЕННЯ",
+			"javaPath": "Java {version} path"
 		},
 		"interface": {
 			"title": "Інтерфейс",
@@ -275,7 +282,42 @@
 			"defaultLocation": "За замовчуванням",
 			"customLocation": "Власна",
 			"copyPath": "Копіювати шлях",
-			"copied": "Скопійовано"
+			"copied": "Скопійовано",
+			"files": "{count} file(s)",
+			"empty": "Empty",
+			"diskSpace": "Disk space",
+			"location": "Current location",
+			"spaceByFolder": "Space by folder",
+			"updating": "Updating…",
+			"sharedTitle": "Shared files",
+			"sharedHint": "Versions, libraries and assets used by all your instances. If you delete them, they will be downloaded again when you play.",
+			"sharedReset": "Reset to default",
+			"sharedPurgeButton": "Delete files",
+			"sharedPickTitle": "Choose the shared folder",
+			"sharedChangeTitle": "Change the shared folder?",
+			"sharedChangeDesc": "Everything in the new folder will be deleted. Current files will not be copied.",
+			"sharedPurgeTitle": "Delete shared files?",
+			"sharedPurgeDesc": "{usage} will be deleted. Minecraft will download them again when needed.",
+			"sharedPurged": "{size} freed ({files})",
+			"sharedUpdated": "Folder updated. {size} were deleted.",
+			"cacheTitle": "Launcher cache",
+			"cacheHint": "Data the launcher stores to load faster. You can delete it; it will be downloaded again when needed.",
+			"cachePurgeButton": "Clear cache",
+			"cachePurgeTitle": "Clear the launcher cache?",
+			"cachePurgeDesc": "{usage} will be deleted. The launcher will download it again when needed.",
+			"cachePurged": "{size} freed ({files})",
+			"moveTaskFailed": "Move task failed: {error}",
+			"purgeTaskFailed": "Purge task failed: {error}",
+			"categories": {
+				"versions": "Versions",
+				"libraries": "Libraries",
+				"assets": "Assets",
+				"runtimes": "Java",
+				"natives": "Natives",
+				"manifests": "Version manifests",
+				"i18n": "Languages",
+				"marketIcons": "Market icons"
+			}
 		},
 		"sharedStorage": {
 			"title": "Спільні файли",
@@ -325,7 +367,8 @@
 		"noInstanceTitle": "Не вибрано жодного екземпляра",
 		"noInstanceDesc": "Виберіть екземпляр з бічної панелі, щоб почати",
 		"dropOverlayTitle": "Перетягніть сюди свій модпак або тему",
-		"dropOverlayDesc": "Файли .mrpack і .zip буде імпортовано автоматично"
+		"dropOverlayDesc": "Файли .mrpack і .zip буде імпортовано автоматично",
+		"settingsSubtitle": "Launcher preferences go here"
 	},
 	"sidebar": {
 		"yourInstances": "Ваші екземпляри",
@@ -367,7 +410,8 @@
 		"pinned": "Закріплений екземпляр",
 		"downloadComplete": "Завантаження завершено",
 		"downloadFailed": "Не вдалося завантажити",
-		"createShortcut": "Створити ярлик"
+		"createShortcut": "Створити ярлик",
+		"completedCount": "{count} completed"
 	},
 	"userMenu": {
 		"title": "Профіль користувача",
@@ -396,7 +440,9 @@
 			"fromLauncher": "З лаунчера",
 			"withCode": "З кодом автентифікації",
 			"otherMethod": "Вибрати інший метод",
-			"errorTitle": "Помилка автентифікації"
+			"errorTitle": "Помилка автентифікації",
+			"codeCopied": "Code copied!",
+			"copyCodeHint": "Click to copy the code"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib Injector",
@@ -512,7 +558,17 @@
 			"modelLockedSlim": "Худий скін (Alex): його не можна змінити на класичний, щоб уникнути чорних смуг на руках.",
 			"noActiveSkin": "Немає активного скіна",
 			"textureLoadError": "Не вдалося завантажити текстуру: {url}",
-			"textureLoadErrorEmbedded": "Не вдалося завантажити вбудовану текстуру"
+			"textureLoadErrorEmbedded": "Не вдалося завантажити вбудовану текстуру",
+			"imageEmpty": "The image is empty",
+			"imageTooLarge": "The image is too large",
+			"textureUrlEmpty": "The texture URL is empty",
+			"textureTooLarge": "The texture exceeds the allowed size",
+			"imageDecodeError": "Could not decode the image: {error}",
+			"textureReadError": "Error reading the texture: {error}",
+			"fileNotExists": "The file '{name}' does not exist",
+			"fileNotImage": "The file '{name}' is not an image",
+			"fileReadError": "Error reading file: {error}",
+			"textureUnreadable": "Could not read the texture"
 		},
 		"accountSetup": {
 			"title": "Додати обліковий запис",
@@ -555,7 +611,8 @@
 		}
 	},
 	"launch": {
-		"jreMissingBody": "Java {version} не встановлено. Бажаєте встановити її зараз, щоб запустити цей екземпляр?"
+		"jreMissingBody": "Java {version} не встановлено. Бажаєте встановити її зараз, щоб запустити цей екземпляр?",
+		"jreMissingTitle": "Java is not installed"
 	},
 	"instanceView": {
 		"playBtn": "Грати",
@@ -734,7 +791,19 @@
 		"playtimeDays": "{days} д",
 		"playtimeDaysMinutes": "{days} д {minutes} хв",
 		"playtimeDaysHours": "{days} д {hours} год",
-		"playtimeDaysHoursMinutes": "{days} д {hours} год {minutes} хв"
+		"playtimeDaysHoursMinutes": "{days} д {hours} год {minutes} хв",
+		"downloadingMinecraft": "Downloading Minecraft",
+		"downloadingModpack": "Downloading Modpack",
+		"marketNotImplemented": "Market is not implemented yet; installed mods are shown.",
+		"noInstalledMods": "No installed mods",
+		"noSavedServers": "No saved servers",
+		"noScreenshotsFound": "No screenshots",
+		"noWorlds": "No worlds",
+		"noResourcePacks": "No resource packs",
+		"noShaderPacks": "No shader packs",
+		"diagnosticsNoLogs": "There are no logs in the logs folder.",
+		"instancePath": "Instance path",
+		"worldSingular": "World"
 	},
 	"instanceEditor": {
 		"generalTitle": "Загальні",
@@ -765,7 +834,8 @@
 			"savedFromInstance": "Профіль створено з екземпляра",
 			"saveFromInstanceError": "Не вдалося зберегти поточні параметри",
 			"noOptionsFile": "Цей екземпляр ще не має options.txt"
-		}
+		},
+		"repair": "Repair"
 	},
 	"createInstance": {
 		"title": "Створити новий екземпляр",
@@ -842,7 +912,17 @@
 		"sortNewest": "Найновіші",
 		"detailsTitle": "Деталі",
 		"removeIcon": "Прибрати значок",
-		"importedName": "Імпортовано"
+		"importedName": "Імпортовано",
+		"defaultName": "My instance",
+		"noLoaderNeeded": "No loader needed",
+		"selectMcVersionPlaceholder": "Select Minecraft version",
+		"selectLoaderVersionPlaceholder": "Select loader version",
+		"minecraftVersionRequired": "Select a Minecraft version",
+		"loaderVersionRequired": "Select a loader version",
+		"loadingDescription": "Loading description...",
+		"searching": "Searching...",
+		"uploadIconBtn": "Upload icon",
+		"zipNoInstanceCub": "The ZIP does not contain instance.cub; it may not be importable as a CubicLauncher instance."
 	},
 	"themes": {
 		"importSuccess": "Тему імпортовано",
@@ -859,7 +939,8 @@
 		"builtin": {
 			"dark": "Темна",
 			"lima": "Lima",
-			"light": "Світла"
+			"light": "Світла",
+			"navidad": "Christmas"
 		}
 	},
 	"downloadProgress": {
@@ -985,7 +1066,8 @@
 		"INST_OPTIONS_EXISTS": "Цей екземпляр уже має options.txt",
 		"INST_LEGACY_ASSETS": "Не вдалося підготувати ресурси цієї версії: {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Не вдалося підготувати Legacy Forge: {error}"
+		"INST_LEGACY_FORGE": "Не вдалося підготувати Legacy Forge: {error}",
+		"INST_DELETE_RUNNING": "An instance cannot be deleted while it is running"
 	},
 	"versionDownloader": {
 		"title": "Завантажити версії",
@@ -1071,7 +1153,8 @@
 			"updateAvailable": "Оновлення",
 			"incompatible": "Несумісно",
 			"local": "Локальний",
-			"doubleClickInstall": "Двічі клацніть картку, щоб встановити"
+			"doubleClickInstall": "Двічі клацніть картку, щоб встановити",
+			"byAuthor": "by {author}"
 		},
 		"detail": {
 			"close": "Закрити деталі",
@@ -1114,7 +1197,8 @@
 			"copyFailed": "Не вдалося скопіювати до буфера обміну",
 			"backToCatalog": "Назад до каталогу",
 			"loadingDetails": "Завантаження деталей…",
-			"installation": "Встановлення"
+			"installation": "Встановлення",
+			"gallery": "Gallery"
 		},
 		"manage": {
 			"title": "Керування встановленим вмістом",
@@ -1205,7 +1289,8 @@
 			"unidentified": "Цей файл ще не пов’язано з Modrinth або CurseForge. Його версії не можна перевірити.",
 			"incompatible": "Ця версія несумісна з версією Minecraft і завантажувачем екземпляра.",
 			"busy": "Зачекайте, доки завершиться поточна операція з модами.",
-			"missingTarget": "Вибір не містить коректної версії моду."
+			"missingTarget": "Вибір не містить коректної версії моду.",
+			"installedSuffix": " · Installed"
 		},
 		"dependencies": {
 			"title": "Залежності",
@@ -1344,7 +1429,9 @@
 		"completed": "Операцію завершено.",
 		"files": "Файлів: {count}",
 		"previous": "Назад",
-		"next": "Далі"
+		"next": "Далі",
+		"openingDatapacks": "Opening datapacks…",
+		"ariaLabel": "Worlds · {name}"
 	},
 	"servers": {
 		"title": "Сервери",
@@ -1381,7 +1468,8 @@
 		"deleteConfirm": "Видалити «{name}» зі списку багатокористувацької гри цього екземпляра?",
 		"copyIp": "Копіювати IP",
 		"ipCopied": "IP скопійовано",
-		"copyFailed": "Не вдалося скопіювати IP до буфера обміну."
+		"copyFailed": "Не вдалося скопіювати IP до буфера обміну.",
+		"ariaLabel": "Servers · {name}"
 	},
 	"minecraftJar": {
 		"description": "Додайте моди до вмісту minecraft.jar або виберіть повний користувацький JAR для цього екземпляра.",
@@ -1402,7 +1490,8 @@
 		"loading": "Завантаження конфігурації JAR…",
 		"working": "Збереження змін JAR…",
 		"retry": "Повторити",
-		"moreInfo": "Докладніше"
+		"moreInfo": "Докладніше",
+		"modsCount": "Mods ({count})"
 	},
 	"migration": {
 		"title": "Міграція",
@@ -1438,7 +1527,8 @@
 		"xmclFolder": "Виберіть теку даних XMCL (ту, що містить instances.json або instances).",
 		"sklauncher": "SKLauncher",
 		"sklauncherHint": "Екземпляри з SKLauncher 4",
-		"sklauncherFolder": "Виберіть теку даних SKLauncher (ту, що містить instances.json)."
+		"sklauncherFolder": "Виберіть теку даних SKLauncher (ту, що містить instances.json).",
+		"progressDetail": "Instance {index} of {total} · {name}"
 	},
 	"mrpackExport": {
 		"author": "Автор",
@@ -1510,7 +1600,8 @@
 		"close": "Закрити",
 		"readError": "Не вдалося прочитати файл модпаку.",
 		"changeSource": "Змінити",
-		"previewUnavailable": "Попередній перегляд модпаку більше недоступний."
+		"previewUnavailable": "Попередній перегляд модпаку більше недоступний.",
+		"instanceNotBased": "This instance is not based on a modpack"
 	},
 	"optionsProfiles": {
 		"title": "Профілі options.txt",
@@ -1672,7 +1763,8 @@
 			"pauseOnLostFocus": "Пауза при втраті фокуса",
 			"forceUnicodeFont": "Примусовий шрифт Unicode",
 			"skipMultiplayerWarning": "Пропускати попередження про мультиплеєр"
-		}
+		},
+		"fieldFallback": "Option"
 	},
 	"diagnostics": {
 		"title": "Діагностика",
@@ -1833,5 +1925,14 @@
 		"openFolder": "Відкрити папку звітів",
 		"reportIssue": "Повідомити про проблему на GitHub",
 		"close": "Закрити"
+	},
+	"filePicker": {
+		"image": "Image",
+		"instanceZip": "Instance ZIP",
+		"minecraftSkin": "Minecraft Skin"
+	},
+	"markdown": {
+		"imageError": "Could not load the image",
+		"video": "Video"
 	}
 }

@@ -8,7 +8,10 @@
 		"loading": "読み込み中...",
 		"edit": "編集",
 		"resizePanel": "パネルのサイズ変更",
-		"select": "選択..."
+		"select": "選択...",
+		"downloadsCount": "{count} downloads",
+		"deleting": "Deleting...",
+		"searchPlaceholder": "Search..."
 	},
 	"languages": {
 		"es": "スペイン語",
@@ -101,7 +104,10 @@
 				"reduceSkin3dQuality": "3D ビューアーの品質を下げる",
 				"reduceSkin3dQualityHint": "GPU 負荷を軽減するため、スキンを低解像度でレンダリングします。",
 				"osMotionNote": "システムで動きの軽減が有効になっている場合、ランチャーもそれに従います。"
-			}
+			},
+			"autoUpdatesHint": "Keep the launcher updated to receive the latest improvements.",
+			"themeLabel": "Theme",
+			"cbthTheme": "CBTH Theme"
 		},
 		"minecraft": {
 			"perfTitle": "パフォーマンス（メモリ）",
@@ -203,7 +209,8 @@
 			"java4shellWarning": "CVE-2026-114938 の影響を受けています。アンインストールして再インストールすると修正版を取得できます。",
 			"javaPathPlaceholder": "Java へのパス",
 			"envVarKeyPlaceholder": "キー",
-			"envVarValuePlaceholder": "値"
+			"envVarValuePlaceholder": "値",
+			"javaPath": "Java {version} path"
 		},
 		"interface": {
 			"title": "インターフェース",
@@ -275,7 +282,42 @@
 			"defaultLocation": "デフォルト",
 			"customLocation": "カスタム",
 			"copyPath": "パスをコピー",
-			"copied": "コピーしました"
+			"copied": "コピーしました",
+			"files": "{count} file(s)",
+			"empty": "Empty",
+			"diskSpace": "Disk space",
+			"location": "Current location",
+			"spaceByFolder": "Space by folder",
+			"updating": "Updating…",
+			"sharedTitle": "Shared files",
+			"sharedHint": "Versions, libraries and assets used by all your instances. If you delete them, they will be downloaded again when you play.",
+			"sharedReset": "Reset to default",
+			"sharedPurgeButton": "Delete files",
+			"sharedPickTitle": "Choose the shared folder",
+			"sharedChangeTitle": "Change the shared folder?",
+			"sharedChangeDesc": "Everything in the new folder will be deleted. Current files will not be copied.",
+			"sharedPurgeTitle": "Delete shared files?",
+			"sharedPurgeDesc": "{usage} will be deleted. Minecraft will download them again when needed.",
+			"sharedPurged": "{size} freed ({files})",
+			"sharedUpdated": "Folder updated. {size} were deleted.",
+			"cacheTitle": "Launcher cache",
+			"cacheHint": "Data the launcher stores to load faster. You can delete it; it will be downloaded again when needed.",
+			"cachePurgeButton": "Clear cache",
+			"cachePurgeTitle": "Clear the launcher cache?",
+			"cachePurgeDesc": "{usage} will be deleted. The launcher will download it again when needed.",
+			"cachePurged": "{size} freed ({files})",
+			"moveTaskFailed": "Move task failed: {error}",
+			"purgeTaskFailed": "Purge task failed: {error}",
+			"categories": {
+				"versions": "Versions",
+				"libraries": "Libraries",
+				"assets": "Assets",
+				"runtimes": "Java",
+				"natives": "Natives",
+				"manifests": "Version manifests",
+				"i18n": "Languages",
+				"marketIcons": "Market icons"
+			}
 		},
 		"sharedStorage": {
 			"title": "共有ファイル",
@@ -325,7 +367,8 @@
 		"noInstanceTitle": "インスタンスが選択されていません",
 		"noInstanceDesc": "サイドバーからインスタンスを選んで始めましょう",
 		"dropOverlayTitle": "ここにモッドパックまたはテーマをドロップ",
-		"dropOverlayDesc": ".mrpack と .zip ファイルは自動的にインポートされます"
+		"dropOverlayDesc": ".mrpack と .zip ファイルは自動的にインポートされます",
+		"settingsSubtitle": "Launcher preferences go here"
 	},
 	"sidebar": {
 		"yourInstances": "インスタンス一覧",
@@ -367,7 +410,8 @@
 		"pinned": "ピン留め中のインスタンス",
 		"downloadComplete": "ダウンロード完了",
 		"downloadFailed": "ダウンロードに失敗",
-		"createShortcut": "ショートカットを作成"
+		"createShortcut": "ショートカットを作成",
+		"completedCount": "{count} completed"
 	},
 	"userMenu": {
 		"title": "ユーザープロフィール",
@@ -396,7 +440,9 @@
 			"fromLauncher": "ランチャーから",
 			"withCode": "認証コードを使用",
 			"otherMethod": "別の方法を選択",
-			"errorTitle": "認証エラー"
+			"errorTitle": "認証エラー",
+			"codeCopied": "Code copied!",
+			"copyCodeHint": "Click to copy the code"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib インジェクター",
@@ -512,7 +558,17 @@
 			"modelLockedSlim": "スリムスキン（Alex）: 腕の黒い縞を避けるため、クラシックには変更できません。",
 			"noActiveSkin": "アクティブなスキンなし",
 			"textureLoadError": "テクスチャを読み込めませんでした: {url}",
-			"textureLoadErrorEmbedded": "埋め込みテクスチャを読み込めませんでした"
+			"textureLoadErrorEmbedded": "埋め込みテクスチャを読み込めませんでした",
+			"imageEmpty": "The image is empty",
+			"imageTooLarge": "The image is too large",
+			"textureUrlEmpty": "The texture URL is empty",
+			"textureTooLarge": "The texture exceeds the allowed size",
+			"imageDecodeError": "Could not decode the image: {error}",
+			"textureReadError": "Error reading the texture: {error}",
+			"fileNotExists": "The file '{name}' does not exist",
+			"fileNotImage": "The file '{name}' is not an image",
+			"fileReadError": "Error reading file: {error}",
+			"textureUnreadable": "Could not read the texture"
 		},
 		"accountSetup": {
 			"title": "アカウントを追加",
@@ -555,7 +611,8 @@
 		}
 	},
 	"launch": {
-		"jreMissingBody": "Java {version} がインストールされていません。今すぐインストールしてこのインスタンスを起動しますか？"
+		"jreMissingBody": "Java {version} がインストールされていません。今すぐインストールしてこのインスタンスを起動しますか？",
+		"jreMissingTitle": "Java is not installed"
 	},
 	"instanceView": {
 		"playBtn": "プレイ",
@@ -734,7 +791,19 @@
 		"playtimeDays": "{days}日",
 		"playtimeDaysMinutes": "{days}日{minutes}分",
 		"playtimeDaysHours": "{days}日{hours}時間",
-		"playtimeDaysHoursMinutes": "{days}日{hours}時間{minutes}分"
+		"playtimeDaysHoursMinutes": "{days}日{hours}時間{minutes}分",
+		"downloadingMinecraft": "Downloading Minecraft",
+		"downloadingModpack": "Downloading Modpack",
+		"marketNotImplemented": "Market is not implemented yet; installed mods are shown.",
+		"noInstalledMods": "No installed mods",
+		"noSavedServers": "No saved servers",
+		"noScreenshotsFound": "No screenshots",
+		"noWorlds": "No worlds",
+		"noResourcePacks": "No resource packs",
+		"noShaderPacks": "No shader packs",
+		"diagnosticsNoLogs": "There are no logs in the logs folder.",
+		"instancePath": "Instance path",
+		"worldSingular": "World"
 	},
 	"instanceEditor": {
 		"generalTitle": "全般",
@@ -765,7 +834,8 @@
 			"savedFromInstance": "インスタンスからプロファイルを作成しました",
 			"saveFromInstanceError": "現在のオプションを保存できませんでした",
 			"noOptionsFile": "このインスタンスにはまだ options.txt がありません"
-		}
+		},
+		"repair": "Repair"
 	},
 	"createInstance": {
 		"title": "新しいインスタンスを作成",
@@ -842,7 +912,17 @@
 		"sortNewest": "最新",
 		"detailsTitle": "詳細",
 		"removeIcon": "アイコンを削除",
-		"importedName": "インポート済み"
+		"importedName": "インポート済み",
+		"defaultName": "My instance",
+		"noLoaderNeeded": "No loader needed",
+		"selectMcVersionPlaceholder": "Select Minecraft version",
+		"selectLoaderVersionPlaceholder": "Select loader version",
+		"minecraftVersionRequired": "Select a Minecraft version",
+		"loaderVersionRequired": "Select a loader version",
+		"loadingDescription": "Loading description...",
+		"searching": "Searching...",
+		"uploadIconBtn": "Upload icon",
+		"zipNoInstanceCub": "The ZIP does not contain instance.cub; it may not be importable as a CubicLauncher instance."
 	},
 	"themes": {
 		"importSuccess": "テーマをインポートしました",
@@ -859,7 +939,8 @@
 		"builtin": {
 			"dark": "ダーク",
 			"lima": "Lima",
-			"light": "ライト"
+			"light": "ライト",
+			"navidad": "Christmas"
 		}
 	},
 	"downloadProgress": {
@@ -985,7 +1066,8 @@
 		"INST_OPTIONS_EXISTS": "このインスタンスにはすでに options.txt があります",
 		"INST_LEGACY_ASSETS": "このバージョンのアセットを準備できませんでした: {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Legacy Forge を準備できませんでした: {error}"
+		"INST_LEGACY_FORGE": "Legacy Forge を準備できませんでした: {error}",
+		"INST_DELETE_RUNNING": "An instance cannot be deleted while it is running"
 	},
 	"versionDownloader": {
 		"title": "バージョンをダウンロード",
@@ -1071,7 +1153,8 @@
 			"updateAvailable": "更新",
 			"incompatible": "非対応",
 			"local": "ローカル",
-			"doubleClickInstall": "カードをダブルクリックしてインストール"
+			"doubleClickInstall": "カードをダブルクリックしてインストール",
+			"byAuthor": "by {author}"
 		},
 		"detail": {
 			"close": "詳細を閉じる",
@@ -1114,7 +1197,8 @@
 			"copyFailed": "クリップボードにコピーできませんでした",
 			"backToCatalog": "カタログに戻る",
 			"loadingDetails": "詳細を読み込み中…",
-			"installation": "インストール"
+			"installation": "インストール",
+			"gallery": "Gallery"
 		},
 		"manage": {
 			"title": "インストール済みコンテンツを管理",
@@ -1205,7 +1289,8 @@
 			"unidentified": "このファイルはまだ Modrinth や CurseForge にリンクされていません。バージョンを確認できません。",
 			"incompatible": "このバージョンは、インスタンスの Minecraft バージョンとローダーと互換性がありません。",
 			"busy": "現在の Mod 操作が完了するまで待ってください。",
-			"missingTarget": "選択に有効な Mod のバージョンが含まれていません。"
+			"missingTarget": "選択に有効な Mod のバージョンが含まれていません。",
+			"installedSuffix": " · Installed"
 		},
 		"dependencies": {
 			"title": "依存関係",
@@ -1344,7 +1429,9 @@
 		"completed": "操作が完了しました。",
 		"files": "{count} 個のファイル",
 		"previous": "前へ",
-		"next": "次へ"
+		"next": "次へ",
+		"openingDatapacks": "Opening datapacks…",
+		"ariaLabel": "Worlds · {name}"
 	},
 	"servers": {
 		"title": "サーバー",
@@ -1381,7 +1468,8 @@
 		"deleteConfirm": "このインスタンスのマルチプレイ一覧から「{name}」を削除しますか？",
 		"copyIp": "IP をコピー",
 		"ipCopied": "IP をコピーしました",
-		"copyFailed": "IP をクリップボードにコピーできませんでした。"
+		"copyFailed": "IP をクリップボードにコピーできませんでした。",
+		"ariaLabel": "Servers · {name}"
 	},
 	"minecraftJar": {
 		"description": "minecraft.jar の内容に Mod を追加するか、このインスタンス用の完全なカスタム JAR を選択します。",
@@ -1402,7 +1490,8 @@
 		"loading": "JAR の設定を読み込み中…",
 		"working": "JAR の変更を保存中…",
 		"retry": "再試行",
-		"moreInfo": "詳細情報"
+		"moreInfo": "詳細情報",
+		"modsCount": "Mods ({count})"
 	},
 	"migration": {
 		"title": "移行",
@@ -1438,7 +1527,8 @@
 		"xmclFolder": "XMCL のデータフォルダー（instances.json または instances を含むもの）を選択してください。",
 		"sklauncher": "SKLauncher",
 		"sklauncherHint": "SKLauncher 4 のインスタンス",
-		"sklauncherFolder": "SKLauncher のデータフォルダー（instances.json を含むフォルダー）を選択してください。"
+		"sklauncherFolder": "SKLauncher のデータフォルダー（instances.json を含むフォルダー）を選択してください。",
+		"progressDetail": "Instance {index} of {total} · {name}"
 	},
 	"mrpackExport": {
 		"author": "作者",
@@ -1510,7 +1600,8 @@
 		"close": "閉じる",
 		"readError": "Modpack ファイルを読み込めませんでした。",
 		"changeSource": "変更",
-		"previewUnavailable": "modpack のプレビューは利用できなくなりました。"
+		"previewUnavailable": "modpack のプレビューは利用できなくなりました。",
+		"instanceNotBased": "This instance is not based on a modpack"
 	},
 	"optionsProfiles": {
 		"title": "options.txt プロファイル",
@@ -1672,7 +1763,8 @@
 			"pauseOnLostFocus": "フォーカスを失ったら一時停止",
 			"forceUnicodeFont": "Unicode フォントを強制",
 			"skipMultiplayerWarning": "マルチプレイの警告をスキップ"
-		}
+		},
+		"fieldFallback": "Option"
 	},
 	"diagnostics": {
 		"title": "診断",
@@ -1833,5 +1925,14 @@
 		"openFolder": "レポートフォルダーを開く",
 		"reportIssue": "GitHub で問題を報告",
 		"close": "閉じる"
+	},
+	"filePicker": {
+		"image": "Image",
+		"instanceZip": "Instance ZIP",
+		"minecraftSkin": "Minecraft Skin"
+	},
+	"markdown": {
+		"imageError": "Could not load the image",
+		"video": "Video"
 	}
 }

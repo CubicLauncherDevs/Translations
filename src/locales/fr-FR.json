@@ -8,7 +8,10 @@
 		"loading": "Chargement...",
 		"edit": "Modifier",
 		"resizePanel": "Redimensionner le panneau",
-		"select": "Sélectionner..."
+		"select": "Sélectionner...",
+		"downloadsCount": "{count} downloads",
+		"deleting": "Deleting...",
+		"searchPlaceholder": "Search..."
 	},
 	"languages": {
 		"es": "Espagnol",
@@ -101,7 +104,10 @@
 				"reduceSkin3dQuality": "Réduire la qualité de la visionneuse 3D",
 				"reduceSkin3dQualityHint": "Affiche les skins à une résolution inférieure pour alléger le GPU.",
 				"osMotionNote": "Si votre système a activé la réduction des animations, le launcher la respecte aussi."
-			}
+			},
+			"autoUpdatesHint": "Keep the launcher updated to receive the latest improvements.",
+			"themeLabel": "Theme",
+			"cbthTheme": "CBTH Theme"
 		},
 		"minecraft": {
 			"perfTitle": "Performances (RAM)",
@@ -203,7 +209,8 @@
 			"java4shellWarning": "Concerné par CVE-2026-114938. Désinstallez puis réinstallez pour obtenir une version corrigée.",
 			"javaPathPlaceholder": "Chemin vers Java",
 			"envVarKeyPlaceholder": "CLÉ",
-			"envVarValuePlaceholder": "VALEUR"
+			"envVarValuePlaceholder": "VALEUR",
+			"javaPath": "Java {version} path"
 		},
 		"interface": {
 			"title": "Interface",
@@ -275,7 +282,42 @@
 			"defaultLocation": "Par défaut",
 			"customLocation": "Personnalisé",
 			"copyPath": "Copier le chemin",
-			"copied": "Copié"
+			"copied": "Copié",
+			"files": "{count} file(s)",
+			"empty": "Empty",
+			"diskSpace": "Disk space",
+			"location": "Current location",
+			"spaceByFolder": "Space by folder",
+			"updating": "Updating…",
+			"sharedTitle": "Shared files",
+			"sharedHint": "Versions, libraries and assets used by all your instances. If you delete them, they will be downloaded again when you play.",
+			"sharedReset": "Reset to default",
+			"sharedPurgeButton": "Delete files",
+			"sharedPickTitle": "Choose the shared folder",
+			"sharedChangeTitle": "Change the shared folder?",
+			"sharedChangeDesc": "Everything in the new folder will be deleted. Current files will not be copied.",
+			"sharedPurgeTitle": "Delete shared files?",
+			"sharedPurgeDesc": "{usage} will be deleted. Minecraft will download them again when needed.",
+			"sharedPurged": "{size} freed ({files})",
+			"sharedUpdated": "Folder updated. {size} were deleted.",
+			"cacheTitle": "Launcher cache",
+			"cacheHint": "Data the launcher stores to load faster. You can delete it; it will be downloaded again when needed.",
+			"cachePurgeButton": "Clear cache",
+			"cachePurgeTitle": "Clear the launcher cache?",
+			"cachePurgeDesc": "{usage} will be deleted. The launcher will download it again when needed.",
+			"cachePurged": "{size} freed ({files})",
+			"moveTaskFailed": "Move task failed: {error}",
+			"purgeTaskFailed": "Purge task failed: {error}",
+			"categories": {
+				"versions": "Versions",
+				"libraries": "Libraries",
+				"assets": "Assets",
+				"runtimes": "Java",
+				"natives": "Natives",
+				"manifests": "Version manifests",
+				"i18n": "Languages",
+				"marketIcons": "Market icons"
+			}
 		},
 		"sharedStorage": {
 			"title": "Fichiers partagés",
@@ -325,7 +367,8 @@
 		"noInstanceTitle": "Aucune instance sélectionnée",
 		"noInstanceDesc": "Choisissez une instance dans la barre latérale pour commencer",
 		"dropOverlayTitle": "Déposez votre modpack ou thème ici",
-		"dropOverlayDesc": "Les fichiers .mrpack et .zip seront importés automatiquement"
+		"dropOverlayDesc": "Les fichiers .mrpack et .zip seront importés automatiquement",
+		"settingsSubtitle": "Launcher preferences go here"
 	},
 	"sidebar": {
 		"yourInstances": "Vos Instances",
@@ -367,7 +410,8 @@
 		"pinned": "Instance épinglée",
 		"downloadComplete": "Téléchargement terminé",
 		"downloadFailed": "Échec du téléchargement",
-		"createShortcut": "Créer un raccourci"
+		"createShortcut": "Créer un raccourci",
+		"completedCount": "{count} completed"
 	},
 	"userMenu": {
 		"title": "Profil Utilisateur",
@@ -396,7 +440,9 @@
 			"fromLauncher": "Depuis le launcher",
 			"withCode": "Avec un code d'authentification",
 			"otherMethod": "Choisir une autre méthode",
-			"errorTitle": "Erreur d'authentification"
+			"errorTitle": "Erreur d'authentification",
+			"codeCopied": "Code copied!",
+			"copyCodeHint": "Click to copy the code"
 		},
 		"yggdrasilModal": {
 			"title": "Authlib Injector",
@@ -512,7 +558,17 @@
 			"modelLockedSlim": "Skin fin (Alex) : impossible de passer en Classique pour éviter les bandes noires sur les bras.",
 			"noActiveSkin": "Aucun skin actif",
 			"textureLoadError": "Impossible de charger la texture : {url}",
-			"textureLoadErrorEmbedded": "Impossible de charger la texture intégrée"
+			"textureLoadErrorEmbedded": "Impossible de charger la texture intégrée",
+			"imageEmpty": "The image is empty",
+			"imageTooLarge": "The image is too large",
+			"textureUrlEmpty": "The texture URL is empty",
+			"textureTooLarge": "The texture exceeds the allowed size",
+			"imageDecodeError": "Could not decode the image: {error}",
+			"textureReadError": "Error reading the texture: {error}",
+			"fileNotExists": "The file '{name}' does not exist",
+			"fileNotImage": "The file '{name}' is not an image",
+			"fileReadError": "Error reading file: {error}",
+			"textureUnreadable": "Could not read the texture"
 		},
 		"accountSetup": {
 			"title": "Ajouter un compte",
@@ -555,7 +611,8 @@
 		}
 	},
 	"launch": {
-		"jreMissingBody": "Java {version} n'est pas installé. Voulez-vous l'installer maintenant pour lancer cette instance?"
+		"jreMissingBody": "Java {version} n'est pas installé. Voulez-vous l'installer maintenant pour lancer cette instance?",
+		"jreMissingTitle": "Java is not installed"
 	},
 	"instanceView": {
 		"playBtn": "Jouer",
@@ -734,7 +791,19 @@
 		"playtimeDays": "{days} j",
 		"playtimeDaysMinutes": "{days} j {minutes} min",
 		"playtimeDaysHours": "{days} j {hours} h",
-		"playtimeDaysHoursMinutes": "{days} j {hours} h {minutes} min"
+		"playtimeDaysHoursMinutes": "{days} j {hours} h {minutes} min",
+		"downloadingMinecraft": "Downloading Minecraft",
+		"downloadingModpack": "Downloading Modpack",
+		"marketNotImplemented": "Market is not implemented yet; installed mods are shown.",
+		"noInstalledMods": "No installed mods",
+		"noSavedServers": "No saved servers",
+		"noScreenshotsFound": "No screenshots",
+		"noWorlds": "No worlds",
+		"noResourcePacks": "No resource packs",
+		"noShaderPacks": "No shader packs",
+		"diagnosticsNoLogs": "There are no logs in the logs folder.",
+		"instancePath": "Instance path",
+		"worldSingular": "World"
 	},
 	"instanceEditor": {
 		"generalTitle": "Général",
@@ -765,7 +834,8 @@
 			"savedFromInstance": "Profil créé à partir de l’instance",
 			"saveFromInstanceError": "Impossible d’enregistrer les options actuelles",
 			"noOptionsFile": "Cette instance n’a pas encore de options.txt"
-		}
+		},
+		"repair": "Repair"
 	},
 	"createInstance": {
 		"title": "Créer une Nouvelle Instance",
@@ -842,7 +912,17 @@
 		"sortNewest": "Plus récent",
 		"detailsTitle": "Détails",
 		"removeIcon": "Retirer l’icône",
-		"importedName": "Importé"
+		"importedName": "Importé",
+		"defaultName": "My instance",
+		"noLoaderNeeded": "No loader needed",
+		"selectMcVersionPlaceholder": "Select Minecraft version",
+		"selectLoaderVersionPlaceholder": "Select loader version",
+		"minecraftVersionRequired": "Select a Minecraft version",
+		"loaderVersionRequired": "Select a loader version",
+		"loadingDescription": "Loading description...",
+		"searching": "Searching...",
+		"uploadIconBtn": "Upload icon",
+		"zipNoInstanceCub": "The ZIP does not contain instance.cub; it may not be importable as a CubicLauncher instance."
 	},
 	"themes": {
 		"importSuccess": "Thème importé",
@@ -859,7 +939,8 @@
 		"builtin": {
 			"dark": "Sombre",
 			"lima": "Lima",
-			"light": "Clair"
+			"light": "Clair",
+			"navidad": "Christmas"
 		}
 	},
 	"downloadProgress": {
@@ -985,7 +1066,8 @@
 		"INST_OPTIONS_EXISTS": "Cette instance possède déjà un options.txt",
 		"INST_LEGACY_ASSETS": "Impossible de préparer les ressources de cette version : {error}",
 		"INST_SHORTCUT_FAILED": "{error}",
-		"INST_LEGACY_FORGE": "Impossible de préparer Legacy Forge : {error}"
+		"INST_LEGACY_FORGE": "Impossible de préparer Legacy Forge : {error}",
+		"INST_DELETE_RUNNING": "An instance cannot be deleted while it is running"
 	},
 	"versionDownloader": {
 		"title": "Télécharger les Versions",
@@ -1071,7 +1153,8 @@
 			"updateAvailable": "Mettre à jour",
 			"incompatible": "Incompatible",
 			"local": "Local",
-			"doubleClickInstall": "Double-cliquez sur la carte pour installer"
+			"doubleClickInstall": "Double-cliquez sur la carte pour installer",
+			"byAuthor": "by {author}"
 		},
 		"detail": {
 			"close": "Fermer les détails",
@@ -1114,7 +1197,8 @@
 			"copyFailed": "Impossible de copier dans le presse-papiers",
 			"backToCatalog": "Retour au catalogue",
 			"loadingDetails": "Chargement des détails…",
-			"installation": "Installation"
+			"installation": "Installation",
+			"gallery": "Gallery"
 		},
 		"manage": {
 			"title": "Gérer le contenu installé",
@@ -1205,7 +1289,8 @@
 			"unidentified": "Ce fichier n’a pas encore été associé à Modrinth ou CurseForge. Ses versions ne peuvent pas être vérifiées.",
 			"incompatible": "Cette version n’est pas compatible avec la version de Minecraft et le loader de l’instance.",
 			"busy": "Attendez la fin de l’opération de mods en cours.",
-			"missingTarget": "La sélection n’inclut pas de version valide du mod."
+			"missingTarget": "La sélection n’inclut pas de version valide du mod.",
+			"installedSuffix": " · Installed"
 		},
 		"dependencies": {
 			"title": "Dépendances",
@@ -1344,7 +1429,9 @@
 		"completed": "Opération terminée.",
 		"files": "{count} fichiers",
 		"previous": "Précédent",
-		"next": "Suivant"
+		"next": "Suivant",
+		"openingDatapacks": "Opening datapacks…",
+		"ariaLabel": "Worlds · {name}"
 	},
 	"servers": {
 		"title": "Serveurs",
@@ -1381,7 +1468,8 @@
 		"deleteConfirm": "Supprimer « {name} » de la liste multijoueur de cette instance ?",
 		"copyIp": "Copier l’IP",
 		"ipCopied": "IP copiée",
-		"copyFailed": "Impossible de copier l’IP dans le presse-papiers."
+		"copyFailed": "Impossible de copier l’IP dans le presse-papiers.",
+		"ariaLabel": "Servers · {name}"
 	},
 	"minecraftJar": {
 		"description": "Ajoutez des mods au contenu de minecraft.jar ou sélectionnez un JAR personnalisé complet pour cette instance.",
@@ -1402,7 +1490,8 @@
 		"loading": "Chargement de la configuration du JAR…",
 		"working": "Enregistrement des modifications du JAR…",
 		"retry": "Réessayer",
-		"moreInfo": "Plus d’infos"
+		"moreInfo": "Plus d’infos",
+		"modsCount": "Mods ({count})"
 	},
 	"migration": {
 		"title": "Migrer",
@@ -1438,7 +1527,8 @@
 		"xmclFolder": "Sélectionnez le dossier de données XMCL (celui contenant instances.json ou instances).",
 		"sklauncher": "SKLauncher",
 		"sklauncherHint": "Instances de SKLauncher 4",
-		"sklauncherFolder": "Sélectionnez le dossier de données de SKLauncher (celui contenant instances.json)."
+		"sklauncherFolder": "Sélectionnez le dossier de données de SKLauncher (celui contenant instances.json).",
+		"progressDetail": "Instance {index} of {total} · {name}"
 	},
 	"mrpackExport": {
 		"author": "Auteur",
@@ -1510,7 +1600,8 @@
 		"close": "Fermer",
 		"readError": "Impossible de lire le fichier du modpack.",
 		"changeSource": "Changer",
-		"previewUnavailable": "L'aperçu du modpack n'est plus disponible."
+		"previewUnavailable": "L'aperçu du modpack n'est plus disponible.",
+		"instanceNotBased": "This instance is not based on a modpack"
 	},
 	"optionsProfiles": {
 		"title": "Profils options.txt",
@@ -1672,7 +1763,8 @@
 			"pauseOnLostFocus": "Pause en cas de perte de focus",
 			"forceUnicodeFont": "Forcer la police Unicode",
 			"skipMultiplayerWarning": "Ignorer l'avertissement multijoueur"
-		}
+		},
+		"fieldFallback": "Option"
 	},
 	"diagnostics": {
 		"title": "Diagnostic",
@@ -1833,5 +1925,14 @@
 		"openFolder": "Ouvrir le dossier des rapports",
 		"reportIssue": "Signaler le problème sur GitHub",
 		"close": "Fermer"
+	},
+	"filePicker": {
+		"image": "Image",
+		"instanceZip": "Instance ZIP",
+		"minecraftSkin": "Minecraft Skin"
+	},
+	"markdown": {
+		"imageError": "Could not load the image",
+		"video": "Video"
 	}
 }
